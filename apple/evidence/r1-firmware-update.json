@@ -1,0 +1,25 @@
+{
+  "test": "LiveR1FirmwareUpdaterTests.testR1ButtonlessAndFullFirmwareTransfer",
+  "result": "passed",
+  "durationSeconds": 179.271,
+  "sourceVersion": "2.5.0.0005",
+  "targetVersion": "2.5.0.0005",
+  "firmwareBytes": 619252,
+  "firmwareOffset": 619252,
+  "initValidated": true,
+  "firmwareCrc32": 2793747798,
+  "completed": true,
+  "rebooted": true,
+  "bootloader": "modeled Nordic FE59; vendor release does not contain a bootloader image",
+  "commandCounts": {
+    "connect": 2,
+    "request_mtu": 2,
+    "subscribe": 2,
+    "disconnect": 1
+  },
+  "retainedWireCounts": {
+    "r1/wire_in": 18172,
+    "r1/wire_out": 1751
+  },
+  "note": "Event counts are from the bounded retained event buffer. No firmware, token, private URL, or local path included. Physical BLE unverified."
+}

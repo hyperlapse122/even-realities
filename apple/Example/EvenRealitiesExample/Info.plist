@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSBluetoothAlwaysUsageDescription</key><string>Connect to your G2 glasses and R1 ring.</string>
+    <key>NSLocalNetworkUsageDescription</key><string>Find and connect to your firmware emulator.</string>
+    <key>NSBonjourServices</key><array><string>_even-emu._tcp</string></array>
+    <key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
+    <key>NSMicrophoneUsageDescription</key><string>Record voice for your glasses.</string>
+    <key>NSSpeechRecognitionUsageDescription</key><string>Transcribe voice for your glasses.</string>
+    <key>NSPhotoLibraryUsageDescription</key><string>Choose images to send to your glasses.</string>
+</dict>
+</plist>

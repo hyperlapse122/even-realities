@@ -1,0 +1,15 @@
+{
+  "test": "BridgeTransportTests.testDedicatedG2InstallTracksClockAndWriteFailures",
+  "build": "Swift release mobile30",
+  "durationSeconds": 1490.662,
+  "result": "failed",
+  "transferPhase": "Complete",
+  "componentCount": 6,
+  "lastObservedComponent": 6,
+  "lastObservedOffsetBytes": 3796992,
+  "clockFallback": false,
+  "installationStatus": "accepted",
+  "expectedInstallationStatus": "confirmed",
+  "failure": "The test waited without reconnecting the released lens sessions, so no fresh installed-version report was observed.",
+  "remediation": "The client now reconnects the original peers and waits for the shared SDK to confirm a fresh version readback; a new full run is in progress."
+}

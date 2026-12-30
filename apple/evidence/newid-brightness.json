@@ -1,0 +1,10 @@
+{
+  "bundle_id": "dev.h82.evenrealities.example",
+  "operation": "brightness",
+  "expected": 80,
+  "observed": {
+    "seq": 2945,
+    "brightness": 80
+  },
+  "passed": true
+}

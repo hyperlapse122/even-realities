@@ -1,0 +1,16 @@
+source	disposition	destination	reason
+.github/ISSUE_TEMPLATE/bug.md	rewritten	.github/ISSUE_TEMPLATE/bug.md	Collects native SDK, host, firmware, and emulator versions, with reproduction and private reporting instructions.
+.github/actions/native-cache/action.yml	excluded	-	The CocoaPods and JavaScript lockfile cache keys belonged to the retired packages. Native build caching was not ported.
+.github/actions/native-cache/cache.xcconfig	excluded	-	The retired Xcode cache action was the sole caller. Compilation caching was not ported.
+.github/actions/sccache/action.yml	excluded	-	The Node-based Rust compiler cache action was optional. Native jobs compile directly.
+.github/actions/sccache/setup.mjs	excluded	-	The compiler cache daemon bootstrap belonged to the optional retired action.
+.github/actions/sccache/summary.mjs	excluded	-	The compiler cache job summary depended on the optional retired action.
+.github/actions/workspace/action.yml	excluded	-	The composite action installed only the retired JavaScript workspace. Native CI provisions its toolchains in its jobs.
+.github/dependabot.yml	rewritten	.github/dependabot.yml	Keeps grouped weekly GitHub Actions and Cargo version updates and adds the native Android Gradle project.
+.github/pull_request_template.md	rewritten	.github/pull_request_template.md	Keeps verification and provenance notes. The retired release changeset requirement was removed.
+.github/workflows/codeql.yml	excluded	-	The source analysis workflow was not ported or exercised in this migration task. There is no native CodeQL workflow.
+.github/workflows/emulator.yml	partial	.github/workflows/emulator.yml;.github/workflows/ci.yml	The automatic Linux jobs select the native emulator crates, retain the GPUI job, and redact test logs before publishing them. The retired JavaScript matrix was removed. Hosted execution remains unverified.
+.github/workflows/pr-title.yml	moved	.github/workflows/pr-title.yml	The original title rule and event triggers were restored byte for byte. Three valid and five invalid titles were checked locally.
+.github/workflows/sdk.yml	partial	.github/workflows/ci.yml;.github/workflows/emulator.yml;crates/even-lc3/tests/native_fixtures.rs;tools/check-apks.sh;knowledge/tools/update/verify_assets.py	Native package builds, consumer builds, and Rust tests replace the retired SDK jobs. The native emulator workflow includes the independent schema suite. The native host LC3 probe passed locally. Both APK variants passed badging checks locally. CI also checks the planted LC3 mismatch, independent schema and public assets. Simulator launch and hosted execution remain unverified. Remote publication is out of scope.
+mise.toml	partial	mise.toml;rust-toolchain.toml	The optional task reports installed native tools without selecting or installing versions. Rust remains pinned through rust-toolchain.toml. Offline Cargo invocation passed.
+t3.json	partial	t3.json;mise.toml	A manual worktree action runs the offline native tool check. Automatic worktree dependency installation was removed.

@@ -1,0 +1,27 @@
+{
+  "bundleId": "dev.h82.evenrealities.example",
+  "backend": "renode",
+  "uiAction": "send sample notification",
+  "sdkObservedStatus": "overlay",
+  "g2EvenHubFrames": [
+    {
+      "direction": "wire_in",
+      "length": 135,
+      "peer": "g2_r"
+    },
+    {
+      "direction": "wire_out",
+      "length": 16,
+      "peer": "g2_r"
+    }
+  ],
+  "wireCounts": {
+    "r1/wire_in": 2,
+    "r1/wire_out": 6,
+    "g2/wire_in": 5,
+    "g2/wire_out": 14
+  },
+  "displayPixelsVerified": false,
+  "physicalBleVerified": false,
+  "note": "No notification text, tokens, private URLs or raw payload bytes included."
+}

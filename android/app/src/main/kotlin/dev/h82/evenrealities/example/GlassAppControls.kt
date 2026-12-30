@@ -1,0 +1,182 @@
+package dev.h82.evenrealities.example
+
+import androidx.compose.ui.platform.testTag
+
+import androidx.compose.foundation.layout.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.unit.dp
+import dev.h82.evenrealities.EvenRealities
+import dev.h82.evenrealities.bindings.mockAiAnswer
+import dev.h82.evenrealities.bindings.DeviceRole
+import dev.h82.evenrealities.bindings.R1ActionPhase
+import dev.h82.evenrealities.bindings.R1ActionErrorCode
+import dev.h82.evenrealities.bindings.decodeG2Packet
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.launch
+import org.json.JSONArray
+import org.json.JSONObject
+import java.time.Instant
+import java.time.ZoneId
+
+/** Controls queue protocol operations; the shared session reports protocol failures separately. */
+@Composable
+internal fun GlassAppControls(path: String, session: EvenRealities?, goMoreKeys: GoMoreKeyCoordinator?) {
+    val scope = rememberCoroutineScope()
+    var status by remember(path, session) { mutableStateOf("") }
+    var lastEvent by remember(path, session) { mutableStateOf("") }
+    val snapshot = session?.snapshot?.collectAsState()?.value
+    val features = session?.glassFeatures?.collectAsState()?.value
+    LaunchedEffect(path, session) {
+        val services = when (path) {
+            "/apps/transcribe" -> setOf(10); "/apps/conversate" -> setOf(11); "/apps/terminal" -> setOf(48)
+            "/apps/health-device" -> setOf(19); "/apps/dashboard" -> setOf(3, 13, 16); else -> emptySet()
+        }
+        session?.events?.collect { event ->
+            val service = event.service?.toInt()
+            if (event.role == DeviceRole.G2_RIGHT && service != null && service in services) {
+                lastEvent = runCatching { decodeG2Packet(service.toUByte(), event.payload) }.getOrElse { "Could not decode device event." }
+            }
+        }
+    }
+    var text by remember(path) { mutableStateOf("") }
+    var summary by remember(path) { mutableStateOf("") }
+    var agents by remember(path) { mutableStateOf("Assistant, Planner") }
+    var rightMac by remember(path) { mutableStateOf("") }
+    var leftMac by remember(path) { mutableStateOf("") }
+    var key by remember(path, session) { mutableStateOf("") }
+    val ringId = snapshot?.links?.firstOrNull { it.role == DeviceRole.R1 && it.phase == dev.h82.evenrealities.bindings.LinkPhase.READY }?.deviceId
+    val keyStatus = goMoreKeys?.status?.collectAsState()?.value.orEmpty()
+    fun send(action: String, payload: JSONObject = JSONObject()) {
+        if (session == null) return
+        scope.launch {
+            try { session.submitAction(if (action.startsWith("action.")) action else "action.glassapps.$action", payload.toString()); status = "Request queued. Await device events or errors." }
+            catch (e: CancellationException) { throw e }
+            catch (e: Exception) { status = e.message ?: "Could not queue the request." }
+        }
+    }
+    @Composable fun Send(label: String, action: String, payload: () -> JSONObject = { JSONObject() }, enabled: Boolean = true,
+        tag: String = if (action.startsWith("action.")) action.replace('.', '-') else "action-glassapps-$action") {
+        OutlinedButton(modifier = Modifier.testTag(tag), enabled = session != null && enabled, onClick = { try { send(action, payload()) } catch (e: Exception) { status = e.message ?: "Invalid input." } }) { Text(label) }
+    }
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        when (path) {
+            "/apps/transcribe", "/apps/conversate" -> {
+                val preferences = LocalContext.current.getSharedPreferences("inference", android.content.Context.MODE_PRIVATE)
+                GlassesSpeechPanel(
+                    if (path == "/apps/transcribe") SpeechMode.TRANSCRIBE else SpeechMode.CONVERSATE, session != null,
+                    transcribeControls(
+                        snapshot?.links?.any { it.role == DeviceRole.G2_RIGHT && it.phase == dev.h82.evenrealities.bindings.LinkPhase.READY } == true,
+                        snapshot?.transcribeActive == true,
+                        snapshot?.transcribeClose?.name ?: "IDLE",
+                    ),
+                    glassesAudioUnavailable(snapshot, session?.glassesMicrophoneSupported != false, lc3DecoderSupported),
+                    { InferencePreferences(preferences).host() }, { captureGlassesSpeech(requireNotNull(session)) },
+                    { action, body -> session?.submitAction("action.glassapps.$action", body.toString()) },
+                )
+            }
+            "/apps/terminal" -> {
+                Text("Terminal demo", style = MaterialTheme.typography.titleLarge)
+                Text("This local demo does not connect to Even Cloud. Responses are explicitly generated by the mock provider.")
+                OutlinedTextField(agents, { agents = it }, label = { Text("Agents, comma-separated") }, modifier = Modifier.fillMaxWidth())
+                Send("Open demo", "g2-terminal-open-demo", { JSONObject().put("agents", JSONArray(agents.split(',').map(String::trim).filter(String::isNotBlank))) }, agents.isNotBlank())
+                OutlinedTextField(text, { text = it }, label = { Text("Question") }, modifier = Modifier.fillMaxWidth())
+                Send("Ask local demo", "g2-terminal-ask", {
+                    val now = Instant.now(); val offset = ZoneId.systemDefault().rules.getOffset(now).totalSeconds / 60
+                    val answer = mockAiAnswer(text, "", now.toEpochMilli(), offset)
+                    JSONObject().put("prompt", text).put("answer", answer)
+                }, text.isNotBlank())
+                Send("Close", "g2-terminal-close")
+            }
+            "/apps/health-device" -> {
+                snapshot?.r1Action?.let { action ->
+                    healthOperationLabel(action.phase, action.error, action.errorCode)?.let { Text(it) }
+                }
+                Text("Audio report", style = MaterialTheme.typography.titleLarge)
+                OutlinedTextField(text, { text = it }, label = { Text("Report prompt") }, modifier = Modifier.fillMaxWidth())
+                Send("Start audio report", "g2-audio-report-start", { JSONObject().put("prompt", text) }, text.isNotBlank())
+                Send("Stop audio report", "g2-audio-report-stop")
+                Send("Simulate result (completed)", "g2-simulate-audio-report-end", { JSONObject().put("result", 1) })
+                Send("Simulate result (canceled)", "g2-simulate-audio-report-end", { JSONObject().put("result", 2) }, tag = "action-glassapps-g2-simulate-audio-report-end-canceled")
+                OutlinedTextField(key, { key = it }, label = { Text("GoMore key (64 ASCII characters)") }, modifier = Modifier.fillMaxWidth(), visualTransformation = PasswordVisualTransformation())
+                val validKey = key.length == 64 && key.all { it.code < 128 }
+                @Composable fun KeyButton(label: String, action: String, enabled: Boolean) = OutlinedButton(
+                    modifier = Modifier.testTag("action-glassapps-$action"), enabled = goMoreKeys != null && enabled,
+                    onClick = { goMoreKeys?.submit("action.glassapps.$action", key); key = "" },
+                ) { Text(label) }
+                KeyButton("Set GoMore key", "ring-set-go-more-pkey", validKey && !ringId.isNullOrBlank())
+                if (!validKey || ringId.isNullOrBlank()) Text("To set your own key, connect a ring and enter 64 ASCII characters.", style = MaterialTheme.typography.bodySmall)
+                KeyButton("Activate local GoMore", "ring-activate-go-more-local", true)
+                KeyButton("Send offline algorithm key", "ring-send-offline-algo-key", true)
+                if (keyStatus.isNotBlank()) Text(keyStatus, Modifier.testTag("gomore-key-status"), style = MaterialTheme.typography.bodySmall)
+                Text("When a ring has no key, the app sends the saved key or makes one on this phone. No account is needed. Only a key that the ring acknowledges is stored, in protected storage.", style = MaterialTheme.typography.bodySmall)
+                session?.goMoreSetup?.collectAsState()?.value?.let { GoMoreReport(it) }
+                features?.status?.let { GlassesHealthValues(it.health); GlassesCaseStatus(it.caseReport) }
+                session?.notificationState?.collectAsState()?.value?.let { FileServiceStatus(it) }
+                ActionConstraint("action.glassapps.g2-retry-ring-bind")
+                Send("Retry ring binding", "g2-retry-ring-bind", { JSONObject().put("modeled", session?.isEmulator == true) })
+                Text("Ring tools", style = MaterialTheme.typography.titleMedium)
+                Send("Sync ring time", "action.console.ring-time-sync")
+                Send("Read ring configuration", "action.console.ring-read-config")
+                Send("Start ring HRV", "action.console.ring-start-hrv")
+            }
+            "/more/settings/advanced" -> {
+                Text("Ring information", style = MaterialTheme.typography.titleLarge)
+                Text("Send the selected connected ring information to the glasses.")
+                Send("Send ring information", "action.settings.g2-send-ring-info")
+            }
+            "/more/console" -> {
+                Text("Ring configuration", style = MaterialTheme.typography.titleLarge)
+                Send("Read ring configuration", "action.console.ring-read-config")
+                OutlinedTextField(rightMac, { rightMac = it }, label = { Text("Right lens MAC") }, modifier = Modifier.fillMaxWidth())
+                OutlinedTextField(leftMac, { leftMac = it }, label = { Text("Left lens MAC") }, modifier = Modifier.fillMaxWidth())
+                Text(if (session?.isEmulator == true) "Using the modeled emulator binding." else "Hardware binding requires Bluetooth bonding support.")
+                Send("Bind connected ring and lenses", "action.console.ring-bind-to-glasses", { JSONObject().put("rightMac", rightMac.trim()).put("leftMac", leftMac.trim()).put("modeled", session?.isEmulator == true) }, rightMac.isNotBlank() && leftMac.isNotBlank())
+            }
+            "/apps/dashboard" -> DashboardPanel(session != null, snapshot?.dashboard, features?.status, ::send)
+        }
+        snapshot?.let { state ->
+            if (state.pendingAppService != null) Text("Device request pending: service ${state.pendingAppService}")
+            when (path) {
+                "/apps/conversate" -> features?.let { ConversationReport(it.conversation) }
+                "/apps/terminal" -> Text(state.terminalSession?.let { "Terminal session $it" } ?: "No active terminal session")
+                "/apps/health-device" -> {
+                    Text("Audio report: ${if (state.audioReportActive) "active" else "inactive"}${state.audioReportResult?.let(::audioReportResult).orEmpty()}")
+                    when (state.audioReportErrorCode) {
+                        dev.h82.evenrealities.bindings.AudioReportErrorCode.REJECTED -> Text("The glasses rejected the audio report.")
+                        dev.h82.evenrealities.bindings.AudioReportErrorCode.TIMEOUT -> Text("The glasses did not confirm the audio report in time.")
+                        null -> Unit
+                    }
+                }
+            }
+        }
+        if (status.isNotBlank()) Text(status)
+        if (lastEvent.isNotBlank()) Text("Last device event: $lastEvent", style = MaterialTheme.typography.bodySmall)
+    }
+}
+
+private fun audioReportResult(code: ULong): String = when (code) {
+    0uL -> " · no result"
+    1uL -> " · completed"
+    2uL -> " · canceled"
+    else -> " · result $code"
+}
+
+internal fun healthOperationLabel(phase: R1ActionPhase, error: String?, code: R1ActionErrorCode? = null): String? = when (phase) {
+    R1ActionPhase.IDLE -> null
+    R1ActionPhase.PENDING -> "Ring operation pending"
+    R1ActionPhase.SUBMITTED -> "Ring write submitted; awaiting device confirmation"
+    R1ActionPhase.SUCCEEDED -> "Ring operation completed"
+    R1ActionPhase.FAILED -> when (code) {
+        R1ActionErrorCode.ACK_TIMEOUT -> "Ring operation timed out waiting for confirmation."
+        R1ActionErrorCode.ACK_REJECTED -> "Ring rejected the operation."
+        R1ActionErrorCode.TRANSPORT -> "Ring connection failed. Reconnect and retry."
+        R1ActionErrorCode.UNSUPPORTED -> "This ring firmware does not support the operation."
+        R1ActionErrorCode.PROTOCOL -> "The ring returned an invalid response."
+        else -> "Ring operation failed${error?.let { ": $it" }.orEmpty()}"
+    }
+    R1ActionPhase.CANCELLED -> if (error?.contains("R1 disconnected", ignoreCase = true) == true) "Ring operation failed: R1 disconnected" else "Ring operation cancelled${error?.let { ": $it" }.orEmpty()}"
+}

@@ -1,0 +1,47 @@
+{
+  "inputs": [
+    ".cargo/config.toml",
+    "Cargo.lock",
+    "Cargo.toml",
+    "android/app/build.gradle.kts",
+    "android/app/src/main",
+    "android/build.gradle.kts",
+    "android/gradle.properties",
+    "android/gradle/wrapper",
+    "android/gradlew",
+    "android/host-testing/build.gradle.kts",
+    "android/sdk/build.gradle.kts",
+    "android/sdk/src/main",
+    "android/settings.gradle.kts",
+    "android/testing/build.gradle.kts",
+    "crates/bindgen/Cargo.toml",
+    "crates/bindgen/src",
+    "crates/even-lc3/Cargo.toml",
+    "crates/even-lc3/build.rs",
+    "crates/even-lc3/cpp",
+    "crates/even-lc3/src",
+    "crates/even-protocol/Cargo.toml",
+    "crates/even-protocol/src",
+    "crates/even-sdk/Cargo.toml",
+    "crates/even-sdk/src",
+    "crates/even-sdk/uniffi.toml",
+    "rust-toolchain.toml",
+    "tools/bindings.py"
+  ],
+  "environment": ["ANDROID_HOME", "ANDROID_NDK_HOME", "EVEN_EMULATOR_WS_URL"],
+  "settings": {
+    "commands": [
+      [
+        "python3",
+        "tools/bindings.py",
+        "android"
+      ],
+      [
+        "android/gradlew",
+        "-p",
+        "android",
+        ":app:assembleRelease"
+      ]
+    ]
+  }
+}

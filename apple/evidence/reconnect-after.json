@@ -1,0 +1,23 @@
+{
+  "event_counts": {
+    "g2/boot_stage": 5,
+    "g2/nema": 2620,
+    "g2/uart1": 238,
+    "r1/r1logs": 168,
+    "r1/r1logb": 4,
+    "g2/power": 1,
+    "g2/wire_in": 8,
+    "g2/phone_link_up": 2,
+    "g2/phone_att_write": 8,
+    "g2/wire_out": 22,
+    "r1/wire_in": 4,
+    "r1/wire_out": 12
+  },
+  "command_counts": {
+    "scan_start": 1,
+    "scan_stop": 1,
+    "connect": 6,
+    "request_mtu": 6,
+    "subscribe": 10
+  }
+}

@@ -1,0 +1,9800 @@
+{
+ "enums": {
+  "APPRequestSettingType": {
+   "0": "APP_REQUIRE_BRIGHTNESS_INFO",
+   "1": "APP_REQUIRE_BASIC_SETTING"
+  },
+  "AppReceiveFLAG": {
+   "0": "APP_RECEIVED_SUCCESS",
+   "1": "APP_PARAMETER_ERROR"
+  },
+  "App_Respond_Flag": {
+   "0": "APP_RESPOND_SUCCESS",
+   "1": "APP_RESPOND_PARAMETER_ERROR"
+  },
+  "ApplicationType": {
+   "0": "app_unable",
+   "1": "app_menu"
+  },
+  "AudioReportCommandId": {
+   "0": "AUDIO_REPORT_NONE",
+   "1": "AUDIO_REPORT_CONTROL",
+   "161": "AUDIO_REPORT_STATUS_NOTIFY",
+   "162": "AUDIO_REPORT_COMM_RESP"
+  },
+  "AudioReportCtrlCmd": {
+   "0": "AUDIO_REPORT_CMD_NONE",
+   "1": "AUDIO_REPORT_CMD_START",
+   "2": "AUDIO_REPORT_CMD_STOP"
+  },
+  "AudioReportErrorCode": {
+   "0": "AUDIO_REPORT_SUCCESS",
+   "1": "AUDIO_REPORT_ERR_FAIL"
+  },
+  "AudioReportResult": {
+   "0": "AUDIO_REPORT_RESULT_NONE",
+   "1": "AUDIO_REPORT_RESULT_COMPLETED",
+   "2": "AUDIO_REPORT_RESULT_CANCELED",
+   "3": "AUDIO_REPORT_RESULT_FAILED"
+  },
+  "ConversateCommandId": {
+   "0": "CONVERSATE_NONE",
+   "1": "CONVERSATE_CONTROL",
+   "161": "CONVERSATE_STATUS_NOTIFY",
+   "162": "CONVERSATE_COMM_RESP",
+   "163": "CONVERSATE_TAG_TRACKING_DATA",
+   "164": "CONVERSATE_OS_REQUEST_INTERFACE_SWITCH",
+   "165": "CONVERSATE_APP_RESPONSE_INTERFACE_SWITCH",
+   "166": "CONVERSATE_OS_REQUEST_LANG_SWITCH",
+   "167": "CONVERSATE_APP_RESPONSE_LANG_SWITCH",
+   "168": "CONVERSATE_OS_REQUEST_END_SESSION",
+   "2": "CONVERSATE_PREP_NOTE_LIST_REQUEST",
+   "255": "CONVERSATE_HEART_BEAT",
+   "3": "CONVERSATE_PREP_NOTE_LIST",
+   "4": "CONVERSATE_PREP_NOTE_SELECT",
+   "5": "CONVERSATE_TAG_DATA",
+   "6": "CONVERSATE_TRANSCRIBE_DATA",
+   "7": "CONVERSATE_PREP_NOTE_PACKET"
+  },
+  "ConversateCtrlCmd": {
+   "0": "CMD_NONE",
+   "1": "START",
+   "2": "CLOSE",
+   "3": "PAUSE",
+   "4": "RESUME",
+   "5": "CONFIG"
+  },
+  "ConversateErrorCode": {
+   "0": "CONVERSATE_SUCCESS",
+   "1": "CONVERSATE_ERR_FAIL",
+   "2": "CONVERSATE_ERR_NETWORK",
+   "3": "CONVERSATE_ERR_FALLBACK_FAIL"
+  },
+  "ConversateProStatus": {
+   "0": "PRO_STATUS_NORMAL",
+   "1": "PRO_STATUS_PRO",
+   "2": "PRO_STATUS_NO_QUOTA"
+  },
+  "ConversateStartProStatus": {
+   "0": "normal",
+   "1": "pro",
+   "2": "noQuota"
+  },
+  "ConversateTagType": {
+   "0": "TAG_TYPE_GENERAL",
+   "1": "TAG_TYPE_KNOWLEDGE",
+   "10": "TAG_TYPE_MEMORY_EVEN_AI",
+   "11": "TAG_TYPE_PROFILE",
+   "12": "TAG_TYPE_FREE_KNOWLEDGE",
+   "13": "TAG_TYPE_QUESTION",
+   "14": "TAG_TYPE_IDEA",
+   "2": "TAG_TYPE_COMPREHENSION",
+   "3": "TAG_TYPE_EXPRESSION",
+   "4": "TAG_TYPE_EXECUTION",
+   "5": "TAG_TYPE_VERIFICATION",
+   "6": "TAG_TYPE_COMPUTATION",
+   "7": "TAG_TYPE_MEMORY_CALENDAR",
+   "8": "TAG_TYPE_MEMORY_CONVERSATE",
+   "9": "TAG_TYPE_MEMORY_KNOWLEDGE_BASE"
+  },
+  "DashboardReceiveFLAG": {
+   "0": "DASHBOARD_RECEIVED_SUCCESS",
+   "1": "DASHBOARD_PARAMETER_ERROR",
+   "2": "DASHBOARD_NEWS_VERSION_ERROR"
+  },
+  "Device_Respond_Flag": {
+   "0": "DEVICE_RESPOND_SUCCESS",
+   "1": "DEVICE_RESPOND_PARAMETER_ERROR"
+  },
+  "EvenHub_Cmd_List": {
+   "0": "APP_REQUEST_CREATE_STARTUP_PAGE_PACKET",
+   "1": "OS_RESPONSE_CREATE_STARTUP_PAGE_PACKET",
+   "10": "OS_RESPONSE_SHUTDOWN_PAGE_PACKET",
+   "11": "OS_PRIVATE_EVENT_PACKET",
+   "12": "APP_REQUEST_HEARTBEAT_PACKET",
+   "13": "OS_RESPONSE_HEARTBEAT_PACKET",
+   "14": "OS_PRIVATE_SYSTEM_EVENT_PACKET",
+   "15": "APP_REQUEST_AUDIO_CTR_PACKET",
+   "16": "OS_RESPONSE_AUDIO_CTR_PACKET",
+   "17": "OS_NOTIFY_MENU_STARTUP_PACKET",
+   "18": "APP_RESPONSE_MENU_STARTUP_FAILED_PACKET",
+   "19": "APP_REQUEST_OPEN_IMU_PACKET",
+   "2": "OS_NOITY_EVENT_TO_APP_PACKET",
+   "20": "OS_RESPONSE_IMU_PACKET",
+   "21": "OS_NOTIFY_MENU_ITEM_CLICK_PACKET",
+   "22": "OS_NOTIFY_MENU_SUBITEM_SWITCH_PACKET",
+   "23": "APP_RESPONSE_MENU_SUBITEM_SWITCH_PACKET",
+   "3": "APP_UPDATE_IMAGE_RAW_DATA_PACKET",
+   "4": "OS_RESPONSE_IMAGE_RAW_DATA_PACKET",
+   "5": "APP_UPDATE_TEXT_DATA_PACKET",
+   "6": "OS_RESPONSE_TEXT_DATA_PACKET",
+   "7": "APP_REQUEST_REBUILD_PAGE_PACKET",
+   "8": "OS_RESPONSE_REBUILD_PAGE_PACKET",
+   "9": "APP_REQUEST_SHUTDOWN_PAGE_PACKET"
+  },
+  "EvenHub_ErrorCode_List": {
+   "0": "APP_REQUEST_CREATE_PAGE_SUCCESS",
+   "1": "APP_REQUEST_CREATE_INVAILD_CONTAINER",
+   "10": "APP_REQUEST_UPGRADE_SHUTDOWN_SUCCESS",
+   "11": "APP_REQUEST_UPGRADE_SHUTDOWN_FAILED",
+   "12": "APP_REQUEST_UPGRADE_HEARTBEAT_PACKET_SUCCESS",
+   "13": "APP_REQUEST_AUDIO_CTR_SUCCESS",
+   "14": "APP_REQUEST_AUDIO_CTR_FAILED",
+   "2": "APP_REQUEST_CREATE_OVERSIZE_RESPONSE_CONTAINER",
+   "3": "APP_REQUEST_CREATE_OUTOFMEMORY_CONTAINER",
+   "4": "APP_REQUEST_UPGRADE_IMAGE_RAW_DATA_SUCCESS",
+   "5": "APP_REQUEST_UPGRADE_IMAGE_RAW_DATA_FAILED",
+   "6": "APP_REQUEST_REBUILD_PAGE_SUCCESS",
+   "7": "APP_REQUEST_REBUILD_PAGE_FAILD",
+   "8": "APP_REQUEST_UPGRADE_TEXT_DATA_SUCCESS",
+   "9": "APP_REQUEST_UPGRADE_TEXT_DATA_FAILED"
+  },
+  "EventSourceType": {
+   "0": "TOUCH_EVENT_FORM_DUMMY_NULL",
+   "1": "TOUCH_EVENT_FROM_GLASSES_R",
+   "2": "TOUCH_EVENT_FROM_RING",
+   "3": "TOUCH_EVENT_FROM_GLASSES_L"
+  },
+  "HealthDto": {
+   "2": "STEPS",
+   "3": "CALORIES",
+   "4": "SLEEP",
+   "5": "HEART_RATE",
+   "6": "BLOOD_OXYGEN",
+   "8": "HRV"
+  },
+  "Menu_Cmd_List": {
+   "0": "APP_SEND_MENU_INFO",
+   "1": "OS_RESPONSE_MENU_INFO"
+  },
+  "NavigationDeviceAction": {
+   "0": "menu",
+   "1": "select",
+   "2": "close",
+   "3": "review",
+   "4": "compass",
+   "5": "compassStart",
+   "6": "compassComplete",
+   "7": "switchMode",
+   "8": "endSession"
+  },
+  "Navigation_Cmd_list": {
+   "0": "APP_SEND_HEARTBEAT_CMD",
+   "1": "OS_NOTIFY_MENU_STARTUP_REQUEST_LOCATION_LIST",
+   "10": "APP_REQUEST_RECALCULATING_LOCATION_START",
+   "11": "APP_REQUEST_NAVIGATION_COMPLETE",
+   "12": "APP_REQUEST_EXIT",
+   "13": "OS_NOTIFY_EXIT",
+   "14": "OS_NOTIFY_REVIEW_CHANGED",
+   "15": "OS_NOTIFY_COMPASS_CHANGED",
+   "16": "OS_NOTIFY_COMPASS_CALIBRATE_STRAT",
+   "17": "OS_NOTIFY_COMPASS_CALIBRATE_COMPLETE",
+   "18": "OS_NOTIFY_REQUEST_SWITCH_TRANSPORT_METHOD",
+   "19": "APP_RESPONSE_SWITCH_TRANSPORT_METHOD",
+   "2": "APP_RESPONSE_LOCATION_LIST",
+   "20": "OS_NOTIFY_REQUEST_END_SESSION",
+   "3": "APP_RESPONSE_LOCATION_NONE",
+   "4": "OS_NOTIFY_LOCATION_SELECTED",
+   "5": "APP_REQUEST_START_UP",
+   "6": "APP_SEND_ERROR_INFO_MSG",
+   "7": "APP_SEND_BASIC_INFO",
+   "8": "APP_SNED_MINI_MAP_FILE",
+   "9": "APP_SEND_MAX_MAP_FILE"
+  },
+  "NewsNotifyEvent": {
+   "0": "WIDGET_EXPAND_LISTPAGE_EVENT",
+   "1": "LISTPAGE_BACK_WIDGET_EVENT",
+   "2": "LISTPAGE_SCROLL_EVENT",
+   "3": "LISTPAGE_EXPAND_TEXTPAGE_EVENT",
+   "4": "TEXTPAGE_BACK_LISTPAGE_EVENT"
+  },
+  "NoteBatchDir": {
+   "0": "NOTE_DIR_INIT",
+   "1": "NOTE_DIR_UP",
+   "2": "NOTE_DIR_DOWN"
+  },
+  "NoteBatchStatus": {
+   "0": "NOTE_BATCH_OK",
+   "1": "NOTE_BATCH_NO_MORE",
+   "2": "NOTE_BATCH_FAILED"
+  },
+  "NoteCommandId": {
+   "0": "NOTE_NONE",
+   "1": "NOTE_LIST_ITEM",
+   "161": "NOTE_STATUS_NOTIFY",
+   "162": "NOTE_LIST_REQUEST",
+   "163": "NOTE_DETAIL_REQUEST",
+   "164": "NOTE_DETAIL_PAGE_REQUEST",
+   "165": "NOTE_PAGE_LOAD_DONE",
+   "166": "NOTE_COMM_RESP",
+   "167": "NOTE_DRAFT_CONTROL",
+   "168": "NOTE_DRAFT_VOICE_CONTROL",
+   "2": "NOTE_DETAIL_META",
+   "3": "NOTE_DETAIL_PAGE",
+   "4": "NOTE_CONTROL",
+   "5": "NOTE_DRAFT_ASR_RESULT",
+   "6": "NOTE_NETWORK_STATUS"
+  },
+  "NoteCtrlCmd": {
+   "0": "NOTE_CTRL_NONE",
+   "1": "NOTE_CTRL_START",
+   "2": "NOTE_CTRL_CLOSE",
+   "3": "NOTE_CTRL_CLEAR_ALL",
+   "4": "NOTE_CTRL_REFRESH",
+   "5": "NOTE_CTRL_DETAIL_INVALID"
+  },
+  "NoteDraftControlAction": {
+   "0": "NOTE_DRAFT_CONTROL_NONE",
+   "1": "NOTE_DRAFT_CONTROL_CREATE",
+   "2": "NOTE_DRAFT_CONTROL_UNDO",
+   "3": "NOTE_DRAFT_CONTROL_SAVE",
+   "4": "NOTE_DRAFT_CONTROL_DISCARD"
+  },
+  "NoteDraftVoiceAction": {
+   "0": "NOTE_DRAFT_VOICE_NONE",
+   "1": "NOTE_DRAFT_VOICE_START",
+   "2": "NOTE_DRAFT_VOICE_STOP_MANUAL",
+   "3": "NOTE_DRAFT_VOICE_STOP_TIMEOUT"
+  },
+  "NoteEntry": {
+   "0": "NOTE_ENTRY_NONE",
+   "1": "NOTE_ENTRY_SHORTCUT_FOREGROUND",
+   "2": "NOTE_ENTRY_BACKGROUND"
+  },
+  "NoteUpdateType": {
+   "0": "NOTE_UPDATE_UNKNOWN",
+   "1": "NOTE_UPDATE_FULL",
+   "2": "NOTE_UPDATE_MODIFY"
+  },
+  "NoteVoicePreviewState": {
+   "0": "idle"
+  },
+  "OsEventTypeList": {
+   "0": "CLICK_EVENT",
+   "1": "SCROLL_TOP_EVENT",
+   "10": "LONG_PRESS_RELEASE_EVENT",
+   "2": "SCROLL_BOTTOM_EVENT",
+   "3": "DOUBLE_CLICK_EVENT",
+   "4": "FOREGROUND_ENTER_EVENT",
+   "5": "FOREGROUND_EXIT_EVENT",
+   "6": "ABNORMAL_EXIT_EVENT",
+   "7": "SYSTEM_EXIT_EVENT",
+   "8": "IMU_DATA_REPORT",
+   "9": "LONG_PRESS_EVENT"
+  },
+  "PageType": {
+   "0": "PAGE_TYPE_UNKNOWN",
+   "1": "PAGE_TYPE_DASHBOARD_MAIN",
+   "2": "PAGE_TYPE_NEWS_EXPANDED",
+   "3": "PAGE_TYPE_STOCK_EXPANDED",
+   "4": "PAGE_TYPE_CALENDAR_EXPANDED",
+   "5": "PAGE_TYPE_QUICKLIST_EXPANDED",
+   "6": "PAGE_TYPE_HEALTH_EXPANDED",
+   "7": "PAGE_TYPE_NOTE_EXPANDED",
+   "8": "PAGE_TYPE_NOTE_DETAIL",
+   "9": "PAGE_TYPE_USER_EXT_EXPANDED"
+  },
+  "PageWidgetType": {
+   "0": "PAGE_WIDGET_UNKNOWN",
+   "1": "PAGE_WIDGET_NEWS",
+   "2": "PAGE_WIDGET_STOCK",
+   "3": "PAGE_WIDGET_SCHEDULE",
+   "4": "PAGE_WIDGET_QUICKLIST",
+   "5": "PAGE_WIDGET_HEALTH",
+   "6": "PAGE_WIDGET_NOTE",
+   "7": "PAGE_WIDGET_USER_EXT"
+  },
+  "ProtoFirmwareUpgradeConfiguration_FirmwareUpgradeMode": {
+   "0": "TEST_ONLY",
+   "1": "CONFIRM_ONLY",
+   "2": "TEST_AND_CONFIRM",
+   "3": "UPLOAD_ONLY"
+  },
+  "ProtoFirmwareUpgradeConfiguration_ImageUploadAlignment": {
+   "0": "DISABLED",
+   "1": "TWO_BYTE",
+   "2": "FOUR_BYTE",
+   "3": "EIGHT_BYTE",
+   "4": "SIXTEEN_BYTE"
+  },
+  "ProtoLogMessage_LogCategory": {
+   "0": "TRANSPORT",
+   "1": "CONFIG",
+   "2": "CRASH",
+   "3": "DEFAULT",
+   "4": "FS",
+   "5": "IMAGE",
+   "6": "LOG",
+   "7": "RUN_TEST",
+   "8": "STATS",
+   "9": "DFU"
+  },
+  "ProtoLogMessage_LogLevel": {
+   "0": "DEBUG",
+   "1": "VERBOSE",
+   "2": "INFO",
+   "3": "APPLICATION",
+   "4": "WARNING",
+   "5": "ERROR"
+  },
+  "ProtoUpdateStateChanges_FirmwareUpgradeState": {
+   "0": "NONE",
+   "1": "VALIDATE",
+   "2": "UPLOAD",
+   "3": "TEST",
+   "4": "RESET",
+   "5": "CONFIRM",
+   "6": "SUCCESS",
+   "7": "REQUEST_MCU_MGR_PARAMETERS",
+   "8": "ERASE_APP_SETTINGS",
+   "9": "BOOTLOADER_INFO"
+  },
+  "SID": {
+   "0": "UI_DEFAULT_APP_ID",
+   "1": "UI_BACKGROUND_DASHBOARD_APP_ID",
+   "10": "UI_TRANSCRIBE_APP_ID",
+   "11": "UI_CONVERSATE_APP_ID",
+   "12": "UI_QUICKLIST_APP_ID",
+   "128": "UX_DEVICE_SETTINGS_APP_ID",
+   "129": "UX_GLASSES_CASE_APP_ID",
+   "13": "SERVICE_SYNC_INFO_APP_ID",
+   "14": "UI_HEALTH_APP_ID",
+   "144": "UX_RING_ROW_DATA_ID",
+   "145": "UX_RING_DATA_RELAY_ID",
+   "15": "UI_LOGGER_APP_ID",
+   "16": "UI_ONBOARDING_APP_ID",
+   "17": "UI_TRACEPOINT_APP_ID",
+   "18": "UI_NOTE_APP_ID",
+   "19": "UI_AUDIO_REPORT_APP_ID",
+   "192": "UX_OTA_TRANSMIT_CMD_ID",
+   "193": "UX_OTA_TRANSMIT_RAW_DATA_ID",
+   "194": "UX_OTA_EXPORT_FILE_CMD_ID",
+   "195": "UX_OTA_EXPORT_FILE_RAW_DATA_ID",
+   "196": "UX_EVEN_FILE_SERVICE_CMD_SEND_ID",
+   "197": "UX_EVEN_FILE_SERVICE_RAW_SEND_DATA_ID",
+   "198": "UX_EVEN_FILE_SERVICE_CMD_EXPORT_ID",
+   "199": "UX_EVEN_FILE_SERVICE_RAW_EXPORT_DATA_ID",
+   "224": "UI_BACKGROUND_EVENHUB_APP_ID",
+   "255": "INVALID_SERVICE_ID",
+   "3": "UI_FOREGROUND_MEUN_ID",
+   "31": "SERVICE_MODULE_DASHBOARD_EXT_APP_ID",
+   "32": "SERVICE_MODULE_CONFIGURE_APP_ID",
+   "33": "UI_FOREGROUND_SYSTEM_ALERT_APP_ID",
+   "34": "UI_FOREGROUND_SYSTEM_CLOSE_APP_ID",
+   "4": "UI_FOREGROUND_NOTIFICATION_ID",
+   "48": "UI_TERMINAL_APP_ID",
+   "5": "UI_TRANSLATE_APP_ID",
+   "6": "UI_TELEPROMPT_APP_ID",
+   "7": "UI_FOREGROUND_EVEN_AI_ID",
+   "8": "UI_BACKGROUND_NAVIGATION_ID",
+   "9": "UI_SETTING_APP_ID"
+  },
+  "ShortcutApplicationType": {
+   "0": "SHORTCUT_APP_NONE",
+   "1": "SHORTCUT_APP_EVEN_AI",
+   "10": "SHORTCUT_APP_TERMINAL",
+   "11": "SHORTCUT_APP_NOTE",
+   "12": "SHORTCUT_APP_EVENHUB",
+   "2": "SHORTCUT_APP_MENU",
+   "3": "SHORTCUT_APP_QUICK_NOTE",
+   "4": "SHORTCUT_APP_QUICKLIST",
+   "5": "SHORTCUT_APP_NOTIFICATION",
+   "6": "SHORTCUT_APP_CONVERSATE",
+   "7": "SHORTCUT_APP_TRANSLATE",
+   "8": "SHORTCUT_APP_TELEPROMPT",
+   "9": "SHORTCUT_APP_NAVIGATE"
+  },
+  "Shortcut_Glasses_Target": {
+   "0": "SHORTCUT_GLASSES_NONE",
+   "1": "SHORTCUT_GLASSES_LEFT",
+   "2": "SHORTCUT_GLASSES_RIGHT"
+  },
+  "StatusCode": {
+   "0": "SUCCESS",
+   "1": "FAILED"
+  },
+  "StatusType": {
+   "0": "STATUS_UNKNOWN",
+   "1": "STATUS_WEATHER",
+   "2": "STATUS_MESSAGE",
+   "3": "STATUS_Power",
+   "4": "STATUS_HEALTH"
+  },
+  "Sync_Info_Cmd_list": {
+   "0": "APP_REQUEST_SYNC_INFO",
+   "1": "OS_NOTIFY_SYNC_INFO"
+  },
+  "SystmEventCommandList": {
+   "0": "SYSTEM_ENTER_TIMEOUT_PAGE_EVENT",
+   "1": "SYSTEM_TIMEOUT_PAGE_EXIT_EVENT"
+  },
+  "TelepromptCommandId": {
+   "0": "TELEPROMPT_NONE",
+   "1": "TELEPROMPT_CONTROL",
+   "161": "TELEPROMPT_STATUS_NOTIFY",
+   "162": "TELEPROMPT_FILE_LIST_REQUEST",
+   "163": "TELEPROMPT_FILE_SELECT",
+   "164": "TELEPROMPT_PAGE_DATA_REQUEST",
+   "165": "TELEPROMPT_PAGE_SCROLL_SYNC",
+   "166": "TELEPROMPT_COMM_RESP",
+   "167": "TELEPROMPT_PAGE_LOAD_DONE",
+   "168": "TELEPROMPT_OS_REQUEST_MODE_SWITCH",
+   "169": "TELEPROMPT_APP_RESPONSE_MODE_SWITCH",
+   "170": "TELEPROMPT_OS_REQUEST_END_SESSION",
+   "2": "TELEPROMPT_FILE_LIST",
+   "255": "TELEPROMPT_HEART_BEAT",
+   "3": "TELEPROMPT_PAGE_DATA",
+   "4": "TELEPROMPT_PAGE_AI_SYNC",
+   "5": "TELEPROMPT_APP_UPDATE_GLOBAL_MODE"
+  },
+  "TelepromptCtrlCmd": {
+   "0": "CMD_NONE",
+   "1": "START",
+   "2": "PAUSE",
+   "3": "RESUME",
+   "4": "CLOSE"
+  },
+  "TelepromptErrorCode": {
+   "0": "TELEPROMPT_SUCCESS",
+   "1": "TELEPROMPT_ERR_FAIL",
+   "2": "TELEPROMPT_ERR_CLOSED",
+   "3": "TELEPROMPT_ERR_REPEATED_MESSAGE",
+   "4": "TELEPROMPT_ERR_PD_DECODE_FAIL",
+   "5": "TELEPROMPT_ERR_FALLBACK_FAIL",
+   "6": "TELEPROMPT_ERR_DICTATION_ACCESS_REQUIRED"
+  },
+  "TelepromptMode": {
+   "0": "MODE_AI",
+   "1": "MODE_MANUAL",
+   "2": "MODE_AUTO"
+  },
+  "TelepromptScrollMode": {
+   "0": "SCROLL_MODE_CONTINUOUS",
+   "1": "SCROLL_MODE_PAGINATION",
+   "2": "SCROLL_MODE_DISABLED"
+  },
+  "TemperatureUnit": {
+   "0": "TEMP_UNIT_UNKNOWN",
+   "1": "TEMP_UNIT_CELSIUS",
+   "2": "TEMP_UNIT_FAHRENHEIT"
+  },
+  "TerminalCommandId": {
+   "0": "TERMINAL_NONE",
+   "1": "TERMINAL_OPEN",
+   "10": "TERMINAL_SESSION_CHANGE",
+   "11": "TERMINAL_NEW_SESSION_RESULT",
+   "12": "TERMINAL_CONTENT_SYNC",
+   "13": "TERMINAL_NEW_SESSION_START",
+   "161": "TERMINAL_START_REQUEST",
+   "162": "TERMINAL_VOICE_INPUT",
+   "163": "TERMINAL_QUERY_REPLY",
+   "164": "TERMINAL_AGENT_INTERRUPT",
+   "165": "TERMINAL_SESSION_SWITCH_REQUEST",
+   "166": "TERMINAL_NEW_SESSION_REQUEST",
+   "167": "TERMINAL_DISPLAY_STATE_NOTIFY",
+   "168": "TERMINAL_NEW_SESSION_CANCEL",
+   "169": "TERMINAL_LIST_FOCUS",
+   "170": "TERMINAL_OVERLAY_FOCUS",
+   "171": "TERMINAL_EXIT_NOTIFY",
+   "172": "TERMINAL_AGENT_FILTER_SYNC",
+   "173": "TERMINAL_AWAIT_USER_DISMISS",
+   "174": "TERMINAL_THINKING_WORD_SYNC",
+   "2": "TERMINAL_CLOSE",
+   "240": "TERMINAL_COMM_RESP",
+   "255": "TERMINAL_HEART_BEAT",
+   "3": "TERMINAL_ASR_RESULT",
+   "4": "TERMINAL_SESSION_STATE_UPDATE",
+   "5": "TERMINAL_CONTENT_UPSERT",
+   "6": "TERMINAL_QUERY",
+   "7": "TERMINAL_ERROR_MSG",
+   "8": "TERMINAL_SESSION_LIST_UPDATE",
+   "9": "TERMINAL_SESSION_SWITCH_RESULT"
+  },
+  "TerminalContentKind": {
+   "0": "CONTENT_KIND_UNSPECIFIED",
+   "1": "CONTENT_KIND_USER_INPUT",
+   "2": "CONTENT_KIND_AGENT_RESULT",
+   "3": "CONTENT_KIND_TOOL_ACTIVITY",
+   "4": "CONTENT_KIND_QUERY",
+   "5": "CONTENT_KIND_ANSWER"
+  },
+  "TerminalContentSyncPhase": {
+   "0": "CONTENT_SYNC_PHASE_UNSPECIFIED",
+   "1": "CONTENT_SYNC_PHASE_BEGIN",
+   "2": "CONTENT_SYNC_PHASE_END"
+  },
+  "TerminalDisplayStateNotify": {
+   "0": "DISPLAY_STATE_NONE",
+   "1": "DISPLAY_STATE_OFF",
+   "2": "DISPLAY_STATE_SESSION_LIST",
+   "3": "DISPLAY_STATE_SESSION_ACTIVE",
+   "4": "DISPLAY_STATE_NEW_SESSION_PENDING"
+  },
+  "TerminalErrorCode": {
+   "0": "TERMINAL_SUCCESS",
+   "1": "TERMINAL_ERR_FAIL",
+   "2": "TERMINAL_ERR_ASR_FAILED",
+   "3": "TERMINAL_ERR_NO_HOST",
+   "4": "TERMINAL_ERR_HOST_OFFLINE"
+  },
+  "TerminalOperationResultCode": {
+   "0": "OPERATION_RESULT_UNSPECIFIED",
+   "1": "OPERATION_RESULT_SUCCESS",
+   "2": "OPERATION_RESULT_FAILED"
+  },
+  "TerminalOverlayKind": {
+   "0": "OVERLAY_NONE",
+   "1": "OVERLAY_INTERRUPT_CONFIRM",
+   "2": "OVERLAY_VOICE_INPUT",
+   "3": "OVERLAY_QUERY"
+  },
+  "TerminalSessionState": {
+   "0": "SESSION_STATE_UNSPECIFIED",
+   "1": "SESSION_STATE_IDLE",
+   "2": "SESSION_STATE_THINKING",
+   "3": "SESSION_STATE_TOOL",
+   "4": "SESSION_STATE_RESPONDING",
+   "5": "SESSION_STATE_AWAIT_USER"
+  },
+  "TerminalVoiceCmd": {
+   "0": "VOICE_CMD_NONE",
+   "1": "VOICE_START",
+   "2": "VOICE_STOP_MANUAL",
+   "3": "VOICE_STOP_TIMEOUT",
+   "4": "VOICE_CONFIRM",
+   "5": "VOICE_CANCEL"
+  },
+  "TranscribeCmd": {
+   "0": "CMD_NONE",
+   "1": "OPEN",
+   "2": "CLOSE",
+   "3": "PAUSE",
+   "4": "RESUME",
+   "5": "CONFIG"
+  },
+  "TranscribeEventType": {
+   "0": "recognizing",
+   "1": "recognized",
+   "2": "synthesizing",
+   "3": "sessionStarted",
+   "4": "sessionStopped",
+   "5": "speechStartDetected",
+   "6": "speechEndDetected",
+   "7": "canceled",
+   "8": "error"
+  },
+  "TranslateCmd": {
+   "0": "CMD_NONE",
+   "1": "OPEN",
+   "2": "CLOSE",
+   "3": "PAUSE",
+   "4": "RESUME"
+  },
+  "TranslateErrorCode": {
+   "0": "TRANSLATE_SUCCESS",
+   "1": "TRANSLATE_ERR_FAIL",
+   "2": "TRANSLATE_ERR_NETWORK",
+   "3": "TRANSLATE_ERR_NOT_SUPPORT",
+   "4": "TRANSLATE_ERR_FALLBACK_FAIL"
+  },
+  "TranslationEventType": {
+   "0": "recognizing",
+   "1": "recognized",
+   "2": "synthesizing",
+   "3": "sessionStarted",
+   "4": "sessionStopped",
+   "5": "speechStartDetected",
+   "6": "speechEndDetected",
+   "7": "canceled",
+   "8": "error"
+  },
+  "VectorTile_GeomType": {
+   "0": "UNKNOWN",
+   "1": "POINT",
+   "2": "LINESTRING",
+   "3": "POLYGON"
+  },
+  "WeatherType": {
+   "0": "WEATHER_UNKNOWN",
+   "1": "WEATHER_SUNNY",
+   "10": "WEATHER_MIST",
+   "11": "WEATHER_FOG",
+   "12": "WEATHER_DUST",
+   "13": "WEATHER_SQUAILS",
+   "14": "WEATHER_TORNADO",
+   "15": "WEATHER_FREEZING_RAIN",
+   "16": "WEATHER_NIGHT",
+   "2": "WEATHER_CLOUDS",
+   "3": "WEATHER_DRIZZLE",
+   "4": "WEATHER_HEAVY_DRIZZLE",
+   "5": "WEATHER_RAIN",
+   "6": "WEATHER_HEAVY_RAIN",
+   "7": "WEATHER_THUNDERSTORM",
+   "8": "WEATHER_THUNDER",
+   "9": "WEATHER_SNOW"
+  },
+  "WidgetType": {
+   "0": "WIDGET_UNKNOWN",
+   "1": "WIDGET_NEWS",
+   "2": "WIDGET_STOCK",
+   "3": "WIDGET_SCHEDULE",
+   "4": "WIDGET_QUICKLIST",
+   "5": "WIDGET_HEALTH"
+  },
+  "_Decision": {
+   "2": "AGENT_SWITCH_STALE",
+   "3": "AGENT_SWITCH_UNAVAILABLE"
+  },
+  "dashboard_ext_cmd_list": {
+   "0": "APP_REQUEST_PB_FILE_INFO",
+   "1": "OS_RESPONSE_PB_FILE_INFO",
+   "2": "APP_REQUEST_UPGRADE_PB_FILE",
+   "3": "OS_RESPONSE_UPGRADE_CMD",
+   "4": "OS_NOTIFY_PB_FILE_TRANSMIT_START",
+   "5": "APP_SEND_PB_FILE_DATA",
+   "6": "OS_RECEIVE_PB_FILE_DATA",
+   "7": "OS_NOITFY_PB_FILE_UPDATE_SUCCESS",
+   "8": "APP_UPDATE_WIDGET_CTX",
+   "9": "OS_RESPONSE_WIDGET_CTX"
+  },
+  "eAudCmd": {
+   "0": "AUD_CMD_NONE",
+   "1": "AUD_CMD_OPEN",
+   "2": "AUD_CMD_CLOSE",
+   "3": "AUD_CMD_PAUSE",
+   "4": "AUD_CMD_RESUME"
+  },
+  "eConnParamState": {
+   "0": "SLOW",
+   "1": "FAST"
+  },
+  "eDashboardCommandId": {
+   "0": "NONE_COMMAND",
+   "1": "Dashboard_Respond",
+   "10": "DEV_RESPONSE_NEWS_DATA",
+   "11": "DEV_REQUEST_NEWS_UPGRADE",
+   "12": "DEV_NOTIFY_NEWS_EVENT",
+   "13": "APP_REQUEST_CLEAR_ALL_DATA",
+   "14": "DEV_RESPONSE_CLEAR_ALL_DATA",
+   "2": "Dashboard_Receive",
+   "3": "APP_Respond",
+   "4": "APP_RECEIVE",
+   "5": "REQUEST_NEWS_INFO",
+   "6": "RESPONSE_NEWS_INFO",
+   "7": "APP_REQUEST_NEWS_INFO",
+   "8": "DEV_RESPONSE_NEWS_INFO",
+   "9": "APP_SEND_NEWS_DATA"
+  },
+  "eDevCfgCommandId": {
+   "0": "NONE_COMMAND",
+   "1": "CONNECT_PRO",
+   "10": "COMMAND_EXCEPTION",
+   "11": "SET_DEVICE_INFO",
+   "12": "GET_DEVICE_INFO",
+   "128": "TIME_SYNC",
+   "129": "AUD_CONTROL",
+   "13": "RESTORE_TO_FACTORY_SETTINGS",
+   "130": "HEARTBEAT_CFG_SET",
+   "131": "HEARTBEAT_CFG_GET",
+   "132": "HEARTBEAT_REPORT",
+   "14": "BASE_CONNECT_HEART_BEAT",
+   "15": "QUICK_RESTART",
+   "2": "SERVICE_PRO",
+   "255": "COMMAND_ERROR",
+   "3": "COMMAND_PRO",
+   "4": "AUTHENTICATION",
+   "5": "PIPE_ROLE_CHANGE",
+   "6": "RING_CONNECT_INFO",
+   "7": "BLE_CONNECT_PARAM",
+   "8": "DISCONNECT_INFO",
+   "9": "UNPAIR_INFO"
+  },
+  "eDevice": {
+   "0": "RING",
+   "1": "GLASSES",
+   "2": "RING_GLASSES",
+   "3": "PHONE_IOS",
+   "4": "PHONE_ANDROID"
+  },
+  "eDeviceConfigInfoItem": {
+   "0": "ALL_INFO",
+   "1": "DEVICE_BRIGHTNESS",
+   "2": "DEVICE_ANTI_SHAKE_ENABLE",
+   "3": "DEVICE_DISPLAY_MODE",
+   "4": "DEVICE_WORK_MODE",
+   "5": "DEVICE_WAKEUP_ANGLE",
+   "6": "DEVICE_GLASSES_SN",
+   "7": "DEVICE_DEVICE_SN",
+   "8": "DEVICE_BLE_MAC"
+  },
+  "eErrorCode": {
+   "0": "SUCCESS",
+   "1": "CRC",
+   "10": "HEAD_ID",
+   "11": "INVALID_LENGTH",
+   "12": "INVALID_SDID",
+   "13": "DUPLICATE_PACKET",
+   "2": "PKT_LOST",
+   "3": "TIMEOUT",
+   "4": "NO_RESOURCES",
+   "5": "PB_ERROR",
+   "6": "NULL",
+   "7": "FAIL",
+   "8": "NOT_SUPPORT",
+   "9": "SUPPORT",
+   "90": "RING_CONNECT_TIMEOUT"
+  },
+  "eEvenAIAgentSwitchResult": {
+   "0": "AGENT_SWITCH_SUCCESS",
+   "1": "AGENT_SWITCH_FAIL",
+   "2": "AGENT_SWITCH_STALE",
+   "3": "AGENT_SWITCH_UNAVAILABLE"
+  },
+  "eEvenAICommandId": {
+   "0": "NONE_COMMAND",
+   "1": "CTRL",
+   "10": "CONFIG",
+   "11": "HOME",
+   "12": "HISTORY",
+   "13": "AGENT_SYNC",
+   "14": "AGENT_MENU_REQUEST",
+   "15": "AGENT_SWITCH_REQUEST",
+   "16": "AGENT_SWITCH_RESPONSE",
+   "161": "COMM_RSP",
+   "17": "AGENT_SWITCH_INFO",
+   "2": "VAD_INFO",
+   "3": "ASK",
+   "4": "ANALYSE",
+   "5": "REPLY",
+   "6": "SKILL",
+   "7": "PROMPT",
+   "8": "EVENT",
+   "9": "HEARTBEAT"
+  },
+  "eEvenAIDisplayLayer": {
+   "0": "DISPLAY_LAYER_UNKNOWN",
+   "1": "DISPLAY_LAYER_FOREGROUND",
+   "2": "DISPLAY_LAYER_BACKGROUND"
+  },
+  "eEvenAIEvent": {
+   "0": "EVENT_NONE",
+   "1": "SCROLL",
+   "10": "HOME_REQUEST",
+   "2": "STREAM_COMPLETE",
+   "3": "SINGLE_CLICK",
+   "4": "DOUBLE_CLICK",
+   "5": "LONG_PRESS",
+   "6": "SKILL_ACTION_CONFIRM",
+   "7": "SKILL_ACTION_CONFIRM_TIMEOUT",
+   "8": "SKILL_ACTION_CANCEL",
+   "9": "SUGGESTION_CONFIRM"
+  },
+  "eEvenAIHistoryDirection": {
+   "0": "HISTORY_DIRECTION_UNKNOWN",
+   "1": "HISTORY_LATEST",
+   "2": "HISTORY_OLDER",
+   "3": "HISTORY_NEWER"
+  },
+  "eEvenAIHistoryPacketType": {
+   "0": "HISTORY_PACKET_UNKNOWN",
+   "1": "HISTORY_PAGE_REQUEST",
+   "2": "HISTORY_PAGE_ITEM",
+   "3": "HISTORY_PAGE_END",
+   "4": "HISTORY_TOPIC_UPSERT",
+   "5": "HISTORY_DELETE_RECORD",
+   "6": "HISTORY_DELETE_TOPIC"
+  },
+  "eEvenAIHistoryStatus": {
+   "0": "HISTORY_STATUS_OK",
+   "1": "HISTORY_STATUS_ERROR"
+  },
+  "eEvenAILongPressDuration": {
+   "0": "LONG_PRESS_DURATION_UNKNOWN",
+   "1": "LONG_PRESS_DURATION_SHORT",
+   "2": "LONG_PRESS_DURATION_LONG"
+  },
+  "eEvenAIPrompt": {
+   "0": "PROMPT_NONE",
+   "1": "NETWORK_ERR",
+   "10": "AGENT_DISCONNECTED",
+   "2": "BLE_DISCONNECT",
+   "3": "SERVER_ERR",
+   "4": "TROUBLE_UNDERSTAND",
+   "5": "COMMAND_UNSUPPORT",
+   "6": "AUDIO_ERROR",
+   "7": "ASR_SERVER_ERR",
+   "8": "AI_SERVER_ERR",
+   "9": "COMMAND_EXE_FAIL"
+  },
+  "eEvenAISkill": {
+   "0": "SKILL_NONE",
+   "1": "BRIGHTNESS",
+   "10": "CALENDAR",
+   "11": "EVENHUB",
+   "12": "TERMINAL",
+   "13": "EVEN_AI",
+   "2": "TRANSLATE_CTRL",
+   "3": "NOTIFICATION",
+   "4": "TELEPROMPT",
+   "5": "NAVIGATE",
+   "6": "CONVERSATE",
+   "7": "QUICKLIST",
+   "8": "AUTO_BRIGHTNESS",
+   "9": "NOTE"
+  },
+  "eEvenAISkillDistance": {
+   "0": "DISTANCE_NEAR",
+   "1": "DISTANCE_MIDDLE",
+   "2": "DISTANCE_FAR"
+  },
+  "eEvenAISkillFeature": {
+   "0": "FEATURE_NONE",
+   "1": "FEATURE_CONVERSATE",
+   "2": "FEATURE_TRANSLATE",
+   "3": "FEATURE_NAVIGATE",
+   "4": "FEATURE_TELEPROMPT",
+   "5": "FEATURE_EVENHUB",
+   "6": "FEATURE_TERMINAL",
+   "7": "FEATURE_EVEN_AI"
+  },
+  "eEvenAISkillSelectionMode": {
+   "0": "SELECTION_SINGLE",
+   "1": "SELECTION_MULTI"
+  },
+  "eEvenAIStatus": {
+   "0": "STATUS_UNKNOWN",
+   "1": "EVEN_AI_WAKE_UP",
+   "2": "EVEN_AI_ENTER",
+   "3": "EVEN_AI_EXIT",
+   "4": "EVEN_AI_STANDBY"
+  },
+  "eEvenAITriggerSource": {
+   "0": "TRIGGER_SOURCE_UNKNOWN",
+   "1": "TRIGGER_SOURCE_VOICE",
+   "2": "TRIGGER_SOURCE_LONG_PRESS",
+   "3": "TRIGGER_SOURCE_MENU"
+  },
+  "eEvenAIVADStatus": {
+   "0": "VAD_STATUS_UNKNOWN",
+   "1": "VAD_START",
+   "2": "VAD_END",
+   "3": "VAD_TIMEOUT"
+  },
+  "eEvenFileExportServiceCID": {
+   "0": "EVEN_FILE_SERVICE_CMD_EXPORT_START",
+   "1": "EVEN_FILE_SERVICE_CMD_EXPORT_DATA",
+   "2": "EVEN_FILE_SERVICE_CMD_EXPORT_RESULT_CHECK",
+   "3": "EVEN_FILE_SERVICE_CMD_EXPORT_CANCEL"
+  },
+  "eEvenFileSendServiceCID": {
+   "0": "EVEN_FILE_SERVICE_CMD_SEND_START",
+   "1": "EVEN_FILE_SERVICE_CMD_SEND_DATA",
+   "2": "EVEN_FILE_SERVICE_CMD_SEND_RESULT_CHECK"
+  },
+  "eEvenFileServiceRsp": {
+   "0": "EVEN_FILE_SERVICE_RSP_SUCCESS",
+   "1": "EVEN_FILE_SERVICE_RSP_START_ERR",
+   "2": "EVEN_FILE_SERVICE_RSP_DATA_CRC_ERR",
+   "3": "EVEN_FILE_SERVICE_RSP_FLASH_WRITE_ERR",
+   "4": "EVEN_FILE_SERVICE_RSP_TIMEOUT",
+   "5": "EVEN_FILE_SERVICE_RSP_NO_RESOURCES",
+   "6": "EVEN_FILE_SERVICE_RSP_RESULT_CHECK_FAIL",
+   "7": "EVEN_FILE_SERVICE_RSP_FAIL",
+   "8": "EVEN_FILE_SERVICE_RSP_CANCEL"
+  },
+  "eEvenFileServiceType": {
+   "0": "NOTIFICATION_JSON_WHITELIST",
+   "1": "ANDROID_MSG_JSON_NOTIFICATION",
+   "170": "OTHER_FILE",
+   "3": "TRACEPOINT_FILE"
+  },
+  "eGlassesCaseCommandId": {
+   "0": "NONE_COMMAND",
+   "1": "CASE_INFO"
+  },
+  "eGlassesLR": {
+   "0": "BOTH",
+   "1": "RIGHT",
+   "2": "LEFT"
+  },
+  "eHealthCommandId": {
+   "0": "NONE_COMMAND",
+   "1": "SINGLE_DATA",
+   "2": "MULT_DATA",
+   "3": "SINGLE_HIGHLIGHT",
+   "4": "MULT_HIGHLIGHT",
+   "5": "SLEEP_DETAIL"
+  },
+  "eHealthDataTrend": {
+   "0": "UNKNOWN_TREND",
+   "1": "UP_TREND",
+   "2": "STEADY_TREND",
+   "3": "DOWN_TREND"
+  },
+  "eHealthDataType": {
+   "0": "UNKNOWN_TYPE",
+   "1": "ALL",
+   "2": "STEPS",
+   "3": "CALORIES",
+   "4": "SLEEP",
+   "5": "HEART_RATE",
+   "6": "BLOOD_OXYGEN",
+   "7": "TEMPERATURE",
+   "8": "HRV",
+   "9": "PRODUCTIVITY"
+  },
+  "eHealthHighlightStatus": {
+   "0": "HL_UNKNOWN",
+   "1": "HL_HAS_ITEMS",
+   "2": "HL_ALL_NORMAL",
+   "3": "HL_NO_DATA"
+  },
+  "eHealthHistoryDataState": {
+   "0": "HEALTH_HISTORY_DATA_UNKNOWN",
+   "1": "HEALTH_HISTORY_DATA_NONE",
+   "2": "HEALTH_HISTORY_DATA_EXISTS"
+  },
+  "eHealthSleepState": {
+   "0": "SLEEP_STATE_UNKNOWN",
+   "1": "SLEEP_STATE_AWAKE",
+   "2": "SLEEP_STATE_ASLEEP"
+  },
+  "eNotificationCommandId": {
+   "0": "NONE_COMMAND",
+   "1": "NOTIFICATION_CTRL",
+   "161": "NOTIFICATION_COMM_RSP",
+   "2": "NOTIFICATION_IOS",
+   "3": "NOTIFICATION_WHITELIST_CTRL",
+   "4": "NOTIFICATION_WHITELIST_CHK"
+  },
+  "eOTATransmitCID": {
+   "0": "OTA_TRANSMIT_START",
+   "1": "OTA_TRANSMIT_INFORMATION",
+   "2": "OTA_TRANSMIT_FILE",
+   "3": "OTA_TRANSMIT_RESULT_CHECK",
+   "4": "OTA_TRANSMIT_NOTIFY"
+  },
+  "eOTATransmitRsp": {
+   "0": "OTA_RECV_RSP_SUCCESS",
+   "1": "OTA_RECV_RSP_HEADER_ERR",
+   "10": "OTA_RECV_RSP_FAIL",
+   "2": "OTA_RECV_RSP_PATH_ERR",
+   "3": "OTA_RECV_RSP_CRC_ERR",
+   "4": "OTA_RECV_RSP_TIMEOUT",
+   "5": "OTA_RECV_RSP_NO_RESOURCES",
+   "6": "OTA_RECV_RSP_FLASH_WRITE_ERR",
+   "7": "OTA_RECV_RSP_CHECK_FAIL",
+   "8": "OTA_RECV_RSP_UPDATING",
+   "9": "OTA_RECV_RSP_SYS_RESTART"
+  },
+  "eOnboardingCommandId": {
+   "0": "NONE_COMMAND",
+   "1": "CONFIG",
+   "2": "HEARTBEAT",
+   "3": "EVENT"
+  },
+  "eOnboardingEvent": {
+   "0": "UNKNOWN_EVENT",
+   "1": "GLS_WEAR_STATUS"
+  },
+  "eOnboardingProcessId": {
+   "0": "UNKNOWN_PROCESS",
+   "1": "START_UP",
+   "2": "TOUCH",
+   "3": "HEAD_UP",
+   "4": "FINISH"
+  },
+  "eOnboardingTouchSubProcessId": {
+   "0": "TOUCH_UNKNOWN_SUB_PROCESS",
+   "1": "TOUCH_ACTIVATE_DASHBOARD",
+   "2": "TOUCH_SWITCH_WIDGET",
+   "3": "TOUCH_EXPAND_WIDGET",
+   "4": "TOUCH_RETURN_TO_DASHBOARD",
+   "5": "TOUCH_ACCESS_MENU",
+   "6": "TOUCH_SELECT_FEATURE",
+   "7": "TOUCH_FEATURE_MENU",
+   "8": "TOUCH_EXIT_FEATURE",
+   "9": "TOUCH_FULL_TUTORIAL"
+  },
+  "eQuicklistCommandId": {
+   "0": "NONE_COMMAND",
+   "1": "ITEM",
+   "161": "COMM_RSP",
+   "2": "MULT_ITEMS",
+   "3": "EVENT",
+   "4": "FOREGROUND_CONTROL",
+   "5": "FOREGROUND_ASR_RESULT",
+   "6": "FOREGROUND_RESULT"
+  },
+  "eQuicklistDataType": {
+   "0": "UNKNOWN_TYPE",
+   "1": "FULL_UPDATE",
+   "2": "ADD",
+   "3": "MODIFY",
+   "4": "DELETE"
+  },
+  "eQuicklistEvent": {
+   "0": "NONE_EVENT",
+   "1": "UPDATE_DATA_UP",
+   "2": "UPDATE_DATA_DOWN"
+  },
+  "eQuicklistForegroundControlAction": {
+   "0": "FOREGROUND_CONTROL_NONE",
+   "1": "FOREGROUND_CONTROL_START",
+   "2": "FOREGROUND_CONTROL_STOP_MANUAL",
+   "3": "FOREGROUND_CONTROL_STOP_TIMEOUT",
+   "4": "FOREGROUND_CONTROL_CANCEL"
+  },
+  "eQuicklistForegroundOutcome": {
+   "0": "QUICKLIST_OUTCOME_UNKNOWN",
+   "1": "QUICKLIST_OUTCOME_SUCCESS",
+   "2": "QUICKLIST_OUTCOME_NETWORK_ERR",
+   "3": "QUICKLIST_OUTCOME_TROUBLE_UNDERSTAND",
+   "4": "QUICKLIST_OUTCOME_AUDIO_ERROR",
+   "5": "QUICKLIST_OUTCOME_ASR_SERVER_ERR",
+   "6": "QUICKLIST_OUTCOME_AI_SERVER_ERR"
+  },
+  "eQuicklistTsType": {
+   "0": "DATETIME",
+   "1": "DATE",
+   "2": "TIME"
+  },
+  "eRingCommandId": {
+   "0": "NONE_COMMAND",
+   "1": "EVENT",
+   "2": "RAW_DATA"
+  },
+  "eRingEvent": {
+   "0": "UNKNOWN_EVENT",
+   "1": "BLE_ADV"
+  },
+  "eSwitchState": {
+   "0": "CLOSE",
+   "1": "OPEN"
+  },
+  "eTranscribeCommandId": {
+   "0": "NONE_COMMAND",
+   "1": "TRANSCRIBE_CTRL",
+   "161": "TRANSCRIBE_NOTIFY",
+   "162": "COMM_RESP",
+   "2": "TRANSCRIBE_RESULT",
+   "255": "TRANSCRIBE_HEARTBEAT"
+  },
+  "eTranslateCommandId": {
+   "0": "NONE_COMMAND",
+   "1": "TRANSLATE_CTRL",
+   "161": "TRANSLATE_NOTIFY",
+   "162": "COMM_RESP",
+   "163": "TRANSLATE_MODE_SWITCH",
+   "164": "TRANSLATE_OS_REQUEST_LANG_SWITCH",
+   "165": "TRANSLATE_APP_RESPONSE_LANG_SWITCH",
+   "2": "TRANSLATE_RESULT",
+   "255": "TRANSLATE_HEARTBEAT"
+  },
+  "eWhitelistCheckStatus": {
+   "0": "UNKNOWN_STATUS",
+   "1": "FILE_INEXIST",
+   "2": "CHECK_SUCCESS",
+   "3": "CHECK_FAIL"
+  },
+  "g2_settingCommandId": {
+   "0": "NONE_COMMAND",
+   "1": "DeviceReceiveInfo",
+   "2": "DeviceReceiveRequest",
+   "3": "DeviceSendToAPP",
+   "4": "DeviceRespondToAPP",
+   "5": "AppRespondToDevice"
+  },
+  "logger_Cmd_list": {
+   "0": "CONNECT_HEART_PACKET",
+   "1": "BLE_LOGGER_SWITCH_SET",
+   "2": "BLE_LOGGER_LEVEL_SET",
+   "3": "DEVICE_SEND_LOGGER_DATA",
+   "4": "REQUEST_FILE_NAME",
+   "5": "DELETE_FILE_NAME",
+   "6": "DELETE_ALL_LOGGER_FILE"
+  },
+  "module_configure_Cmd_list": {
+   "0": "SYSTEM_GENERAL_SETTING_PACKET",
+   "1": "APP_INQUIRE_DASHBOARD_AUTO_CLOSE_VALUE",
+   "2": "APP_SET_DASHBOARD_AUTO_CLOSE_VALUE"
+  },
+  "tracepoint_Cmd_list": {
+   "0": "TRACEPOINT_CONNECT_HEART_PACKET",
+   "1": "TRACEPOINT_REQUEST_FILE_NAME",
+   "2": "TRACEPOINT_DELETE_FILE_NAME",
+   "3": "TRACEPOINT_DELETE_ALL_FILE"
+  },
+  "watchfaceComponentList": {
+   "0": "WATCHFACE_NONE",
+   "1": "WATCHFACE_TEMPERATURE",
+   "2": "WATCHFACE_SUNSET",
+   "3": "WATCHFACE_NEXTRAIN",
+   "4": "WATCHFACE_NOTIFICATION",
+   "5": "WATCHFACE_HEARTRATE",
+   "6": "WATCHFACE_STEPS",
+   "7": "WATCHFACE_CALORIES",
+   "8": "WATCHFACE_BLOOD_OXYGEN",
+   "9": "WATCHFACE_SLEEP"
+  },
+  "watchface_pos": {
+   "0": "DASHBOARD_WATCHFACE_POS_LEFT",
+   "1": "DASHBOARD_WATCHFACE_POS_CENTER",
+   "2": "DASHBOARD_WATCHFACE_POS_RIGHT"
+  },
+  "widget_component_seq": {
+   "0": "WIDGET_COMPONENT_NEWS",
+   "1": "WIDGET_COMPONENT_STOCK",
+   "2": "WIDGET_COMPONENT_SCHEDULE",
+   "3": "WIDGET_COMPONENT_HEALTH",
+   "4": "WIDGET_COMPONENT_QUICKLIST",
+   "5": "WIDGET_COMPONENT_USER_DEF",
+   "6": "WIDGET_COMPONENT_NOTE",
+   "7": "WIDGET_COMPONENT_USER_EXT"
+  },
+  "widget_ctx_status": {
+   "0": "WIDGET_CTX_OK",
+   "1": "WIDGET_CTX_BUSY",
+   "2": "WIDGET_CTX_WIDGET_INVALID",
+   "3": "WIDGET_CTX_CONTAINER_INVALID",
+   "4": "WIDGET_CTX_DATA_INVALID",
+   "5": "WIDGET_CTX_NO_MEMORY",
+   "6": "WIDGET_CTX_STORE_FAILED"
+  }
+ },
+ "messages": {
+  "ALSInfo": [
+   [
+    1,
+    "brightness",
+    "int",
+    false
+   ],
+   [
+    2,
+    "autoOC",
+    "eSwitchState",
+    false
+   ],
+   [
+    3,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "APP_Control_Device": [
+   [
+    1,
+    "turnOnDevice",
+    "int",
+    false
+   ]
+  ],
+  "APP_Send_Dominant_Hand": [
+   [
+    1,
+    "dominantHand",
+    "int",
+    false
+   ],
+   [
+    2,
+    "ringMac",
+    "List<int",
+    false
+   ]
+  ],
+  "APP_Send_Gesture_Control": [
+   [
+    1,
+    "screenOn",
+    "int",
+    false
+   ],
+   [
+    2,
+    "operationType",
+    "int",
+    false
+   ],
+   [
+    3,
+    "apptype",
+    "ApplicationType",
+    false
+   ]
+  ],
+  "APP_Send_Gesture_Control_List": [
+   [
+    1,
+    "gestureControlList",
+    "APP_Send_Gesture_Control",
+    true
+   ]
+  ],
+  "APP_Send_Shortcut_Setting": [
+   [
+    1,
+    "glasses",
+    "Shortcut_Glasses_Setting",
+    false
+   ],
+   [
+    2,
+    "ring",
+    "Shortcut_Ring_Setting",
+    false
+   ]
+  ],
+  "APP_Send_Universe_Setting": [
+   [
+    1,
+    "unitFormat",
+    "int",
+    false
+   ],
+   [
+    2,
+    "distanceUnit",
+    "int",
+    false
+   ],
+   [
+    3,
+    "timeFormat",
+    "int",
+    false
+   ],
+   [
+    4,
+    "dateFormat",
+    "int",
+    false
+   ],
+   [
+    5,
+    "temperatureUnit",
+    "int",
+    false
+   ]
+  ],
+  "AppRequest": [
+   [
+    1,
+    "appRequestNewsInfo",
+    "int",
+    false
+   ]
+  ],
+  "AppRequestDeviceNewsInfo": [
+   [
+    1,
+    "cmd",
+    "int",
+    false
+   ]
+  ],
+  "AppRequestPbFileInfo": [
+   [
+    1,
+    "cmd",
+    "int",
+    false
+   ]
+  ],
+  "AppRequestUpgradePbFile": [
+   [
+    1,
+    "cmd",
+    "int",
+    false
+   ]
+  ],
+  "AppResetClearAllDataMsg": [
+   [
+    1,
+    "cmd",
+    "int",
+    false
+   ]
+  ],
+  "AppRespondToDashboard": [
+   [
+    1,
+    "packageId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "flag",
+    "AppReceiveFLAG",
+    false
+   ]
+  ],
+  "AppSendNewsData": [
+   [
+    1,
+    "sessionId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "sessionStatus",
+    "int",
+    false
+   ],
+   [
+    3,
+    "sessionTotalCount",
+    "int",
+    false
+   ],
+   [
+    4,
+    "sessionNewsIndex",
+    "int",
+    false
+   ],
+   [
+    5,
+    "newsId",
+    "int",
+    false
+   ],
+   [
+    6,
+    "title",
+    "string",
+    false
+   ],
+   [
+    7,
+    "reportTime",
+    "Int64",
+    false
+   ],
+   [
+    8,
+    "source",
+    "string",
+    false
+   ],
+   [
+    9,
+    "content",
+    "string",
+    false
+   ]
+  ],
+  "AppSendPbFileData": [
+   [
+    1,
+    "sessionId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "totalSize",
+    "int",
+    false
+   ],
+   [
+    3,
+    "compressMode",
+    "int",
+    false
+   ],
+   [
+    4,
+    "fragmentIndex",
+    "int",
+    false
+   ],
+   [
+    5,
+    "fragmentPacketSize",
+    "int",
+    false
+   ],
+   [
+    6,
+    "rawData",
+    "List<int",
+    false
+   ]
+  ],
+  "App_Respond_To_Device": [
+   [
+    1,
+    "packageId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "receiveFlag",
+    "App_Respond_Flag",
+    false
+   ]
+  ],
+  "AudControl": [
+   [
+    1,
+    "cmd",
+    "eAudCmd",
+    false
+   ],
+   [
+    2,
+    "status",
+    "int",
+    false
+   ],
+   [
+    3,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "AudioCtrCmd": [
+   [
+    1,
+    "AudoFuncEn",
+    "int",
+    false
+   ]
+  ],
+  "AudioReportCommResp": [
+   [
+    1,
+    "errCode",
+    "AudioReportErrorCode",
+    false
+   ]
+  ],
+  "AudioReportControl": [
+   [
+    1,
+    "cmd",
+    "AudioReportCtrlCmd",
+    false
+   ],
+   [
+    2,
+    "promptText",
+    "List<int",
+    false
+   ]
+  ],
+  "AudioReportDataPackage": [
+   [
+    1,
+    "commandId",
+    "AudioReportCommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "ctrl",
+    "AudioReportControl",
+    false
+   ],
+   [
+    4,
+    "statusNotify",
+    "AudioReportStatusNotify",
+    false
+   ],
+   [
+    5,
+    "commResp",
+    "AudioReportCommResp",
+    false
+   ]
+  ],
+  "AudioReportStatusNotify": [
+   [
+    1,
+    "result",
+    "AudioReportResult",
+    false
+   ]
+  ],
+  "AudioResCmd": [
+   [
+    1,
+    "AudioStat",
+    "int",
+    false
+   ]
+  ],
+  "AuthMgr": [
+   [
+    1,
+    "secAuth",
+    "bool",
+    false
+   ],
+   [
+    2,
+    "phoneType",
+    "eDevice",
+    false
+   ],
+   [
+    3,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "BaseConnHeartBeat": [
+   [
+    1,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "BleConnectParam": [
+   [
+    1,
+    "MTU",
+    "int",
+    false
+   ],
+   [
+    2,
+    "connInterval",
+    "int",
+    false
+   ],
+   [
+    3,
+    "setSpeed",
+    "eConnParamState",
+    false
+   ],
+   [
+    4,
+    "setSpeedRet",
+    "bool",
+    false
+   ],
+   [
+    5,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "BleMac": [
+   [
+    1,
+    "mac",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "CalendarExpandedPageState": [
+   [
+    1,
+    "currentPageIndex",
+    "int",
+    false
+   ]
+  ],
+  "CommonDevicePrivateEvent": [
+   [
+    1,
+    "ContainerID",
+    "int",
+    false
+   ],
+   [
+    2,
+    "ContainerName",
+    "string",
+    false
+   ],
+   [
+    3,
+    "eventId",
+    "int",
+    false
+   ],
+   [
+    4,
+    "eventData",
+    "int",
+    false
+   ]
+  ],
+  "CommonDevicePrivateSystemEvent": [
+   [
+    1,
+    "EventCmd",
+    "SystmEventCommandList",
+    false
+   ],
+   [
+    2,
+    "EventValue",
+    "int",
+    false
+   ]
+  ],
+  "ConversateCommResp": [
+   [
+    1,
+    "errCode",
+    "ConversateErrorCode",
+    false
+   ]
+  ],
+  "ConversateControl": [
+   [
+    1,
+    "cmd",
+    "ConversateCtrlCmd",
+    false
+   ],
+   [
+    2,
+    "settings",
+    "ConversateSettings",
+    false
+   ],
+   [
+    3,
+    "noteInfo",
+    "ConversatePrepNote",
+    false
+   ],
+   [
+    4,
+    "errCode",
+    "ConversateErrorCode",
+    false
+   ],
+   [
+    5,
+    "langList",
+    "ConversateLangItem",
+    true
+   ],
+   [
+    6,
+    "curLangKey",
+    "List<int",
+    false
+   ],
+   [
+    7,
+    "proStatus",
+    "ConversateProStatus",
+    false
+   ]
+  ],
+  "ConversateDataPackage": [
+   [
+    1,
+    "commandId",
+    "ConversateCommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "ctrl",
+    "ConversateControl",
+    false
+   ],
+   [
+    4,
+    "prepNoteListRequest",
+    "ConversatePrepNoteListRequest",
+    false
+   ],
+   [
+    5,
+    "prepNoteList",
+    "ConversatePrepNoteList",
+    false
+   ],
+   [
+    6,
+    "prepNoteSelect",
+    "ConversatePrepNoteSelect",
+    false
+   ],
+   [
+    7,
+    "tagData",
+    "ConversateTagData",
+    false
+   ],
+   [
+    8,
+    "transcribeData",
+    "ConversateTranscribeData",
+    false
+   ],
+   [
+    9,
+    "statusNotify",
+    "ConversateStatusNotify",
+    false
+   ],
+   [
+    10,
+    "commResp",
+    "ConversateCommResp",
+    false
+   ],
+   [
+    11,
+    "heartBeat",
+    "ConversateHeartBeat",
+    false
+   ],
+   [
+    12,
+    "tagTrackingData",
+    "ConversateTagTrackingData",
+    false
+   ],
+   [
+    13,
+    "prepNotePacket",
+    "ConversatePrepNotePacket",
+    false
+   ],
+   [
+    14,
+    "interfaceSwitchReq",
+    "ConversateInterfaceSwitchRequest",
+    false
+   ],
+   [
+    15,
+    "interfaceSwitchRsp",
+    "ConversateInterfaceSwitchResponse",
+    false
+   ],
+   [
+    16,
+    "langSwitchReq",
+    "ConversateLangSwitchRequest",
+    false
+   ],
+   [
+    17,
+    "langSwitchRsp",
+    "ConversateLangSwitchResponse",
+    false
+   ],
+   [
+    18,
+    "endSessionReq",
+    "ConversateEndSessionRequest",
+    false
+   ]
+  ],
+  "ConversateEndSessionRequest": [],
+  "ConversateHeartBeat": [],
+  "ConversateInterfaceSwitchRequest": [
+   [
+    1,
+    "transcribe",
+    "int",
+    false
+   ],
+   [
+    2,
+    "aiCue",
+    "int",
+    false
+   ]
+  ],
+  "ConversateInterfaceSwitchResponse": [
+   [
+    1,
+    "errCode",
+    "ConversateErrorCode",
+    false
+   ],
+   [
+    2,
+    "transcribe",
+    "int",
+    false
+   ],
+   [
+    3,
+    "aiCue",
+    "int",
+    false
+   ]
+  ],
+  "ConversateLangItem": [
+   [
+    1,
+    "key",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "text",
+    "List<int",
+    false
+   ]
+  ],
+  "ConversateLangSwitchRequest": [
+   [
+    1,
+    "langKey",
+    "List<int",
+    false
+   ]
+  ],
+  "ConversateLangSwitchResponse": [
+   [
+    1,
+    "errCode",
+    "ConversateErrorCode",
+    false
+   ]
+  ],
+  "ConversateMenuConfig": [
+   [
+    1,
+    "transcribe",
+    "int",
+    false
+   ],
+   [
+    2,
+    "aiCue",
+    "int",
+    false
+   ],
+   [
+    3,
+    "langList",
+    "ConversateLangItem",
+    true
+   ],
+   [
+    4,
+    "curLangKey",
+    "List<int",
+    false
+   ]
+  ],
+  "ConversatePrepNote": [
+   [
+    1,
+    "title",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "totalPackets",
+    "int",
+    false
+   ]
+  ],
+  "ConversatePrepNoteList": [
+   [
+    1,
+    "list",
+    "ConversatePrepNoteListItem",
+    true
+   ],
+   [
+    2,
+    "selectId",
+    "int",
+    false
+   ],
+   [
+    3,
+    "menuConfig",
+    "ConversateMenuConfig",
+    false
+   ]
+  ],
+  "ConversatePrepNoteListItem": [
+   [
+    1,
+    "id",
+    "int",
+    false
+   ],
+   [
+    2,
+    "title",
+    "List<int",
+    false
+   ]
+  ],
+  "ConversatePrepNoteListRequest": [],
+  "ConversatePrepNotePacket": [
+   [
+    1,
+    "packetIndex",
+    "int",
+    false
+   ],
+   [
+    2,
+    "text",
+    "List<int",
+    false
+   ]
+  ],
+  "ConversatePrepNoteSelect": [
+   [
+    1,
+    "isSkip",
+    "int",
+    false
+   ],
+   [
+    2,
+    "selectId",
+    "int",
+    false
+   ]
+  ],
+  "ConversateSettings": [
+   [
+    1,
+    "aiCue",
+    "int",
+    false
+   ],
+   [
+    2,
+    "transcribe",
+    "int",
+    false
+   ],
+   [
+    3,
+    "autoPopEn",
+    "int",
+    false
+   ],
+   [
+    4,
+    "useAudio",
+    "int",
+    false
+   ],
+   [
+    5,
+    "cueDuration",
+    "int",
+    false
+   ]
+  ],
+  "ConversateStatusNotify": [
+   [
+    1,
+    "cmd",
+    "ConversateCtrlCmd",
+    false
+   ],
+   [
+    2,
+    "errCode",
+    "ConversateErrorCode",
+    false
+   ]
+  ],
+  "ConversateTagData": [
+   [
+    1,
+    "tagType",
+    "ConversateTagType",
+    false
+   ],
+   [
+    2,
+    "tagText",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "tagTextExtend",
+    "List<int",
+    false
+   ],
+   [
+    4,
+    "tagId",
+    "int",
+    false
+   ]
+  ],
+  "ConversateTagTrackingData": [
+   [
+    1,
+    "tagId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "openType",
+    "int",
+    false
+   ],
+   [
+    3,
+    "closeType",
+    "int",
+    false
+   ],
+   [
+    4,
+    "durationTimeMs",
+    "int",
+    false
+   ]
+  ],
+  "ConversateTranscribeData": [
+   [
+    1,
+    "transcribeText",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "transcribeEndFlag",
+    "int",
+    false
+   ]
+  ],
+  "CreateStartUpPageContainer": [
+   [
+    1,
+    "ContainerTotalNum",
+    "int",
+    false
+   ],
+   [
+    2,
+    "ListObject",
+    "ListContainerProperty",
+    true
+   ],
+   [
+    3,
+    "TextObject",
+    "TextContainerProperty",
+    true
+   ],
+   [
+    4,
+    "ImageObject",
+    "ImageContainerProperty",
+    true
+   ],
+   [
+    5,
+    "widgetId",
+    "int",
+    false
+   ],
+   [
+    6,
+    "MenuObject",
+    "MenuContainerProperty",
+    false
+   ],
+   [
+    7,
+    "sessionId",
+    "int",
+    false
+   ]
+  ],
+  "DashboardContent": [
+   [
+    1,
+    "statusComponents",
+    "rStatusComponent",
+    false
+   ],
+   [
+    2,
+    "widgetComponents",
+    "rWidgetComponent",
+    false
+   ]
+  ],
+  "DashboardDataPackage": [
+   [
+    1,
+    "commandId",
+    "eDashboardCommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "dashboardRespond",
+    "DashboardRespondToApp",
+    false
+   ],
+   [
+    4,
+    "dashboardReceive",
+    "DashboardReceiveFromApp",
+    false
+   ],
+   [
+    5,
+    "appRespond",
+    "AppRespondToDashboard",
+    false
+   ],
+   [
+    6,
+    "appReceive",
+    "DashboardSendToApp",
+    false
+   ],
+   [
+    7,
+    "ReqNewsCmd",
+    "RequestNewsFifoCountCmd",
+    false
+   ],
+   [
+    8,
+    "ResNewsMsg",
+    "ResponseNewsFifoMsg",
+    false
+   ],
+   [
+    9,
+    "ReqNewsInfo",
+    "AppRequestDeviceNewsInfo",
+    false
+   ],
+   [
+    10,
+    "ResNewsInfo",
+    "DeviceResponseNewsInfo",
+    false
+   ],
+   [
+    11,
+    "SendNewsData",
+    "AppSendNewsData",
+    false
+   ],
+   [
+    12,
+    "ResNewsData",
+    "DeviceResponseNewData",
+    false
+   ],
+   [
+    13,
+    "ReqNewsUpgrade",
+    "DeviceRequestNewsUpgrade",
+    false
+   ],
+   [
+    14,
+    "NotifyNewsEvent",
+    "DeviceNotifyNewsEvent",
+    false
+   ],
+   [
+    15,
+    "ResClearAllData",
+    "AppResetClearAllDataMsg",
+    false
+   ],
+   [
+    16,
+    "RespClearAllData",
+    "DeviceResponseClearAllDataMsg",
+    false
+   ]
+  ],
+  "DashboardDisplaySetting": [
+   [
+    1,
+    "displayMode",
+    "int",
+    false
+   ],
+   [
+    2,
+    "statusDisplayCount",
+    "int",
+    false
+   ],
+   [
+    3,
+    "statusDisplayOrder",
+    "StatusType",
+    true
+   ],
+   [
+    4,
+    "widgetDisplayCount",
+    "int",
+    false
+   ],
+   [
+    5,
+    "widgetDisplayOrder",
+    "WidgetType",
+    true
+   ],
+   [
+    6,
+    "halfDayFormat",
+    "int",
+    false
+   ],
+   [
+    7,
+    "temperatureUnit",
+    "int",
+    false
+   ]
+  ],
+  "DashboardExtLayoutConfigureFile": [
+   [
+    1,
+    "pbFileVersion",
+    "string",
+    false
+   ],
+   [
+    2,
+    "pbFileHashCode",
+    "string",
+    false
+   ],
+   [
+    3,
+    "pos",
+    "watchface_pos",
+    false
+   ],
+   [
+    4,
+    "widgetCount",
+    "int",
+    false
+   ],
+   [
+    6,
+    "widgetSeq",
+    "widget_component_seq",
+    true
+   ],
+   [
+    7,
+    "watchfaceLayout",
+    "watchfaceLayoutConfigure",
+    false
+   ],
+   [
+    8,
+    "userExtCfg",
+    "UserExtLayoutConfigure",
+    true
+   ]
+  ],
+  "DashboardExtPackage": [
+   [
+    1,
+    "cmdId",
+    "dashboard_ext_cmd_list",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "ReqPbInfoMsg",
+    "AppRequestPbFileInfo",
+    false
+   ],
+   [
+    4,
+    "ResPbInfoMsg",
+    "OsResponsePbFileInfo",
+    false
+   ],
+   [
+    5,
+    "ReqPbUpgrade",
+    "AppRequestUpgradePbFile",
+    false
+   ],
+   [
+    6,
+    "ResPbupgrade",
+    "OsResponseUpgradePbFile",
+    false
+   ],
+   [
+    7,
+    "NotifyPbTransStart",
+    "OsNotifyPbFileTransmitStart",
+    false
+   ],
+   [
+    8,
+    "SendPbFile",
+    "AppSendPbFileData",
+    false
+   ],
+   [
+    9,
+    "ResPbFile",
+    "OsResponsePbFileData",
+    false
+   ],
+   [
+    10,
+    "NotifyPbUpdate",
+    "OsNotifyPbFileUpdate",
+    false
+   ],
+   [
+    11,
+    "WidgetCtxUpdate",
+    "widgetUpgradeCtxSubCmd",
+    false
+   ],
+   [
+    12,
+    "ResWidgetCtx",
+    "OsResponseWidgetCtx",
+    false
+   ]
+  ],
+  "DashboardMainPageState": [
+   [
+    1,
+    "activeTileIndex",
+    "int",
+    false
+   ],
+   [
+    2,
+    "activeWidgetType",
+    "PageWidgetType",
+    false
+   ]
+  ],
+  "DashboardReceiveFromApp": [
+   [
+    1,
+    "packageId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "bashboardDisplaySetting",
+    "DashboardDisplaySetting",
+    false
+   ],
+   [
+    3,
+    "bashboardConfig",
+    "DashboardContent",
+    false
+   ],
+   [
+    4,
+    "appRequest",
+    "AppRequest",
+    false
+   ]
+  ],
+  "DashboardRespondToApp": [
+   [
+    1,
+    "packageId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "flag",
+    "DashboardReceiveFLAG",
+    false
+   ]
+  ],
+  "DashboardSendToApp": [
+   [
+    1,
+    "packageId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "reset",
+    "bool",
+    false
+   ],
+   [
+    3,
+    "statusComponents",
+    "sStatusComponent",
+    false
+   ],
+   [
+    4,
+    "widgetComponents",
+    "sWidgetComponent",
+    false
+   ],
+   [
+    5,
+    "pageStateSync",
+    "sPageStateSync",
+    false
+   ]
+  ],
+  "DevCfgCmdException": [
+   [
+    1,
+    "commandId",
+    "eDevCfgCommandId",
+    false
+   ],
+   [
+    2,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "DevCfgDataPackage": [
+   [
+    1,
+    "commandId",
+    "eDevCfgCommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "authMgr",
+    "AuthMgr",
+    false
+   ],
+   [
+    4,
+    "roleChange",
+    "PipeRoleChange",
+    false
+   ],
+   [
+    5,
+    "ringInfo",
+    "RingInfo",
+    false
+   ],
+   [
+    6,
+    "connParam",
+    "BleConnectParam",
+    false
+   ],
+   [
+    7,
+    "disconnectInfo",
+    "DisconnectInfo",
+    false
+   ],
+   [
+    8,
+    "unpairInfo",
+    "UnpairInfo",
+    false
+   ],
+   [
+    9,
+    "commandException",
+    "DevCfgCmdException",
+    false
+   ],
+   [
+    10,
+    "setDeviceInfo",
+    "DeviceInfo",
+    false
+   ],
+   [
+    11,
+    "getDeviceInfo",
+    "DeviceInfo",
+    false
+   ],
+   [
+    12,
+    "restoreFactory",
+    "RestoreFactory",
+    false
+   ],
+   [
+    13,
+    "baseHeartBeat",
+    "BaseConnHeartBeat",
+    false
+   ],
+   [
+    14,
+    "quickRestart",
+    "QuickRestart",
+    false
+   ],
+   [
+    128,
+    "timeSync",
+    "TimeSync",
+    false
+   ],
+   [
+    129,
+    "AudControl",
+    "AudControl",
+    false
+   ],
+   [
+    130,
+    "heartbeatCfg",
+    "HeartbeatCfg",
+    false
+   ],
+   [
+    132,
+    "heartbeatReport",
+    "HeartbeatReport",
+    false
+   ]
+  ],
+  "DeviceInfo": [
+   [
+    1,
+    "infoValue",
+    "DeviceInfoValue",
+    true
+   ],
+   [
+    2,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "DeviceInfoValue": [
+   [
+    1,
+    "cfgInfoItem",
+    "eDeviceConfigInfoItem",
+    false
+   ],
+   [
+    2,
+    "alsState",
+    "ALSInfo",
+    false
+   ],
+   [
+    3,
+    "antiShakeEnable",
+    "eSwitchState",
+    false
+   ],
+   [
+    4,
+    "displayMode",
+    "Mode",
+    false
+   ],
+   [
+    5,
+    "wakeMode",
+    "Mode",
+    false
+   ],
+   [
+    6,
+    "wakeupAngle",
+    "HeadAngle",
+    false
+   ],
+   [
+    7,
+    "glassesSN",
+    "SnInfo",
+    false
+   ],
+   [
+    8,
+    "deviceSN",
+    "SnInfo",
+    false
+   ],
+   [
+    9,
+    "bleMac",
+    "BleMac",
+    false
+   ]
+  ],
+  "DeviceNotifyNewsEvent": [
+   [
+    1,
+    "eventID",
+    "NewsNotifyEvent",
+    false
+   ],
+   [
+    2,
+    "value",
+    "int",
+    false
+   ]
+  ],
+  "DeviceReceiveInfoFromAPP": [
+   [
+    1,
+    "deviceReceiveBrightness",
+    "DeviceReceive_Brightness",
+    false
+   ],
+   [
+    2,
+    "deviceReceiveYCoordinate",
+    "DeviceReceive_Y_Coordinate",
+    false
+   ],
+   [
+    3,
+    "deviceReceiveXCoordinate",
+    "DeviceReceive_X_Coordinate",
+    false
+   ],
+   [
+    4,
+    "deviceReceiveHeadUpSetting",
+    "DeviceReceive_Head_UP_Setting",
+    false
+   ],
+   [
+    5,
+    "deviceReceiveWearDetection",
+    "Wear_Detection_Setting",
+    false
+   ],
+   [
+    6,
+    "deviceReceiveSilentMode",
+    "DeviceReceive_Silent_Mode_Setting",
+    false
+   ],
+   [
+    7,
+    "deviceReceiveAppPage",
+    "DeviceReceive_APP_PAGE",
+    false
+   ],
+   [
+    8,
+    "deviceReceiveAdvancedSetting",
+    "DeviceReceive_Advanced_Setting",
+    false
+   ],
+   [
+    9,
+    "appSendUniverseSetting",
+    "APP_Send_Universe_Setting",
+    false
+   ],
+   [
+    10,
+    "appSendGestureControlList",
+    "APP_Send_Gesture_Control_List",
+    false
+   ],
+   [
+    11,
+    "appSendDominantHand",
+    "APP_Send_Dominant_Hand",
+    false
+   ],
+   [
+    12,
+    "appControlDevice",
+    "APP_Control_Device",
+    false
+   ],
+   [
+    13,
+    "appSendShortcutSetting",
+    "APP_Send_Shortcut_Setting",
+    false
+   ]
+  ],
+  "DeviceReceiveRequestFromAPP": [
+   [
+    1,
+    "settingInfoType",
+    "APPRequestSettingType",
+    false
+   ],
+   [
+    2,
+    "autoBrightnessLevel",
+    "int",
+    false
+   ],
+   [
+    3,
+    "yCoordinateLevelRestored",
+    "int",
+    false
+   ],
+   [
+    4,
+    "xCoordinateLevelRestored",
+    "int",
+    false
+   ],
+   [
+    5,
+    "leftSoftwareVersion",
+    "string",
+    false
+   ],
+   [
+    6,
+    "rightSoftwareVersion",
+    "string",
+    false
+   ],
+   [
+    7,
+    "headUpSwitchRestored",
+    "int",
+    false
+   ],
+   [
+    8,
+    "headUpAngleRestored",
+    "int",
+    false
+   ],
+   [
+    9,
+    "headUpAngleCalibrationRestored",
+    "int",
+    false
+   ],
+   [
+    10,
+    "wearDetectionSwitchRestored",
+    "int",
+    false
+   ],
+   [
+    11,
+    "deviceRunningStatus",
+    "int",
+    false
+   ],
+   [
+    12,
+    "battery",
+    "int",
+    false
+   ],
+   [
+    13,
+    "chargingStatus",
+    "int",
+    false
+   ],
+   [
+    14,
+    "silentModeSwitchRestored",
+    "int",
+    false
+   ],
+   [
+    15,
+    "leftCalibrationRestored",
+    "int",
+    false
+   ],
+   [
+    16,
+    "rightCalibrationRestored",
+    "int",
+    false
+   ],
+   [
+    17,
+    "headUpRecalibrationSuccess",
+    "int",
+    false
+   ],
+   [
+    18,
+    "autoBrightnessSwitchRestored",
+    "int",
+    false
+   ],
+   [
+    19,
+    "unreadMessageCount",
+    "int",
+    false
+   ]
+  ],
+  "DeviceReceive_APP_PAGE": [
+   [
+    1,
+    "appPage",
+    "int",
+    false
+   ]
+  ],
+  "DeviceReceive_Advanced_Setting": [
+   [
+    1,
+    "killAllFeature",
+    "int",
+    false
+   ]
+  ],
+  "DeviceReceive_Brightness": [
+   [
+    1,
+    "autoAdjust",
+    "int",
+    false
+   ],
+   [
+    2,
+    "brightnessLevel",
+    "int",
+    false
+   ],
+   [
+    3,
+    "leftCalibration",
+    "int",
+    false
+   ],
+   [
+    4,
+    "rightCalibration",
+    "int",
+    false
+   ]
+  ],
+  "DeviceReceive_Head_UP_Setting": [
+   [
+    1,
+    "headUpSwitch",
+    "int",
+    false
+   ],
+   [
+    2,
+    "headUpAngle",
+    "int",
+    false
+   ],
+   [
+    3,
+    "headUpCalibrationSwitch",
+    "int",
+    false
+   ],
+   [
+    4,
+    "headUpCalibration",
+    "int",
+    false
+   ]
+  ],
+  "DeviceReceive_Silent_Mode_Setting": [
+   [
+    1,
+    "silentModeSwitch",
+    "int",
+    false
+   ]
+  ],
+  "DeviceReceive_X_Coordinate": [
+   [
+    1,
+    "xCoordinateLevel",
+    "int",
+    false
+   ]
+  ],
+  "DeviceReceive_Y_Coordinate": [
+   [
+    1,
+    "yCoordinateLevel",
+    "int",
+    false
+   ]
+  ],
+  "DeviceRequestNewsUpgrade": [
+   [
+    1,
+    "cmd",
+    "int",
+    false
+   ]
+  ],
+  "DeviceResponseClearAllDataMsg": [
+   [
+    1,
+    "cmd",
+    "int",
+    false
+   ]
+  ],
+  "DeviceResponseNewData": [
+   [
+    1,
+    "sessionId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "sessionTotalCount",
+    "int",
+    false
+   ],
+   [
+    3,
+    "sessionNewsIndex",
+    "int",
+    false
+   ],
+   [
+    4,
+    "newsId",
+    "int",
+    false
+   ],
+   [
+    5,
+    "newsStatus",
+    "int",
+    false
+   ]
+  ],
+  "DeviceResponseNewsInfo": [
+   [
+    1,
+    "totalNewsCount",
+    "int",
+    false
+   ],
+   [
+    2,
+    "newsId",
+    "int",
+    true
+   ]
+  ],
+  "DeviceSendInfoToAPP": [
+   [
+    1,
+    "currentRecalibrationStatus",
+    "int",
+    false
+   ],
+   [
+    2,
+    "silentModeSwitch",
+    "int",
+    false
+   ]
+  ],
+  "Device_Respond_To_App": [
+   [
+    1,
+    "packageId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "receiveFlag",
+    "Device_Respond_Flag",
+    false
+   ]
+  ],
+  "DisconnectInfo": [
+   [
+    1,
+    "dev",
+    "eDevice",
+    false
+   ],
+   [
+    2,
+    "ringMac",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "EvenAIAgentItem": [
+   [
+    1,
+    "agentId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "name",
+    "List<int",
+    false
+   ]
+  ],
+  "EvenAIAgentMenu": [
+   [
+    1,
+    "revision",
+    "int",
+    false
+   ],
+   [
+    2,
+    "currentAgentId",
+    "int",
+    false
+   ],
+   [
+    3,
+    "items",
+    "EvenAIAgentItem",
+    true
+   ]
+  ],
+  "EvenAIAgentMenuRequest": [],
+  "EvenAIAgentSwitchInfo": [
+   [
+    1,
+    "id",
+    "Int64",
+    false
+   ],
+   [
+    2,
+    "primaryText",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "secondaryText",
+    "List<int",
+    false
+   ],
+   [
+    4,
+    "anchorId",
+    "Int64",
+    false
+   ]
+  ],
+  "EvenAIAgentSwitchRequest": [
+   [
+    1,
+    "requestId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "revision",
+    "int",
+    false
+   ],
+   [
+    3,
+    "agentId",
+    "int",
+    false
+   ]
+  ],
+  "EvenAIAgentSwitchResponse": [
+   [
+    1,
+    "requestId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "result",
+    "eEvenAIAgentSwitchResult",
+    false
+   ],
+   [
+    3,
+    "revision",
+    "int",
+    false
+   ],
+   [
+    4,
+    "currentAgentId",
+    "int",
+    false
+   ]
+  ],
+  "EvenAIAnalyseInfo": [
+   [
+    1,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "EvenAIAskInfo": [
+   [
+    1,
+    "cmdCnt",
+    "int",
+    false
+   ],
+   [
+    2,
+    "streamEnable",
+    "int",
+    false
+   ],
+   [
+    3,
+    "textMode",
+    "int",
+    false
+   ],
+   [
+    4,
+    "text",
+    "List<int",
+    false
+   ],
+   [
+    5,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    6,
+    "replaceFrom",
+    "int",
+    false
+   ],
+   [
+    7,
+    "turnId",
+    "Int64",
+    false
+   ],
+   [
+    8,
+    "id",
+    "Int64",
+    false
+   ]
+  ],
+  "EvenAICommRsp": [
+   [
+    1,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "EvenAIConfig": [
+   [
+    1,
+    "voiceSwitch",
+    "int",
+    false
+   ],
+   [
+    2,
+    "streamSpeed",
+    "int",
+    false
+   ],
+   [
+    3,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    4,
+    "duplexMode",
+    "int",
+    false
+   ],
+   [
+    5,
+    "streamEnable",
+    "int",
+    false
+   ],
+   [
+    6,
+    "autoExitTimeoutS",
+    "int",
+    false
+   ],
+   [
+    7,
+    "disableVoiceWakeupDuringFeatures",
+    "int",
+    false
+   ]
+  ],
+  "EvenAIControl": [
+   [
+    1,
+    "status",
+    "eEvenAIStatus",
+    false
+   ],
+   [
+    2,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    3,
+    "triggerInfo",
+    "EvenAITriggerInfo",
+    false
+   ]
+  ],
+  "EvenAIDataPackage": [
+   [
+    1,
+    "commandId",
+    "eEvenAICommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "ctrl",
+    "EvenAIControl",
+    false
+   ],
+   [
+    4,
+    "vadInfo",
+    "EvenAIVADInfo",
+    false
+   ],
+   [
+    5,
+    "askInfo",
+    "EvenAIAskInfo",
+    false
+   ],
+   [
+    6,
+    "analyseInfo",
+    "EvenAIAnalyseInfo",
+    false
+   ],
+   [
+    7,
+    "replyInfo",
+    "EvenAIReplyInfo",
+    false
+   ],
+   [
+    8,
+    "skillInfo",
+    "EvenAISkillInfo",
+    false
+   ],
+   [
+    9,
+    "promptInfo",
+    "EvenAIPromptInfo",
+    false
+   ],
+   [
+    10,
+    "event",
+    "EvenAIEvent",
+    false
+   ],
+   [
+    11,
+    "heartbeat",
+    "EvenAIHeartbeat",
+    false
+   ],
+   [
+    12,
+    "resp",
+    "EvenAICommRsp",
+    false
+   ],
+   [
+    13,
+    "config",
+    "EvenAIConfig",
+    false
+   ],
+   [
+    14,
+    "sessionId",
+    "int",
+    false
+   ],
+   [
+    15,
+    "homeInfo",
+    "EvenAIHomeInfo",
+    false
+   ],
+   [
+    16,
+    "history",
+    "EvenAIHistory",
+    false
+   ],
+   [
+    17,
+    "agentMenu",
+    "EvenAIAgentMenu",
+    false
+   ],
+   [
+    18,
+    "agentMenuReq",
+    "EvenAIAgentMenuRequest",
+    false
+   ],
+   [
+    19,
+    "agentSwitchReq",
+    "EvenAIAgentSwitchRequest",
+    false
+   ],
+   [
+    20,
+    "agentSwitchRsp",
+    "EvenAIAgentSwitchResponse",
+    false
+   ],
+   [
+    21,
+    "agentSwitchInfo",
+    "EvenAIAgentSwitchInfo",
+    false
+   ]
+  ],
+  "EvenAIEvent": [
+   [
+    1,
+    "event",
+    "eEvenAIEvent",
+    false
+   ],
+   [
+    2,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    3,
+    "longPressInfo",
+    "EvenAILongPressInfo",
+    false
+   ],
+   [
+    4,
+    "skillActionInfo",
+    "EvenAISkillActionInfo",
+    false
+   ],
+   [
+    5,
+    "skillActionConfirmTimeoutInfo",
+    "EvenAISkillActionConfirmTimeoutInfo",
+    false
+   ],
+   [
+    6,
+    "skillActionCancelInfo",
+    "EvenAISkillActionCancelInfo",
+    false
+   ],
+   [
+    7,
+    "suggestionConfirmInfo",
+    "EvenAISuggestionConfirmInfo",
+    false
+   ]
+  ],
+  "EvenAIHeartbeat": [
+   [
+    1,
+    "hbCnt",
+    "int",
+    false
+   ],
+   [
+    2,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "EvenAIHistory": [
+   [
+    1,
+    "packetType",
+    "eEvenAIHistoryPacketType",
+    false
+   ],
+   [
+    2,
+    "pageRequest",
+    "EvenAIHistoryPageRequest",
+    false
+   ],
+   [
+    3,
+    "pageItem",
+    "EvenAIHistoryPageItem",
+    false
+   ],
+   [
+    4,
+    "pageEnd",
+    "EvenAIHistoryPageEnd",
+    false
+   ],
+   [
+    5,
+    "topic",
+    "EvenAIHistoryTopic",
+    false
+   ],
+   [
+    6,
+    "deleteRecord",
+    "EvenAIHistoryDeleteRecord",
+    false
+   ],
+   [
+    7,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    8,
+    "deleteTopic",
+    "EvenAIHistoryDeleteTopic",
+    false
+   ]
+  ],
+  "EvenAIHistoryDeleteRecord": [
+   [
+    1,
+    "id",
+    "Int64",
+    false
+   ],
+   [
+    2,
+    "createdAtUtcS",
+    "Int64",
+    false
+   ]
+  ],
+  "EvenAIHistoryDeleteTopic": [
+   [
+    1,
+    "topicId",
+    "Int64",
+    false
+   ],
+   [
+    2,
+    "anchorId",
+    "Int64",
+    false
+   ],
+   [
+    3,
+    "startAtUtcS",
+    "Int64",
+    false
+   ],
+   [
+    4,
+    "endAtUtcS",
+    "Int64",
+    false
+   ],
+   [
+    5,
+    "recordCount",
+    "int",
+    false
+   ]
+  ],
+  "EvenAIHistoryPageEnd": [
+   [
+    1,
+    "requestId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "direction",
+    "eEvenAIHistoryDirection",
+    false
+   ],
+   [
+    3,
+    "status",
+    "eEvenAIHistoryStatus",
+    false
+   ],
+   [
+    4,
+    "itemCount",
+    "int",
+    false
+   ],
+   [
+    5,
+    "hasOlder",
+    "bool",
+    false
+   ],
+   [
+    6,
+    "hasNewer",
+    "bool",
+    false
+   ]
+  ],
+  "EvenAIHistoryPageItem": [
+   [
+    1,
+    "requestId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "direction",
+    "eEvenAIHistoryDirection",
+    false
+   ],
+   [
+    3,
+    "itemIndex",
+    "int",
+    false
+   ],
+   [
+    4,
+    "topic",
+    "EvenAIHistoryTopic",
+    false
+   ],
+   [
+    5,
+    "record",
+    "EvenAIHistoryRecord",
+    false
+   ]
+  ],
+  "EvenAIHistoryPageRequest": [
+   [
+    1,
+    "requestId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "direction",
+    "eEvenAIHistoryDirection",
+    false
+   ],
+   [
+    3,
+    "anchorId",
+    "Int64",
+    false
+   ],
+   [
+    4,
+    "maxRecords",
+    "int",
+    false
+   ]
+  ],
+  "EvenAIHistoryRecord": [
+   [
+    1,
+    "createdAtUtcS",
+    "Int64",
+    false
+   ],
+   [
+    2,
+    "ask",
+    "EvenAIAskInfo",
+    false
+   ],
+   [
+    3,
+    "reply",
+    "EvenAIReplyInfo",
+    false
+   ],
+   [
+    4,
+    "skill",
+    "EvenAISkillInfo",
+    false
+   ],
+   [
+    5,
+    "prompt",
+    "EvenAIPromptInfo",
+    false
+   ],
+   [
+    6,
+    "agentSwitchInfo",
+    "EvenAIAgentSwitchInfo",
+    false
+   ]
+  ],
+  "EvenAIHistoryTopic": [
+   [
+    1,
+    "topicId",
+    "Int64",
+    false
+   ],
+   [
+    2,
+    "anchorId",
+    "Int64",
+    false
+   ],
+   [
+    3,
+    "title",
+    "List<int",
+    false
+   ],
+   [
+    4,
+    "startAtUtcS",
+    "Int64",
+    false
+   ],
+   [
+    5,
+    "endAtUtcS",
+    "Int64",
+    false
+   ],
+   [
+    6,
+    "recordCount",
+    "int",
+    false
+   ],
+   [
+    7,
+    "timeText",
+    "List<int",
+    false
+   ]
+  ],
+  "EvenAIHomeInfo": [
+   [
+    1,
+    "greeting",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "suggestions",
+    "EvenAISuggestion",
+    true
+   ],
+   [
+    3,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "EvenAILongPressInfo": [
+   [
+    1,
+    "durationType",
+    "eEvenAILongPressDuration",
+    false
+   ]
+  ],
+  "EvenAIPromptInfo": [
+   [
+    1,
+    "promptType",
+    "eEvenAIPrompt",
+    false
+   ],
+   [
+    2,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    3,
+    "turnId",
+    "Int64",
+    false
+   ],
+   [
+    4,
+    "id",
+    "Int64",
+    false
+   ],
+   [
+    5,
+    "text",
+    "List<int",
+    false
+   ]
+  ],
+  "EvenAIReplyInfo": [
+   [
+    1,
+    "cmdCnt",
+    "int",
+    false
+   ],
+   [
+    2,
+    "streamEnable",
+    "int",
+    false
+   ],
+   [
+    3,
+    "textMode",
+    "int",
+    false
+   ],
+   [
+    4,
+    "text",
+    "List<int",
+    false
+   ],
+   [
+    5,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    6,
+    "fTextEnd",
+    "int",
+    false
+   ],
+   [
+    8,
+    "turnId",
+    "Int64",
+    false
+   ],
+   [
+    9,
+    "id",
+    "Int64",
+    false
+   ]
+  ],
+  "EvenAISkillActionCancelInfo": [
+   [
+    1,
+    "skillInstanceId",
+    "int",
+    false
+   ]
+  ],
+  "EvenAISkillActionConfirmTimeoutInfo": [
+   [
+    1,
+    "skillInstanceId",
+    "int",
+    false
+   ]
+  ],
+  "EvenAISkillActionInfo": [
+   [
+    1,
+    "skillInstanceId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "selectedActionIds",
+    "int",
+    true
+   ]
+  ],
+  "EvenAISkillActionItem": [
+   [
+    1,
+    "actionId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "text",
+    "List<int",
+    false
+   ]
+  ],
+  "EvenAISkillActionUI": [
+   [
+    1,
+    "primaryText",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "secondaryText",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "actions",
+    "EvenAISkillActionItem",
+    true
+   ],
+   [
+    4,
+    "focusedActionId",
+    "int",
+    false
+   ],
+   [
+    5,
+    "selectionMode",
+    "eEvenAISkillSelectionMode",
+    false
+   ],
+   [
+    6,
+    "selectedActionIds",
+    "int",
+    true
+   ],
+   [
+    7,
+    "minSelectionCount",
+    "int",
+    false
+   ],
+   [
+    8,
+    "maxSelectionCount",
+    "int",
+    false
+   ]
+  ],
+  "EvenAISkillCalendarItem": [
+   [
+    1,
+    "title",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "timeText",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "locationText",
+    "List<int",
+    false
+   ]
+  ],
+  "EvenAISkillCalendarList": [
+   [
+    1,
+    "items",
+    "EvenAISkillCalendarItem",
+    true
+   ]
+  ],
+  "EvenAISkillFeatureUI": [
+   [
+    1,
+    "feature",
+    "eEvenAISkillFeature",
+    false
+   ],
+   [
+    2,
+    "primaryText",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "secondaryText",
+    "List<int",
+    false
+   ]
+  ],
+  "EvenAISkillInfo": [
+   [
+    1,
+    "streamEnable",
+    "int",
+    false
+   ],
+   [
+    2,
+    "skillId",
+    "eEvenAISkill",
+    false
+   ],
+   [
+    3,
+    "skillParam",
+    "int",
+    false
+   ],
+   [
+    4,
+    "text",
+    "List<int",
+    false
+   ],
+   [
+    5,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    6,
+    "fTextEnd",
+    "int",
+    false
+   ],
+   [
+    7,
+    "skillInstanceId",
+    "int",
+    false
+   ],
+   [
+    8,
+    "actionUi",
+    "EvenAISkillActionUI",
+    false
+   ],
+   [
+    9,
+    "itemListUi",
+    "EvenAISkillItemListUI",
+    false
+   ],
+   [
+    10,
+    "valueUi",
+    "EvenAISkillValueUI",
+    false
+   ],
+   [
+    11,
+    "featureUi",
+    "EvenAISkillFeatureUI",
+    false
+   ],
+   [
+    13,
+    "turnId",
+    "Int64",
+    false
+   ],
+   [
+    14,
+    "id",
+    "Int64",
+    false
+   ]
+  ],
+  "EvenAISkillItemListUI": [
+   [
+    1,
+    "resultText",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "textList",
+    "EvenAISkillTextList",
+    false
+   ],
+   [
+    3,
+    "todoList",
+    "EvenAISkillTodoList",
+    false
+   ],
+   [
+    4,
+    "calendarList",
+    "EvenAISkillCalendarList",
+    false
+   ]
+  ],
+  "EvenAISkillTextList": [
+   [
+    1,
+    "items",
+    "List<int",
+    true
+   ],
+   [
+    2,
+    "secondaryTexts",
+    "List<int",
+    true
+   ]
+  ],
+  "EvenAISkillTodoItem": [
+   [
+    1,
+    "title",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "dueTimeText",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "completed",
+    "bool",
+    false
+   ]
+  ],
+  "EvenAISkillTodoList": [
+   [
+    1,
+    "items",
+    "EvenAISkillTodoItem",
+    true
+   ]
+  ],
+  "EvenAISkillValueUI": [
+   [
+    1,
+    "brightnessPercent",
+    "int",
+    false
+   ],
+   [
+    2,
+    "distance",
+    "eEvenAISkillDistance",
+    false
+   ],
+   [
+    3,
+    "heightLevel",
+    "int",
+    false
+   ],
+   [
+    4,
+    "resultText",
+    "List<int",
+    false
+   ]
+  ],
+  "EvenAISuggestion": [
+   [
+    1,
+    "suggestionId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "text",
+    "List<int",
+    false
+   ]
+  ],
+  "EvenAISuggestionConfirmInfo": [
+   [
+    1,
+    "suggestionId",
+    "int",
+    false
+   ]
+  ],
+  "EvenAITriggerInfo": [
+   [
+    1,
+    "source",
+    "eEvenAITriggerSource",
+    false
+   ],
+   [
+    2,
+    "displayLayer",
+    "eEvenAIDisplayLayer",
+    false
+   ]
+  ],
+  "EvenAIVADInfo": [
+   [
+    1,
+    "vadStatus",
+    "eEvenAIVADStatus",
+    false
+   ],
+   [
+    2,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "G2SettingPackage": [
+   [
+    1,
+    "commandId",
+    "g2_settingCommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "deviceReceiveInfoFromApp",
+    "DeviceReceiveInfoFromAPP",
+    false
+   ],
+   [
+    4,
+    "deviceReceiveRequestFromApp",
+    "DeviceReceiveRequestFromAPP",
+    false
+   ],
+   [
+    5,
+    "deviceSendInfoToApp",
+    "DeviceSendInfoToAPP",
+    false
+   ],
+   [
+    6,
+    "deviceRespondToApp",
+    "Device_Respond_To_App",
+    false
+   ],
+   [
+    7,
+    "appRespondToDevice",
+    "App_Respond_To_Device",
+    false
+   ]
+  ],
+  "GlassesCaseDataPackage": [
+   [
+    1,
+    "commandId",
+    "eGlassesCaseCommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "caseInfo",
+    "GlassesCaseInfo",
+    false
+   ]
+  ],
+  "GlassesCaseInfo": [
+   [
+    1,
+    "soc",
+    "int",
+    false
+   ],
+   [
+    2,
+    "chargeStatus",
+    "int",
+    false
+   ],
+   [
+    3,
+    "lidStatus",
+    "int",
+    false
+   ],
+   [
+    4,
+    "inCaseStatus",
+    "int",
+    false
+   ],
+   [
+    5,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "HeadAngle": [
+   [
+    1,
+    "angle",
+    "int",
+    false
+   ],
+   [
+    2,
+    "offset",
+    "int",
+    false
+   ],
+   [
+    3,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "HealthDataPackage": [
+   [
+    1,
+    "commandId",
+    "eHealthCommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "singleData",
+    "HealthSingleData",
+    false
+   ],
+   [
+    4,
+    "multData",
+    "HealthMultData",
+    false
+   ],
+   [
+    5,
+    "singleHighlight",
+    "HealthSingleHighlight",
+    false
+   ],
+   [
+    6,
+    "multHighlight",
+    "HealthMultHighlight",
+    false
+   ],
+   [
+    7,
+    "sleepDetail",
+    "HealthSleepDetail",
+    false
+   ]
+  ],
+  "HealthExpandedPageState": [
+   [
+    1,
+    "currentPageIndex",
+    "int",
+    false
+   ]
+  ],
+  "HealthMultData": [
+   [
+    1,
+    "dataType",
+    "eHealthDataType",
+    false
+   ],
+   [
+    2,
+    "dataSet",
+    "HealthSingleData",
+    true
+   ],
+   [
+    3,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    4,
+    "updatedAt",
+    "int",
+    false
+   ],
+   [
+    5,
+    "historyDataState",
+    "eHealthHistoryDataState",
+    false
+   ]
+  ],
+  "HealthMultHighlight": [
+   [
+    1,
+    "Highlight",
+    "HealthSingleHighlight",
+    true
+   ],
+   [
+    2,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    3,
+    "status",
+    "eHealthHighlightStatus",
+    false
+   ]
+  ],
+  "HealthSingleData": [
+   [
+    1,
+    "dataType",
+    "eHealthDataType",
+    false
+   ],
+   [
+    2,
+    "goal",
+    "int",
+    false
+   ],
+   [
+    3,
+    "value",
+    "float",
+    false
+   ],
+   [
+    4,
+    "avgValue",
+    "float",
+    false
+   ],
+   [
+    5,
+    "duration",
+    "int",
+    false
+   ],
+   [
+    6,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    7,
+    "trend",
+    "eHealthDataTrend",
+    false
+   ],
+   [
+    8,
+    "minValue",
+    "float",
+    false
+   ],
+   [
+    9,
+    "maxValue",
+    "float",
+    false
+   ]
+  ],
+  "HealthSingleHighlight": [
+   [
+    1,
+    "dataType",
+    "eHealthDataType",
+    false
+   ],
+   [
+    2,
+    "text",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "HealthSleepDetail": [
+   [
+    1,
+    "gradeText",
+    "string",
+    false
+   ],
+   [
+    2,
+    "startAt",
+    "int",
+    false
+   ],
+   [
+    3,
+    "endAt",
+    "int",
+    false
+   ],
+   [
+    4,
+    "segments",
+    "HealthSleepSegment",
+    true
+   ],
+   [
+    5,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    6,
+    "utcOffsetMinutes",
+    "int",
+    false
+   ]
+  ],
+  "HealthSleepSegment": [
+   [
+    1,
+    "state",
+    "eHealthSleepState",
+    false
+   ],
+   [
+    2,
+    "durationSec",
+    "int",
+    false
+   ]
+  ],
+  "HeartBeatPacket": [
+   [
+    1,
+    "Cnt",
+    "int",
+    false
+   ]
+  ],
+  "HeartbeatCfg": [
+   [
+    1,
+    "enable",
+    "bool",
+    false
+   ],
+   [
+    2,
+    "intervalS",
+    "int",
+    false
+   ],
+   [
+    3,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "HeartbeatReport": [
+   [
+    1,
+    "utc",
+    "int",
+    false
+   ],
+   [
+    2,
+    "rightSoc",
+    "int",
+    false
+   ],
+   [
+    3,
+    "leftSoc",
+    "int",
+    false
+   ]
+  ],
+  "IMU_CtrlCmd": [
+   [
+    1,
+    "IMUReportEn",
+    "int",
+    false
+   ],
+   [
+    2,
+    "reportFrq",
+    "int",
+    false
+   ]
+  ],
+  "IMU_CtrlCmd_Response": [
+   [
+    1,
+    "IMUReportEnStatus",
+    "int",
+    false
+   ]
+  ],
+  "IMU_Report_Data": [
+   [
+    1,
+    "x",
+    "float",
+    false
+   ],
+   [
+    2,
+    "y",
+    "float",
+    false
+   ],
+   [
+    3,
+    "z",
+    "float",
+    false
+   ]
+  ],
+  "ImageContainerProperty": [
+   [
+    1,
+    "XPosition",
+    "int",
+    false
+   ],
+   [
+    2,
+    "YPosition",
+    "int",
+    false
+   ],
+   [
+    3,
+    "Width",
+    "int",
+    false
+   ],
+   [
+    4,
+    "Height",
+    "int",
+    false
+   ],
+   [
+    5,
+    "ContainerID",
+    "int",
+    false
+   ],
+   [
+    6,
+    "ContainerName",
+    "string",
+    false
+   ],
+   [
+    7,
+    "zOrderIndex",
+    "int",
+    false
+   ]
+  ],
+  "ImageRawDataUpdate": [
+   [
+    1,
+    "ContainerID",
+    "int",
+    false
+   ],
+   [
+    2,
+    "ContainerName",
+    "string",
+    false
+   ],
+   [
+    3,
+    "MapSessionId",
+    "int",
+    false
+   ],
+   [
+    4,
+    "MapTotalSize",
+    "int",
+    false
+   ],
+   [
+    5,
+    "CompressMode",
+    "int",
+    false
+   ],
+   [
+    6,
+    "MapFragmentIndex",
+    "int",
+    false
+   ],
+   [
+    7,
+    "MapFragmentPacketSize",
+    "int",
+    false
+   ],
+   [
+    8,
+    "MapRawData",
+    "List<int",
+    false
+   ]
+  ],
+  "ImageUpgradeCmd": [
+   [
+    1,
+    "widgetPostionIndex",
+    "int",
+    false
+   ],
+   [
+    2,
+    "UserExtIndex",
+    "int",
+    false
+   ],
+   [
+    3,
+    "mapSize",
+    "int",
+    false
+   ],
+   [
+    4,
+    "compressMode",
+    "int",
+    false
+   ],
+   [
+    5,
+    "mapRawData",
+    "List<int",
+    false
+   ],
+   [
+    6,
+    "mapSessionId",
+    "int",
+    false
+   ],
+   [
+    7,
+    "mapFragmentIndex",
+    "int",
+    false
+   ],
+   [
+    8,
+    "mapFragmentPacketSize",
+    "int",
+    false
+   ]
+  ],
+  "ListContainerProperty": [
+   [
+    1,
+    "XPosition",
+    "int",
+    false
+   ],
+   [
+    2,
+    "YPosition",
+    "int",
+    false
+   ],
+   [
+    3,
+    "Width",
+    "int",
+    false
+   ],
+   [
+    4,
+    "Height",
+    "int",
+    false
+   ],
+   [
+    5,
+    "BorderWidth",
+    "int",
+    false
+   ],
+   [
+    6,
+    "BorderColor",
+    "int",
+    false
+   ],
+   [
+    7,
+    "BorderRadius",
+    "int",
+    false
+   ],
+   [
+    8,
+    "PaddingLength",
+    "int",
+    false
+   ],
+   [
+    9,
+    "ContainerID",
+    "int",
+    false
+   ],
+   [
+    10,
+    "ContainerName",
+    "string",
+    false
+   ],
+   [
+    11,
+    "ItemContainer",
+    "List_ItemContainerProperty",
+    false
+   ],
+   [
+    12,
+    "IsEventCapture",
+    "int",
+    false
+   ],
+   [
+    13,
+    "zOrderIndex",
+    "int",
+    false
+   ]
+  ],
+  "List_ItemContainerProperty": [
+   [
+    1,
+    "ItemCount",
+    "int",
+    false
+   ],
+   [
+    2,
+    "ItemWidth",
+    "int",
+    false
+   ],
+   [
+    3,
+    "IsItemSelectBorderEn",
+    "int",
+    false
+   ],
+   [
+    4,
+    "ItemName",
+    "string",
+    true
+   ]
+  ],
+  "List_ItemEvent": [
+   [
+    1,
+    "ContainerID",
+    "int",
+    false
+   ],
+   [
+    2,
+    "ContainerName",
+    "string",
+    false
+   ],
+   [
+    3,
+    "CurrentSelectItemName",
+    "string",
+    false
+   ],
+   [
+    4,
+    "CurrentSelectItemIndex",
+    "int",
+    false
+   ],
+   [
+    5,
+    "EventType",
+    "OsEventTypeList",
+    false
+   ]
+  ],
+  "LocationList_msg": [
+   [
+    1,
+    "listNum",
+    "int",
+    false
+   ],
+   [
+    2,
+    "locationName",
+    "string",
+    true
+   ],
+   [
+    3,
+    "locationIconIndex",
+    "int",
+    true
+   ],
+   [
+    4,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "MenuContainerProperty": [
+   [
+    1,
+    "MenuItems",
+    "MenuItemProperty",
+    true
+   ]
+  ],
+  "MenuInfoSend": [
+   [
+    1,
+    "itemTotalNum",
+    "int",
+    false
+   ],
+   [
+    2,
+    "item",
+    "Menu_Item_Ctx",
+    true
+   ]
+  ],
+  "MenuItemClickEvent": [
+   [
+    1,
+    "ItemID",
+    "int",
+    false
+   ]
+  ],
+  "MenuItemProperty": [
+   [
+    1,
+    "ItemName",
+    "string",
+    false
+   ],
+   [
+    2,
+    "ItemID",
+    "int",
+    false
+   ],
+   [
+    3,
+    "Position",
+    "int",
+    false
+   ],
+   [
+    4,
+    "SubItems",
+    "MenuSubItemProperty",
+    true
+   ],
+   [
+    5,
+    "CheckedIndex",
+    "int",
+    false
+   ]
+  ],
+  "MenuStartUpEvent": [
+   [
+    1,
+    "widgetId",
+    "int",
+    false
+   ]
+  ],
+  "MenuStartUpResPonse": [
+   [
+    1,
+    "errorCode",
+    "int",
+    false
+   ],
+   [
+    2,
+    "errorString",
+    "string",
+    false
+   ]
+  ],
+  "MenuSubItemProperty": [
+   [
+    1,
+    "ItemName",
+    "string",
+    false
+   ],
+   [
+    2,
+    "ItemID",
+    "int",
+    false
+   ]
+  ],
+  "MenuSubItemSwitchRequest": [
+   [
+    1,
+    "ParentItemID",
+    "int",
+    false
+   ],
+   [
+    2,
+    "SubItemID",
+    "int",
+    false
+   ],
+   [
+    3,
+    "SubItemIndex",
+    "int",
+    false
+   ]
+  ],
+  "MenuSubItemSwitchResponse": [
+   [
+    1,
+    "ParentItemID",
+    "int",
+    false
+   ],
+   [
+    2,
+    "SubItemID",
+    "int",
+    false
+   ],
+   [
+    3,
+    "Status",
+    "int",
+    false
+   ]
+  ],
+  "Menu_Item_Ctx": [
+   [
+    1,
+    "itemType",
+    "int",
+    false
+   ],
+   [
+    2,
+    "iconNum",
+    "int",
+    false
+   ],
+   [
+    3,
+    "itemName",
+    "string",
+    false
+   ],
+   [
+    4,
+    "itemAppId",
+    "int",
+    false
+   ]
+  ],
+  "Mode": [
+   [
+    1,
+    "mode",
+    "int",
+    false
+   ],
+   [
+    2,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "News": [
+   [
+    1,
+    "newsId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "title",
+    "string",
+    false
+   ],
+   [
+    3,
+    "reportTime",
+    "Int64",
+    false
+   ],
+   [
+    4,
+    "source",
+    "string",
+    false
+   ],
+   [
+    5,
+    "content",
+    "string",
+    false
+   ]
+  ],
+  "NewsExpandedPageState": [
+   [
+    1,
+    "currentNewsIndex",
+    "int",
+    false
+   ]
+  ],
+  "NoteCommResp": [
+   [
+    1,
+    "ackedCommand",
+    "NoteCommandId",
+    false
+   ],
+   [
+    2,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "NoteControl": [
+   [
+    1,
+    "cmd",
+    "NoteCtrlCmd",
+    false
+   ],
+   [
+    2,
+    "entry",
+    "NoteEntry",
+    false
+   ],
+   [
+    3,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    4,
+    "noteId",
+    "List<int",
+    false
+   ]
+  ],
+  "NoteDataPackage": [
+   [
+    1,
+    "commandId",
+    "NoteCommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "listItem",
+    "NoteListItem",
+    false
+   ],
+   [
+    4,
+    "detailMeta",
+    "NoteDetailMeta",
+    false
+   ],
+   [
+    5,
+    "detailPage",
+    "NoteDetailPage",
+    false
+   ],
+   [
+    6,
+    "ctrl",
+    "NoteControl",
+    false
+   ],
+   [
+    7,
+    "listReq",
+    "NoteListRequest",
+    false
+   ],
+   [
+    8,
+    "detailReq",
+    "NoteDetailRequest",
+    false
+   ],
+   [
+    9,
+    "pageReq",
+    "NoteDetailPageRequest",
+    false
+   ],
+   [
+    10,
+    "loadDone",
+    "NotePageLoadDone",
+    false
+   ],
+   [
+    11,
+    "statusNotify",
+    "NoteStatusNotify",
+    false
+   ],
+   [
+    12,
+    "commResp",
+    "NoteCommResp",
+    false
+   ],
+   [
+    13,
+    "draftAsrResult",
+    "NoteDraftAsrResult",
+    false
+   ],
+   [
+    14,
+    "draftControl",
+    "NoteDraftControl",
+    false
+   ],
+   [
+    15,
+    "draftVoiceControl",
+    "NoteDraftVoiceControl",
+    false
+   ],
+   [
+    16,
+    "networkStatus",
+    "NoteNetworkStatus",
+    false
+   ]
+  ],
+  "NoteDetailMeta": [
+   [
+    1,
+    "noteId",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "title",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "displayTime",
+    "string",
+    false
+   ],
+   [
+    4,
+    "isPinned",
+    "bool",
+    false
+   ],
+   [
+    5,
+    "totalPages",
+    "int",
+    false
+   ],
+   [
+    6,
+    "totalLines",
+    "int",
+    false
+   ],
+   [
+    7,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    8,
+    "requestId",
+    "int",
+    false
+   ]
+  ],
+  "NoteDetailPage": [
+   [
+    1,
+    "noteId",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "pageId",
+    "int",
+    false
+   ],
+   [
+    3,
+    "pageLineCount",
+    "int",
+    false
+   ],
+   [
+    4,
+    "pageText",
+    "List<int",
+    false
+   ],
+   [
+    5,
+    "startLine",
+    "int",
+    false
+   ],
+   [
+    6,
+    "requestId",
+    "int",
+    false
+   ],
+   [
+    7,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "NoteDetailPageRequest": [
+   [
+    1,
+    "noteId",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "pageId",
+    "int",
+    false
+   ],
+   [
+    3,
+    "requestId",
+    "int",
+    false
+   ]
+  ],
+  "NoteDetailRequest": [
+   [
+    1,
+    "noteId",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "requestId",
+    "int",
+    false
+   ]
+  ],
+  "NoteDraftAsrResult": [
+   [
+    1,
+    "replaceFrom",
+    "int",
+    false
+   ],
+   [
+    2,
+    "text",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "lineCount",
+    "int",
+    false
+   ],
+   [
+    4,
+    "isFinal",
+    "bool",
+    false
+   ]
+  ],
+  "NoteDraftControl": [
+   [
+    1,
+    "action",
+    "NoteDraftControlAction",
+    false
+   ],
+   [
+    2,
+    "entry",
+    "NoteEntry",
+    false
+   ]
+  ],
+  "NoteDraftVoiceControl": [
+   [
+    1,
+    "action",
+    "NoteDraftVoiceAction",
+    false
+   ]
+  ],
+  "NoteExpandedPageState": [
+   [
+    1,
+    "currentNoteIndex",
+    "int",
+    false
+   ],
+   [
+    2,
+    "currentNoteId",
+    "List<int",
+    false
+   ]
+  ],
+  "NoteItem": [
+   [
+    1,
+    "noteId",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "displayTime",
+    "string",
+    false
+   ],
+   [
+    3,
+    "isPinned",
+    "bool",
+    false
+   ],
+   [
+    4,
+    "title",
+    "List<int",
+    false
+   ],
+   [
+    5,
+    "summary",
+    "List<int",
+    false
+   ]
+  ],
+  "NoteListItem": [
+   [
+    1,
+    "sessionId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "updateType",
+    "NoteUpdateType",
+    false
+   ],
+   [
+    3,
+    "dir",
+    "NoteBatchDir",
+    false
+   ],
+   [
+    4,
+    "batchStatus",
+    "NoteBatchStatus",
+    false
+   ],
+   [
+    7,
+    "items",
+    "NoteItem",
+    true
+   ],
+   [
+    8,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    9,
+    "fromNoteId",
+    "List<int",
+    false
+   ],
+   [
+    10,
+    "requestId",
+    "int",
+    false
+   ]
+  ],
+  "NoteListRequest": [
+   [
+    1,
+    "dir",
+    "NoteBatchDir",
+    false
+   ],
+   [
+    2,
+    "fromNoteId",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "requestId",
+    "int",
+    false
+   ]
+  ],
+  "NoteNetworkStatus": [
+   [
+    1,
+    "disconnected",
+    "bool",
+    false
+   ]
+  ],
+  "NotePageLoadDone": [
+   [
+    1,
+    "noteId",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "startPageId",
+    "int",
+    false
+   ],
+   [
+    3,
+    "endPageId",
+    "int",
+    false
+   ]
+  ],
+  "NoteStatusNotify": [
+   [
+    1,
+    "cmd",
+    "NoteCtrlCmd",
+    false
+   ],
+   [
+    2,
+    "entry",
+    "NoteEntry",
+    false
+   ],
+   [
+    3,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "NotificationCommRsp": [
+   [
+    1,
+    "commandId",
+    "eNotificationCommandId",
+    false
+   ],
+   [
+    2,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "NotificationControl": [
+   [
+    1,
+    "notifEnable",
+    "int",
+    false
+   ],
+   [
+    2,
+    "autoDispEnable",
+    "int",
+    false
+   ],
+   [
+    3,
+    "dispTime",
+    "int",
+    false
+   ],
+   [
+    4,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    5,
+    "avoidDisturbEnable",
+    "int",
+    false
+   ]
+  ],
+  "NotificationDataPackage": [
+   [
+    1,
+    "commandId",
+    "eNotificationCommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "ctrl",
+    "NotificationControl",
+    false
+   ],
+   [
+    4,
+    "IOS",
+    "NotificationIOS",
+    false
+   ],
+   [
+    5,
+    "resp",
+    "NotificationCommRsp",
+    false
+   ],
+   [
+    6,
+    "whitelistCtrl",
+    "NotificationWhitelistCtrl",
+    false
+   ],
+   [
+    7,
+    "whitelistChk",
+    "NotificationWhitelistChk",
+    false
+   ]
+  ],
+  "NotificationIOS": [
+   [
+    1,
+    "appID",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "displayName",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "NotificationWhitelistChk": [
+   [
+    1,
+    "whitelistCrc",
+    "int",
+    false
+   ],
+   [
+    2,
+    "checkStatus",
+    "eWhitelistCheckStatus",
+    false
+   ],
+   [
+    3,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "NotificationWhitelistCtrl": [
+   [
+    1,
+    "whitelistDisable",
+    "int",
+    false
+   ],
+   [
+    2,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "OnboardingConfig": [
+   [
+    1,
+    "processId",
+    "eOnboardingProcessId",
+    false
+   ],
+   [
+    2,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    3,
+    "touchProcess",
+    "OnboardingTouchProcess",
+    false
+   ]
+  ],
+  "OnboardingDataPackage": [
+   [
+    1,
+    "commandId",
+    "eOnboardingCommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "config",
+    "OnboardingConfig",
+    false
+   ],
+   [
+    4,
+    "heartbeat",
+    "OnboardingHeartbeat",
+    false
+   ],
+   [
+    5,
+    "event",
+    "OnboardingEvent",
+    false
+   ]
+  ],
+  "OnboardingEvent": [
+   [
+    1,
+    "event",
+    "eOnboardingEvent",
+    false
+   ],
+   [
+    2,
+    "eventParam",
+    "int",
+    false
+   ],
+   [
+    3,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "OnboardingHeartbeat": [
+   [
+    1,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "OnboardingTouchProcess": [
+   [
+    1,
+    "subProcessId",
+    "eOnboardingTouchSubProcessId",
+    false
+   ]
+  ],
+  "OsNotifyPbFileTransmitStart": [
+   [
+    1,
+    "cmd",
+    "int",
+    false
+   ]
+  ],
+  "OsNotifyPbFileUpdate": [
+   [
+    1,
+    "cmd",
+    "int",
+    false
+   ]
+  ],
+  "OsResponsePbFileData": [
+   [
+    1,
+    "sessionId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "totalSize",
+    "int",
+    false
+   ],
+   [
+    3,
+    "compressMode",
+    "int",
+    false
+   ],
+   [
+    4,
+    "fragmentIndex",
+    "int",
+    false
+   ],
+   [
+    5,
+    "fragmentPacketSize",
+    "int",
+    false
+   ],
+   [
+    6,
+    "OsStatus",
+    "int",
+    false
+   ]
+  ],
+  "OsResponsePbFileInfo": [
+   [
+    1,
+    "isPbFileExist",
+    "int",
+    false
+   ],
+   [
+    2,
+    "pbFileVersion",
+    "string",
+    false
+   ],
+   [
+    3,
+    "pbFileHashCode",
+    "string",
+    false
+   ]
+  ],
+  "OsResponseUpgradePbFile": [
+   [
+    1,
+    "status",
+    "int",
+    false
+   ]
+  ],
+  "OsResponseWidgetCtx": [
+   [
+    1,
+    "subCmd",
+    "int",
+    false
+   ],
+   [
+    2,
+    "status",
+    "widget_ctx_status",
+    false
+   ],
+   [
+    3,
+    "widgetPostionIndex",
+    "int",
+    false
+   ],
+   [
+    4,
+    "UserExtIndex",
+    "int",
+    false
+   ],
+   [
+    5,
+    "mapSessionId",
+    "int",
+    false
+   ],
+   [
+    6,
+    "mapFragmentIndex",
+    "int",
+    false
+   ]
+  ],
+  "PipeRoleChange": [
+   [
+    1,
+    "asCmdRole",
+    "eGlassesLR",
+    false
+   ],
+   [
+    2,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "QuickRestart": [
+   [
+    1,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "QuicklistCommResp": [
+   [
+    1,
+    "ackedCommand",
+    "eQuicklistCommandId",
+    false
+   ],
+   [
+    2,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "QuicklistDataPackage": [
+   [
+    1,
+    "commandId",
+    "eQuicklistCommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "item",
+    "QuicklistItem",
+    false
+   ],
+   [
+    4,
+    "multItems",
+    "QuicklistMultItems",
+    false
+   ],
+   [
+    5,
+    "event",
+    "QuicklistEvent",
+    false
+   ],
+   [
+    6,
+    "foregroundControl",
+    "QuicklistForegroundControl",
+    false
+   ],
+   [
+    7,
+    "foregroundAsrResult",
+    "QuicklistForegroundAsrResult",
+    false
+   ],
+   [
+    8,
+    "foregroundResult",
+    "QuicklistForegroundResult",
+    false
+   ],
+   [
+    9,
+    "commResp",
+    "QuicklistCommResp",
+    false
+   ]
+  ],
+  "QuicklistEvent": [
+   [
+    1,
+    "event",
+    "eQuicklistEvent",
+    false
+   ],
+   [
+    2,
+    "uid",
+    "int",
+    false
+   ],
+   [
+    3,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "QuicklistExpandedPageState": [
+   [
+    1,
+    "displayedUidCount",
+    "int",
+    false
+   ],
+   [
+    2,
+    "displayedUidList",
+    "int",
+    true
+   ],
+   [
+    3,
+    "borderState",
+    "int",
+    false
+   ],
+   [
+    4,
+    "focusedUidIndex",
+    "int",
+    false
+   ],
+   [
+    5,
+    "focusedUidCompleted",
+    "bool",
+    false
+   ]
+  ],
+  "QuicklistForegroundAsrResult": [
+   [
+    1,
+    "replaceFrom",
+    "int",
+    false
+   ],
+   [
+    2,
+    "text",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "isFinal",
+    "bool",
+    false
+   ],
+   [
+    4,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "QuicklistForegroundControl": [
+   [
+    1,
+    "action",
+    "eQuicklistForegroundControlAction",
+    false
+   ]
+  ],
+  "QuicklistForegroundPreviewItem": [
+   [
+    1,
+    "title",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "dueTimeText",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "completed",
+    "bool",
+    false
+   ]
+  ],
+  "QuicklistForegroundResult": [
+   [
+    1,
+    "createdCount",
+    "int",
+    false
+   ],
+   [
+    2,
+    "outcome",
+    "eQuicklistForegroundOutcome",
+    false
+   ],
+   [
+    3,
+    "previewItems",
+    "QuicklistForegroundPreviewItem",
+    true
+   ],
+   [
+    4,
+    "resultText",
+    "List<int",
+    false
+   ],
+   [
+    5,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "QuicklistItem": [
+   [
+    1,
+    "uid",
+    "int",
+    false
+   ],
+   [
+    2,
+    "index",
+    "int",
+    false
+   ],
+   [
+    3,
+    "isCompleted",
+    "int",
+    false
+   ],
+   [
+    4,
+    "timestamp",
+    "int64",
+    false
+   ],
+   [
+    5,
+    "title",
+    "List<int",
+    false
+   ],
+   [
+    6,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    7,
+    "tsType",
+    "eQuicklistTsType",
+    false
+   ]
+  ],
+  "QuicklistMultItems": [
+   [
+    1,
+    "dataType",
+    "eQuicklistDataType",
+    false
+   ],
+   [
+    2,
+    "totalCount",
+    "int",
+    false
+   ],
+   [
+    3,
+    "items",
+    "QuicklistItem",
+    true
+   ],
+   [
+    4,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "RebuildPageContainer": [
+   [
+    1,
+    "ContainerTotalNum",
+    "int",
+    false
+   ],
+   [
+    2,
+    "ListObject",
+    "ListContainerProperty",
+    true
+   ],
+   [
+    3,
+    "TextObject",
+    "TextContainerProperty",
+    true
+   ],
+   [
+    4,
+    "ImageObject",
+    "ImageContainerProperty",
+    true
+   ],
+   [
+    5,
+    "MenuObject",
+    "MenuContainerProperty",
+    false
+   ]
+  ],
+  "RequestNewsFifoCountCmd": [
+   [
+    1,
+    "cmd",
+    "int",
+    false
+   ]
+  ],
+  "ResponseCreateStartupCmd": [
+   [
+    1,
+    "ResCmdMsg",
+    "EvenHub_ErrorCode_List",
+    false
+   ]
+  ],
+  "ResponseHeartBeatCmd": [
+   [
+    1,
+    "Cnt",
+    "int",
+    false
+   ],
+   [
+    2,
+    "ResCmdMsg",
+    "EvenHub_ErrorCode_List",
+    false
+   ]
+  ],
+  "ResponseImageRawDataCmd": [
+   [
+    1,
+    "ContainerID",
+    "int",
+    false
+   ],
+   [
+    2,
+    "ContainerName",
+    "string",
+    false
+   ],
+   [
+    3,
+    "MapSessionId",
+    "int",
+    false
+   ],
+   [
+    4,
+    "MapTotalSize",
+    "int",
+    false
+   ],
+   [
+    5,
+    "CompressMode",
+    "int",
+    false
+   ],
+   [
+    6,
+    "MapFragmentIndex",
+    "int",
+    false
+   ],
+   [
+    7,
+    "MapFragmentPacketSize",
+    "int",
+    false
+   ],
+   [
+    8,
+    "ErrorCode",
+    "EvenHub_ErrorCode_List",
+    false
+   ]
+  ],
+  "ResponseMenuInfo": [
+   [
+    1,
+    "respValue",
+    "int",
+    false
+   ]
+  ],
+  "ResponseNewsFifoMsg": [
+   [
+    1,
+    "count",
+    "int",
+    false
+   ]
+  ],
+  "ResponseRebuildCmd": [
+   [
+    1,
+    "ResCmdMsg",
+    "EvenHub_ErrorCode_List",
+    false
+   ]
+  ],
+  "ResponseShutDownCmd": [
+   [
+    1,
+    "ResCmdMsg",
+    "EvenHub_ErrorCode_List",
+    false
+   ]
+  ],
+  "ResponseTextUpgradeCmd": [
+   [
+    1,
+    "ResCmdMsg",
+    "EvenHub_ErrorCode_List",
+    false
+   ]
+  ],
+  "RestoreFactory": [
+   [
+    1,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "RingDataPackage": [
+   [
+    1,
+    "commandId",
+    "eRingCommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "event",
+    "RingEvent",
+    false
+   ],
+   [
+    4,
+    "rawData",
+    "RingRawData",
+    false
+   ]
+  ],
+  "RingEvent": [
+   [
+    1,
+    "ringMac",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "eventId",
+    "eRingEvent",
+    false
+   ],
+   [
+    3,
+    "eventParam",
+    "int",
+    false
+   ],
+   [
+    4,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "RingInfo": [
+   [
+    1,
+    "connectRing",
+    "bool",
+    false
+   ],
+   [
+    2,
+    "ringMac",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "ringName",
+    "List<int",
+    false
+   ],
+   [
+    4,
+    "connRet",
+    "int",
+    false
+   ],
+   [
+    5,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "RingRawData": [
+   [
+    1,
+    "battery",
+    "int",
+    false
+   ],
+   [
+    2,
+    "chargeStates",
+    "int",
+    false
+   ],
+   [
+    3,
+    "hr",
+    "int",
+    false
+   ],
+   [
+    4,
+    "hrTimestamp",
+    "int",
+    false
+   ],
+   [
+    5,
+    "spo2",
+    "int",
+    false
+   ],
+   [
+    6,
+    "spo2Timestamp",
+    "int",
+    false
+   ],
+   [
+    7,
+    "hrv",
+    "int",
+    false
+   ],
+   [
+    8,
+    "hrvTimestamp",
+    "int",
+    false
+   ],
+   [
+    9,
+    "temp",
+    "int",
+    false
+   ],
+   [
+    10,
+    "tempTimestamp",
+    "int",
+    false
+   ],
+   [
+    11,
+    "actKcal",
+    "int",
+    false
+   ],
+   [
+    12,
+    "actKcalTimestamp",
+    "int",
+    false
+   ],
+   [
+    13,
+    "allKcal",
+    "int",
+    false
+   ],
+   [
+    14,
+    "allKcalTimestamp",
+    "int",
+    false
+   ],
+   [
+    15,
+    "steps",
+    "int",
+    false
+   ],
+   [
+    16,
+    "stepsTimestamp",
+    "int",
+    false
+   ],
+   [
+    17,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "Schedule": [
+   [
+    1,
+    "scheduleId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "title",
+    "string",
+    false
+   ],
+   [
+    3,
+    "location",
+    "string",
+    false
+   ],
+   [
+    4,
+    "time",
+    "string",
+    false
+   ],
+   [
+    5,
+    "endTimestamp",
+    "int",
+    false
+   ]
+  ],
+  "SendDeviceEvent": [
+   [
+    1,
+    "ListEvent",
+    "List_ItemEvent",
+    false
+   ],
+   [
+    2,
+    "TextEvent",
+    "Text_ItemEvent",
+    false
+   ],
+   [
+    3,
+    "SysEvent",
+    "Sys_ItemEvent",
+    false
+   ]
+  ],
+  "SetupStatusUpgrade": [
+   [
+    1,
+    "widgetPostionIndex",
+    "int",
+    false
+   ],
+   [
+    2,
+    "SetupStatus",
+    "int",
+    false
+   ],
+   [
+    3,
+    "pbFileVersion",
+    "string",
+    false
+   ],
+   [
+    4,
+    "pbFileHashCode",
+    "string",
+    false
+   ]
+  ],
+  "Shortcut_Glasses_Setting": [
+   [
+    1,
+    "target",
+    "Shortcut_Glasses_Target",
+    false
+   ],
+   [
+    2,
+    "application",
+    "ShortcutApplicationType",
+    false
+   ],
+   [
+    3,
+    "evenhubWidgetId",
+    "int",
+    false
+   ],
+   [
+    4,
+    "evenhubName",
+    "string",
+    false
+   ]
+  ],
+  "Shortcut_Ring_Setting": [
+   [
+    1,
+    "application",
+    "ShortcutApplicationType",
+    false
+   ],
+   [
+    2,
+    "displayOffEnable",
+    "bool",
+    false
+   ],
+   [
+    3,
+    "evenhubWidgetId",
+    "int",
+    false
+   ],
+   [
+    4,
+    "evenhubName",
+    "string",
+    false
+   ]
+  ],
+  "ShutDownContaniner": [
+   [
+    1,
+    "exitMode",
+    "int",
+    false
+   ]
+  ],
+  "SnInfo": [
+   [
+    1,
+    "snId",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "Stock": [
+   [
+    1,
+    "stockCode",
+    "string",
+    false
+   ],
+   [
+    2,
+    "marketSuffix",
+    "string",
+    false
+   ],
+   [
+    3,
+    "marketCap",
+    "double",
+    false
+   ],
+   [
+    4,
+    "priceChangePercent",
+    "float",
+    false
+   ],
+   [
+    5,
+    "currentPrice",
+    "float",
+    false
+   ],
+   [
+    6,
+    "companyName",
+    "string",
+    false
+   ],
+   [
+    7,
+    "dayHigh",
+    "float",
+    false
+   ],
+   [
+    8,
+    "dayLow",
+    "float",
+    false
+   ],
+   [
+    9,
+    "openPrice",
+    "float",
+    false
+   ],
+   [
+    10,
+    "volume",
+    "Int64",
+    false
+   ],
+   [
+    11,
+    "marketValue",
+    "double",
+    false
+   ],
+   [
+    12,
+    "peRatio",
+    "float",
+    false
+   ],
+   [
+    13,
+    "changingTrend",
+    "int",
+    false
+   ],
+   [
+    14,
+    "pointTotal",
+    "int",
+    false
+   ],
+   [
+    15,
+    "darkPrice",
+    "float",
+    false
+   ],
+   [
+    16,
+    "brightPrice",
+    "float",
+    true
+   ]
+  ],
+  "StockExpandedPageState": [
+   [
+    1,
+    "currentPageIndex",
+    "int",
+    false
+   ]
+  ],
+  "Sys_ItemEvent": [
+   [
+    1,
+    "EventType",
+    "OsEventTypeList",
+    false
+   ],
+   [
+    2,
+    "EventSource",
+    "EventSourceType",
+    false
+   ],
+   [
+    3,
+    "IMUData",
+    "IMU_Report_Data",
+    false
+   ],
+   [
+    4,
+    "systemExitReasonCode",
+    "int",
+    false
+   ],
+   [
+    5,
+    "widgetId",
+    "int",
+    false
+   ],
+   [
+    6,
+    "sessionId",
+    "int",
+    false
+   ]
+  ],
+  "TelepromptAISync": [
+   [
+    1,
+    "pageId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "lineId",
+    "int",
+    false
+   ],
+   [
+    3,
+    "charId",
+    "int",
+    false
+   ]
+  ],
+  "TelepromptCommResp": [
+   [
+    1,
+    "errCode",
+    "TelepromptErrorCode",
+    false
+   ]
+  ],
+  "TelepromptControl": [
+   [
+    1,
+    "cmd",
+    "TelepromptCtrlCmd",
+    false
+   ],
+   [
+    2,
+    "startSettings",
+    "TelepromptSetting",
+    false
+   ],
+   [
+    3,
+    "errCode",
+    "TelepromptErrorCode",
+    false
+   ]
+  ],
+  "TelepromptDataPackage": [
+   [
+    1,
+    "commandId",
+    "TelepromptCommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "ctrl",
+    "TelepromptControl",
+    false
+   ],
+   [
+    4,
+    "fileList",
+    "TelepromptFileList",
+    false
+   ],
+   [
+    5,
+    "pageData",
+    "TelepromptPageData",
+    false
+   ],
+   [
+    6,
+    "aiSync",
+    "TelepromptAISync",
+    false
+   ],
+   [
+    7,
+    "statusNotify",
+    "TelepromptStatusNotify",
+    false
+   ],
+   [
+    8,
+    "fileListReq",
+    "TelepromptFileListRequest",
+    false
+   ],
+   [
+    9,
+    "fileSelect",
+    "TelepromptFileSelect",
+    false
+   ],
+   [
+    10,
+    "pageDataReq",
+    "TelepromptPageDataRequest",
+    false
+   ],
+   [
+    11,
+    "scrollSync",
+    "TelepromptScrollSync",
+    false
+   ],
+   [
+    12,
+    "commResp",
+    "TelepromptCommResp",
+    false
+   ],
+   [
+    13,
+    "heartBeat",
+    "TelepromptHeartBeat",
+    false
+   ],
+   [
+    14,
+    "loadDone",
+    "TelepromptPageLoadDone",
+    false
+   ],
+   [
+    15,
+    "modeSwitchReq",
+    "TelepromptModeSwitchRequest",
+    false
+   ],
+   [
+    16,
+    "modeSwitchRsp",
+    "TelepromptModeSwitchResponse",
+    false
+   ],
+   [
+    17,
+    "endSessionReq",
+    "TelepromptEndSessionRequest",
+    false
+   ],
+   [
+    18,
+    "globalModeUpdate",
+    "TelepromptGlobalModeUpdate",
+    false
+   ]
+  ],
+  "TelepromptEndSessionRequest": [],
+  "TelepromptFileInfo": [
+   [
+    1,
+    "fileId",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "filename",
+    "List<int",
+    false
+   ]
+  ],
+  "TelepromptFileList": [
+   [
+    1,
+    "files",
+    "TelepromptFileInfo",
+    true
+   ],
+   [
+    2,
+    "menuConfig",
+    "TelepromptMenuConfig",
+    false
+   ]
+  ],
+  "TelepromptFileListRequest": [],
+  "TelepromptFileSelect": [
+   [
+    1,
+    "fileId",
+    "List<int",
+    false
+   ]
+  ],
+  "TelepromptGlobalModeUpdate": [
+   [
+    1,
+    "mode",
+    "TelepromptMode",
+    false
+   ]
+  ],
+  "TelepromptHeartBeat": [
+   [
+    1,
+    "appPageId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "appLineId",
+    "int",
+    false
+   ],
+   [
+    3,
+    "osPageId",
+    "int",
+    false
+   ],
+   [
+    4,
+    "osLineId",
+    "int",
+    false
+   ]
+  ],
+  "TelepromptMenuConfig": [
+   [
+    1,
+    "mode",
+    "TelepromptMode",
+    false
+   ]
+  ],
+  "TelepromptModeSwitchRequest": [
+   [
+    1,
+    "mode",
+    "TelepromptMode",
+    false
+   ]
+  ],
+  "TelepromptModeSwitchResponse": [
+   [
+    1,
+    "errCode",
+    "TelepromptErrorCode",
+    false
+   ]
+  ],
+  "TelepromptPageData": [
+   [
+    1,
+    "pageId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "pageLineCount",
+    "int",
+    false
+   ],
+   [
+    3,
+    "pageText",
+    "List<int",
+    false
+   ]
+  ],
+  "TelepromptPageDataRequest": [
+   [
+    1,
+    "pageId",
+    "int",
+    false
+   ]
+  ],
+  "TelepromptPageLoadDone": [
+   [
+    1,
+    "startPageId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "endPageId",
+    "int",
+    false
+   ]
+  ],
+  "TelepromptScrollSync": [
+   [
+    1,
+    "pageId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "lineId",
+    "int",
+    false
+   ]
+  ],
+  "TelepromptSetting": [
+   [
+    1,
+    "mode",
+    "TelepromptMode",
+    false
+   ],
+   [
+    2,
+    "startPageId",
+    "int",
+    false
+   ],
+   [
+    3,
+    "startLineId",
+    "int",
+    false
+   ],
+   [
+    4,
+    "totalPages",
+    "int",
+    false
+   ],
+   [
+    5,
+    "totalLines",
+    "int",
+    false
+   ],
+   [
+    6,
+    "displayWidth",
+    "int",
+    false
+   ],
+   [
+    7,
+    "scrollIntervalMs",
+    "int",
+    false
+   ],
+   [
+    8,
+    "countdownSeconds",
+    "int",
+    false
+   ],
+   [
+    9,
+    "displayLines",
+    "int",
+    false
+   ],
+   [
+    10,
+    "scrollMode",
+    "TelepromptScrollMode",
+    false
+   ]
+  ],
+  "TelepromptStatusNotify": [
+   [
+    1,
+    "cmd",
+    "TelepromptCtrlCmd",
+    false
+   ],
+   [
+    2,
+    "errCode",
+    "TelepromptErrorCode",
+    false
+   ]
+  ],
+  "TerminalAgent": [
+   [
+    1,
+    "agentId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "displayName",
+    "List<int",
+    false
+   ]
+  ],
+  "TerminalAgentFilterSync": [
+   [
+    1,
+    "agentId",
+    "int",
+    false
+   ]
+  ],
+  "TerminalAgentInterrupt": [
+   [
+    1,
+    "sessionId",
+    "int",
+    false
+   ]
+  ],
+  "TerminalAsrResult": [
+   [
+    1,
+    "text",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "sentenceFinal",
+    "int",
+    false
+   ],
+   [
+    3,
+    "allFinal",
+    "int",
+    false
+   ]
+  ],
+  "TerminalAwaitUserDismiss": [
+   [
+    1,
+    "sessionId",
+    "int",
+    false
+   ]
+  ],
+  "TerminalClose": [
+   [
+    1,
+    "errCode",
+    "TerminalErrorCode",
+    false
+   ]
+  ],
+  "TerminalCommResp": [
+   [
+    1,
+    "errCode",
+    "TerminalErrorCode",
+    false
+   ]
+  ],
+  "TerminalContentSync": [
+   [
+    1,
+    "sessionId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "phase",
+    "TerminalContentSyncPhase",
+    false
+   ]
+  ],
+  "TerminalContentUpsert": [
+   [
+    1,
+    "sessionId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "contentId",
+    "int",
+    false
+   ],
+   [
+    3,
+    "kind",
+    "TerminalContentKind",
+    false
+   ],
+   [
+    4,
+    "text",
+    "List<int",
+    false
+   ]
+  ],
+  "TerminalDataPackage": [
+   [
+    1,
+    "commandId",
+    "TerminalCommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "open",
+    "TerminalOpenContext",
+    false
+   ],
+   [
+    4,
+    "close",
+    "TerminalClose",
+    false
+   ],
+   [
+    5,
+    "asrResult",
+    "TerminalAsrResult",
+    false
+   ],
+   [
+    6,
+    "sessionStateUpdate",
+    "TerminalSessionStateUpdate",
+    false
+   ],
+   [
+    7,
+    "contentUpsert",
+    "TerminalContentUpsert",
+    false
+   ],
+   [
+    8,
+    "query",
+    "TerminalQuery",
+    false
+   ],
+   [
+    10,
+    "sessionListUpdate",
+    "TerminalSessionList",
+    false
+   ],
+   [
+    11,
+    "sessionSwitchResult",
+    "TerminalOperationResult",
+    false
+   ],
+   [
+    12,
+    "sessionChange",
+    "TerminalSessionChange",
+    false
+   ],
+   [
+    13,
+    "newSessionResult",
+    "TerminalOperationResult",
+    false
+   ],
+   [
+    14,
+    "contentSync",
+    "TerminalContentSync",
+    false
+   ],
+   [
+    15,
+    "errorMsg",
+    "TerminalErrorMsg",
+    false
+   ],
+   [
+    16,
+    "newSessionStart",
+    "TerminalNewSessionStart",
+    false
+   ],
+   [
+    20,
+    "startRequest",
+    "TerminalStartRequest",
+    false
+   ],
+   [
+    21,
+    "exitNotify",
+    "TerminalExitNotify",
+    false
+   ],
+   [
+    22,
+    "voiceInput",
+    "TerminalVoiceInput",
+    false
+   ],
+   [
+    23,
+    "queryReply",
+    "TerminalQueryReply",
+    false
+   ],
+   [
+    24,
+    "agentInterrupt",
+    "TerminalAgentInterrupt",
+    false
+   ],
+   [
+    25,
+    "sessionSwitchRequest",
+    "TerminalSessionSwitchRequest",
+    false
+   ],
+   [
+    26,
+    "newSessionRequest",
+    "TerminalNewSessionRequest",
+    false
+   ],
+   [
+    27,
+    "newSessionCancel",
+    "TerminalNewSessionCancel",
+    false
+   ],
+   [
+    28,
+    "displayStateNotify",
+    "TerminalDisplayState",
+    false
+   ],
+   [
+    29,
+    "agentFilterSync",
+    "TerminalAgentFilterSync",
+    false
+   ],
+   [
+    30,
+    "listFocus",
+    "TerminalListFocus",
+    false
+   ],
+   [
+    31,
+    "overlayFocus",
+    "TerminalOverlayFocus",
+    false
+   ],
+   [
+    32,
+    "awaitUserDismiss",
+    "TerminalAwaitUserDismiss",
+    false
+   ],
+   [
+    33,
+    "thinkingWordSync",
+    "TerminalThinkingWordSync",
+    false
+   ],
+   [
+    40,
+    "commResp",
+    "TerminalCommResp",
+    false
+   ],
+   [
+    41,
+    "heartBeat",
+    "TerminalHeartBeat",
+    false
+   ]
+  ],
+  "TerminalDisplayState": [
+   [
+    1,
+    "state",
+    "TerminalDisplayStateNotify",
+    false
+   ],
+   [
+    2,
+    "sessionId",
+    "int",
+    false
+   ],
+   [
+    3,
+    "overlay",
+    "TerminalOverlayKind",
+    false
+   ]
+  ],
+  "TerminalErrorMsg": [
+   [
+    1,
+    "errCode",
+    "TerminalErrorCode",
+    false
+   ]
+  ],
+  "TerminalExitNotify": [],
+  "TerminalHeartBeat": [],
+  "TerminalListFocus": [
+   [
+    1,
+    "focusedIndex",
+    "int",
+    false
+   ]
+  ],
+  "TerminalNewSessionCancel": [],
+  "TerminalNewSessionRequest": [
+   [
+    1,
+    "agentId",
+    "int",
+    false
+   ]
+  ],
+  "TerminalNewSessionStart": [
+   [
+    1,
+    "agentId",
+    "int",
+    false
+   ]
+  ],
+  "TerminalOpenContext": [
+   [
+    1,
+    "agents",
+    "TerminalAgent",
+    true
+   ],
+   [
+    2,
+    "sessionList",
+    "TerminalSessionList",
+    false
+   ]
+  ],
+  "TerminalOperationResult": [
+   [
+    1,
+    "result",
+    "TerminalOperationResultCode",
+    false
+   ]
+  ],
+  "TerminalOverlayFocus": [
+   [
+    1,
+    "overlay",
+    "TerminalOverlayKind",
+    false
+   ],
+   [
+    2,
+    "focusedIndex",
+    "int",
+    false
+   ]
+  ],
+  "TerminalQuery": [
+   [
+    1,
+    "queryId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "question",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "options",
+    "TerminalQueryOption",
+    true
+   ],
+   [
+    4,
+    "sessionId",
+    "int",
+    false
+   ]
+  ],
+  "TerminalQueryOption": [
+   [
+    1,
+    "optionId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "optionText",
+    "List<int",
+    false
+   ]
+  ],
+  "TerminalQueryReply": [
+   [
+    1,
+    "queryId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "optionId",
+    "int",
+    false
+   ]
+  ],
+  "TerminalSessionChange": [
+   [
+    1,
+    "sessionId",
+    "int",
+    false
+   ]
+  ],
+  "TerminalSessionList": [
+   [
+    1,
+    "currentSessionId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "sessions",
+    "TerminalSessionListItem",
+    true
+   ]
+  ],
+  "TerminalSessionListItem": [
+   [
+    1,
+    "sessionId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "title",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "agentId",
+    "int",
+    false
+   ],
+   [
+    4,
+    "state",
+    "TerminalSessionState",
+    false
+   ]
+  ],
+  "TerminalSessionStateUpdate": [
+   [
+    1,
+    "sessionId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "state",
+    "TerminalSessionState",
+    false
+   ]
+  ],
+  "TerminalSessionSwitchRequest": [
+   [
+    1,
+    "sessionId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "fromNotification",
+    "bool",
+    false
+   ]
+  ],
+  "TerminalStartRequest": [],
+  "TerminalThinkingWordSync": [
+   [
+    1,
+    "sessionId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "text",
+    "List<int",
+    false
+   ]
+  ],
+  "TerminalVoiceInput": [
+   [
+    1,
+    "cmd",
+    "TerminalVoiceCmd",
+    false
+   ]
+  ],
+  "TextContainerProperty": [
+   [
+    1,
+    "XPosition",
+    "int",
+    false
+   ],
+   [
+    2,
+    "YPosition",
+    "int",
+    false
+   ],
+   [
+    3,
+    "Width",
+    "int",
+    false
+   ],
+   [
+    4,
+    "Height",
+    "int",
+    false
+   ],
+   [
+    5,
+    "BorderWidth",
+    "int",
+    false
+   ],
+   [
+    6,
+    "BorderColor",
+    "int",
+    false
+   ],
+   [
+    7,
+    "BorderRadius",
+    "int",
+    false
+   ],
+   [
+    8,
+    "PaddingLength",
+    "int",
+    false
+   ],
+   [
+    9,
+    "ContainerID",
+    "int",
+    false
+   ],
+   [
+    10,
+    "ContainerName",
+    "string",
+    false
+   ],
+   [
+    11,
+    "IsEventCapture",
+    "int",
+    false
+   ],
+   [
+    12,
+    "Content",
+    "string",
+    false
+   ],
+   [
+    13,
+    "zOrderIndex",
+    "int",
+    false
+   ],
+   [
+    14,
+    "TextColor",
+    "int",
+    false
+   ]
+  ],
+  "TextContainerUpgrade": [
+   [
+    1,
+    "ContainerID",
+    "int",
+    false
+   ],
+   [
+    2,
+    "ContainerName",
+    "string",
+    false
+   ],
+   [
+    3,
+    "ContentOffset",
+    "int",
+    false
+   ],
+   [
+    4,
+    "ContentLength",
+    "int",
+    false
+   ],
+   [
+    5,
+    "Content",
+    "string",
+    false
+   ],
+   [
+    6,
+    "TextColor",
+    "int",
+    false
+   ]
+  ],
+  "TextGroupUpgradeCmd": [
+   [
+    1,
+    "widgetPostionIndex",
+    "int",
+    false
+   ],
+   [
+    2,
+    "UserExtIndex",
+    "int",
+    false
+   ],
+   [
+    3,
+    "objDispCtx",
+    "List<int",
+    false
+   ]
+  ],
+  "TextGroupUpgradeCmdList": [
+   [
+    1,
+    "items",
+    "TextGroupUpgradeCmd",
+    true
+   ]
+  ],
+  "Text_ItemEvent": [
+   [
+    1,
+    "ContainerID",
+    "int",
+    false
+   ],
+   [
+    2,
+    "ContainerName",
+    "string",
+    false
+   ],
+   [
+    3,
+    "EventType",
+    "OsEventTypeList",
+    false
+   ]
+  ],
+  "TimeSync": [
+   [
+    1,
+    "timestamp",
+    "int",
+    false
+   ],
+   [
+    2,
+    "timezone",
+    "int",
+    false
+   ],
+   [
+    3,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "TranscribeControl": [
+   [
+    1,
+    "cmd",
+    "TranscribeCmd",
+    false
+   ],
+   [
+    2,
+    "noteIdx",
+    "int",
+    false
+   ],
+   [
+    3,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "TranscribeDataPackage": [
+   [
+    1,
+    "commandId",
+    "eTranscribeCommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "ctrl",
+    "TranscribeControl",
+    false
+   ],
+   [
+    4,
+    "result",
+    "TranscribeResult",
+    false
+   ],
+   [
+    5,
+    "notify",
+    "TranscribeNotify",
+    false
+   ],
+   [
+    6,
+    "resp",
+    "TranscribeResp",
+    false
+   ],
+   [
+    7,
+    "heartbeat",
+    "TranscribeHeartBeat",
+    false
+   ]
+  ],
+  "TranscribeHeartBeat": [
+   [
+    1,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "TranscribeNotify": [
+   [
+    1,
+    "cmd",
+    "TranscribeCmd",
+    false
+   ],
+   [
+    2,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "TranscribeResp": [
+   [
+    1,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "TranscribeResult": [
+   [
+    1,
+    "text",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    3,
+    "endFlag",
+    "int",
+    false
+   ],
+   [
+    4,
+    "speaker",
+    "List<int",
+    false
+   ]
+  ],
+  "TranslateControl": [
+   [
+    1,
+    "cmd",
+    "TranslateCmd",
+    false
+   ],
+   [
+    2,
+    "languagePair",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "useAudio",
+    "int",
+    false
+   ],
+   [
+    4,
+    "errorCode",
+    "TranslateErrorCode",
+    false
+   ],
+   [
+    5,
+    "langList",
+    "TranslateLangItem",
+    true
+   ],
+   [
+    6,
+    "srcKey",
+    "List<int",
+    false
+   ],
+   [
+    7,
+    "dstKey",
+    "List<int",
+    false
+   ]
+  ],
+  "TranslateDataPackage": [
+   [
+    1,
+    "commandId",
+    "eTranslateCommandId",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "ctrl",
+    "TranslateControl",
+    false
+   ],
+   [
+    4,
+    "result",
+    "TranslateResult",
+    false
+   ],
+   [
+    5,
+    "notify",
+    "TranslateNotify",
+    false
+   ],
+   [
+    6,
+    "modeSwitch",
+    "TranslateModeSwitch",
+    false
+   ],
+   [
+    7,
+    "resp",
+    "TranslateResp",
+    false
+   ],
+   [
+    8,
+    "heartbeat",
+    "TranslateHeartBeat",
+    false
+   ],
+   [
+    9,
+    "langSwitchReq",
+    "TranslateLangSwitchRequest",
+    false
+   ],
+   [
+    10,
+    "langSwitchRsp",
+    "TranslateLangSwitchResponse",
+    false
+   ]
+  ],
+  "TranslateHeartBeat": [],
+  "TranslateLangItem": [
+   [
+    1,
+    "key",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "text",
+    "List<int",
+    false
+   ]
+  ],
+  "TranslateLangSwitchRequest": [
+   [
+    1,
+    "langKey",
+    "List<int",
+    false
+   ]
+  ],
+  "TranslateLangSwitchResponse": [
+   [
+    1,
+    "errorCode",
+    "TranslateErrorCode",
+    false
+   ]
+  ],
+  "TranslateModeSwitch": [
+   [
+    1,
+    "mode",
+    "int",
+    false
+   ]
+  ],
+  "TranslateNotify": [
+   [
+    1,
+    "cmd",
+    "TranslateCmd",
+    false
+   ],
+   [
+    2,
+    "errorCode",
+    "TranslateErrorCode",
+    false
+   ]
+  ],
+  "TranslateResp": [
+   [
+    1,
+    "errorCode",
+    "TranslateErrorCode",
+    false
+   ]
+  ],
+  "TranslateResult": [
+   [
+    1,
+    "srcText",
+    "List<int",
+    false
+   ],
+   [
+    2,
+    "dstText",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "errorCode",
+    "TranslateErrorCode",
+    false
+   ],
+   [
+    4,
+    "endFlag",
+    "int",
+    false
+   ],
+   [
+    5,
+    "speaker",
+    "List<int",
+    false
+   ]
+  ],
+  "UnpairInfo": [
+   [
+    1,
+    "dev",
+    "eDevice",
+    false
+   ],
+   [
+    2,
+    "ringMac",
+    "List<int",
+    false
+   ],
+   [
+    3,
+    "result",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "UserExtLayoutConfigure": [
+   [
+    1,
+    "userExtObjName",
+    "string",
+    false
+   ],
+   [
+    2,
+    "miniObjCfg",
+    "mini_widget_object",
+    true
+   ],
+   [
+    3,
+    "expObjCfg",
+    "expand_widget_object",
+    true
+   ],
+   [
+    4,
+    "iconRawData",
+    "List<int",
+    false
+   ],
+   [
+    5,
+    "SetupStatus",
+    "int",
+    false
+   ],
+   [
+    6,
+    "widgetPostionIndex",
+    "int",
+    false
+   ]
+  ],
+  "WatchfaceLayout1Cfg": [
+   [
+    1,
+    "clockType",
+    "int",
+    false
+   ],
+   [
+    2,
+    "leftSelect",
+    "watchfaceComponentList",
+    false
+   ],
+   [
+    3,
+    "rightSelect",
+    "watchfaceComponentList",
+    false
+   ]
+  ],
+  "WatchfaceLayout2Cfg": [
+   [
+    1,
+    "alignIndex",
+    "int",
+    false
+   ],
+   [
+    2,
+    "clockType",
+    "int",
+    false
+   ],
+   [
+    3,
+    "dateEn",
+    "int",
+    false
+   ],
+   [
+    4,
+    "list",
+    "watchfaceComponentList",
+    true
+   ]
+  ],
+  "WatchfaceLayout3Cfg": [
+   [
+    1,
+    "alignIndex",
+    "int",
+    false
+   ],
+   [
+    2,
+    "dateEn",
+    "int",
+    false
+   ],
+   [
+    3,
+    "temperatureEn",
+    "int",
+    false
+   ]
+  ],
+  "WatchfaceLayout4Cfg": [
+   [
+    1,
+    "alignIndex",
+    "int",
+    false
+   ],
+   [
+    2,
+    "worldClockCnt",
+    "int",
+    false
+   ],
+   [
+    3,
+    "worldClockName",
+    "string",
+    true
+   ],
+   [
+    4,
+    "timezoneOffset",
+    "float",
+    true
+   ]
+  ],
+  "Wear_Detection_Setting": [
+   [
+    1,
+    "wearDetectionSwitch",
+    "int",
+    false
+   ]
+  ],
+  "basic_info_msg": [
+   [
+    1,
+    "directionSignIndex",
+    "int",
+    false
+   ],
+   [
+    2,
+    "distance",
+    "string",
+    false
+   ],
+   [
+    3,
+    "roadName",
+    "string",
+    false
+   ],
+   [
+    4,
+    "spendTime",
+    "string",
+    false
+   ],
+   [
+    5,
+    "remainDistance",
+    "string",
+    false
+   ],
+   [
+    6,
+    "etaTime",
+    "string",
+    false
+   ],
+   [
+    7,
+    "speed",
+    "string",
+    false
+   ],
+   [
+    8,
+    "navigateWorkMethod",
+    "int",
+    false
+   ],
+   [
+    9,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    10,
+    "basicInfoIndex",
+    "int",
+    false
+   ]
+  ],
+  "ble_trans_level_msg": [
+   [
+    1,
+    "bleTransLevel",
+    "int",
+    false
+   ]
+  ],
+  "compass_info_msg": [
+   [
+    1,
+    "compassIndex",
+    "int",
+    false
+   ]
+  ],
+  "dashboard_general_setting": [
+   [
+    1,
+    "autoCloseValue",
+    "int",
+    false
+   ]
+  ],
+  "delete_file_msg": [
+   [
+    1,
+    "fileName",
+    "string",
+    false
+   ]
+  ],
+  "evenhub_main_msg_ctx": [
+   [
+    1,
+    "Cmd",
+    "EvenHub_Cmd_List",
+    false
+   ],
+   [
+    2,
+    "MagicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "CreateMessage",
+    "CreateStartUpPageContainer",
+    false
+   ],
+   [
+    4,
+    "StartupResCmd",
+    "ResponseCreateStartupCmd",
+    false
+   ],
+   [
+    5,
+    "ImgRawMsg",
+    "ImageRawDataUpdate",
+    false
+   ],
+   [
+    6,
+    "ImgResCmd",
+    "ResponseImageRawDataCmd",
+    false
+   ],
+   [
+    7,
+    "RebuildContainer",
+    "RebuildPageContainer",
+    false
+   ],
+   [
+    8,
+    "RebuildResCmd",
+    "ResponseRebuildCmd",
+    false
+   ],
+   [
+    9,
+    "TextUpgrade",
+    "TextContainerUpgrade",
+    false
+   ],
+   [
+    10,
+    "TextResCmd",
+    "ResponseTextUpgradeCmd",
+    false
+   ],
+   [
+    11,
+    "ShutDownCmd",
+    "ShutDownContaniner",
+    false
+   ],
+   [
+    12,
+    "ShutDownResCmd",
+    "ResponseShutDownCmd",
+    false
+   ],
+   [
+    13,
+    "DevEvent",
+    "SendDeviceEvent",
+    false
+   ],
+   [
+    14,
+    "HeartPacketCmd",
+    "HeartBeatPacket",
+    false
+   ],
+   [
+    15,
+    "DevResHeartPacket",
+    "ResponseHeartBeatCmd",
+    false
+   ],
+   [
+    16,
+    "DevPrivateEvent",
+    "CommonDevicePrivateEvent",
+    false
+   ],
+   [
+    17,
+    "DevSysEvent",
+    "CommonDevicePrivateSystemEvent",
+    false
+   ],
+   [
+    18,
+    "AudioCtrCommand",
+    "AudioCtrCmd",
+    false
+   ],
+   [
+    19,
+    "AudioResCommand",
+    "AudioResCmd",
+    false
+   ],
+   [
+    20,
+    "MenuStartEv",
+    "MenuStartUpEvent",
+    false
+   ],
+   [
+    21,
+    "MenuRes",
+    "MenuStartUpResPonse",
+    false
+   ],
+   [
+    22,
+    "ImuCtrl",
+    "IMU_CtrlCmd",
+    false
+   ],
+   [
+    23,
+    "IMURes",
+    "IMU_CtrlCmd_Response",
+    false
+   ],
+   [
+    24,
+    "MenuItemClick",
+    "MenuItemClickEvent",
+    false
+   ],
+   [
+    25,
+    "MenuSubReq",
+    "MenuSubItemSwitchRequest",
+    false
+   ],
+   [
+    26,
+    "MenuSubRes",
+    "MenuSubItemSwitchResponse",
+    false
+   ]
+  ],
+  "expand_widget_object": [
+   [
+    1,
+    "widgetPostionIndex",
+    "int",
+    false
+   ],
+   [
+    2,
+    "UserExtIndex",
+    "int",
+    false
+   ],
+   [
+    3,
+    "containerType",
+    "int",
+    false
+   ],
+   [
+    4,
+    "layoutX",
+    "int",
+    false
+   ],
+   [
+    5,
+    "layoutY",
+    "int",
+    false
+   ],
+   [
+    6,
+    "layoutHeight",
+    "int",
+    false
+   ],
+   [
+    7,
+    "layoutLength",
+    "int",
+    false
+   ],
+   [
+    8,
+    "defaultCtx",
+    "List<int",
+    false
+   ]
+  ],
+  "extend_info_msg": [
+   [
+    1,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    2,
+    "errorMessage",
+    "string",
+    false
+   ],
+   [
+    3,
+    "errorIndex",
+    "int",
+    false
+   ]
+  ],
+  "logger_main_msg_ctx": [
+   [
+    1,
+    "cmd",
+    "logger_Cmd_list",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "bleTransEn",
+    "int",
+    false
+   ],
+   [
+    4,
+    "levelMsg",
+    "ble_trans_level_msg",
+    false
+   ],
+   [
+    5,
+    "logStr",
+    "string",
+    false
+   ],
+   [
+    6,
+    "requestMsg",
+    "request_filelist_msg",
+    false
+   ],
+   [
+    7,
+    "delMsg",
+    "delete_file_msg",
+    false
+   ]
+  ],
+  "max_map_msg": [
+   [
+    1,
+    "mapSessionId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "mapTotalSize",
+    "int",
+    false
+   ],
+   [
+    3,
+    "compressMode",
+    "int",
+    false
+   ],
+   [
+    4,
+    "mapFragmentIndex",
+    "int",
+    false
+   ],
+   [
+    5,
+    "mapFragmentPacketSize",
+    "int",
+    false
+   ],
+   [
+    6,
+    "mapRawData",
+    "List<int",
+    false
+   ],
+   [
+    7,
+    "errorCode",
+    "eErrorCode",
+    false
+   ]
+  ],
+  "meun_main_msg_ctx": [
+   [
+    1,
+    "Cmd",
+    "Menu_Cmd_List",
+    false
+   ],
+   [
+    2,
+    "MagicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "sendData",
+    "MenuInfoSend",
+    false
+   ],
+   [
+    4,
+    "resData",
+    "ResponseMenuInfo",
+    false
+   ]
+  ],
+  "mini_map_msg": [
+   [
+    1,
+    "mapSize",
+    "int",
+    false
+   ],
+   [
+    2,
+    "compressMode",
+    "int",
+    false
+   ],
+   [
+    3,
+    "mapRawData",
+    "List<int",
+    false
+   ],
+   [
+    4,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    5,
+    "rotationAngle",
+    "int",
+    false
+   ],
+   [
+    6,
+    "miniMapBorderEn",
+    "int",
+    false
+   ],
+   [
+    7,
+    "mapSessionId",
+    "int",
+    false
+   ],
+   [
+    8,
+    "mapFragmentIndex",
+    "int",
+    false
+   ],
+   [
+    9,
+    "mapFragmentPacketSize",
+    "int",
+    false
+   ]
+  ],
+  "mini_widget_object": [
+   [
+    1,
+    "widgetPostionIndex",
+    "int",
+    false
+   ],
+   [
+    2,
+    "UserExtIndex",
+    "int",
+    false
+   ],
+   [
+    3,
+    "containerType",
+    "int",
+    false
+   ],
+   [
+    4,
+    "layoutX",
+    "int",
+    false
+   ],
+   [
+    5,
+    "layoutY",
+    "int",
+    false
+   ],
+   [
+    6,
+    "layoutHeight",
+    "int",
+    false
+   ],
+   [
+    7,
+    "layoutLength",
+    "int",
+    false
+   ],
+   [
+    8,
+    "defaultCtx",
+    "List<int",
+    false
+   ]
+  ],
+  "module_configure_main_msg_ctx": [
+   [
+    1,
+    "cmd",
+    "module_configure_Cmd_list",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "SysGeneralSetting",
+    "send_system_general_setting",
+    false
+   ],
+   [
+    4,
+    "DashboardGeneralSetting",
+    "dashboard_general_setting",
+    false
+   ]
+  ],
+  "navigation_main_msg_ctx": [
+   [
+    1,
+    "cmd",
+    "Navigation_Cmd_list",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "extMsg",
+    "extend_info_msg",
+    false
+   ],
+   [
+    4,
+    "list",
+    "LocationList_msg",
+    false
+   ],
+   [
+    5,
+    "info",
+    "basic_info_msg",
+    false
+   ],
+   [
+    6,
+    "miniMapData",
+    "mini_map_msg",
+    false
+   ],
+   [
+    7,
+    "maxMapData",
+    "max_map_msg",
+    false
+   ],
+   [
+    8,
+    "selectIndex",
+    "os_select_location_msg",
+    false
+   ],
+   [
+    9,
+    "viewMsg",
+    "view_info_msg",
+    false
+   ],
+   [
+    10,
+    "compassMsg",
+    "compass_info_msg",
+    false
+   ],
+   [
+    11,
+    "swtichTransportMethodMsg",
+    "switch_transport_method_info_msg",
+    false
+   ],
+   [
+    12,
+    "responseInfoMsg",
+    "switch_transport_method_response_info_msg",
+    false
+   ]
+  ],
+  "os_select_location_msg": [
+   [
+    1,
+    "locationName",
+    "string",
+    false
+   ],
+   [
+    2,
+    "errorCode",
+    "eErrorCode",
+    false
+   ],
+   [
+    3,
+    "locationIndex",
+    "int",
+    false
+   ],
+   [
+    4,
+    "navigateMethod",
+    "int",
+    false
+   ]
+  ],
+  "rNewsWidget": [
+   [
+    1,
+    "newsTotal",
+    "int",
+    false
+   ],
+   [
+    2,
+    "newsNum",
+    "int",
+    false
+   ],
+   [
+    3,
+    "news",
+    "News",
+    false
+   ],
+   [
+    4,
+    "newsForceUpgrade",
+    "int",
+    false
+   ]
+  ],
+  "rScheduleWidget": [
+   [
+    1,
+    "scheduleTotal",
+    "int",
+    false
+   ],
+   [
+    2,
+    "scheduleNum",
+    "int",
+    false
+   ],
+   [
+    3,
+    "schedule",
+    "Schedule",
+    false
+   ],
+   [
+    4,
+    "scheduleAuthority",
+    "int",
+    false
+   ]
+  ],
+  "rStatusComponent": [
+   [
+    1,
+    "weather",
+    "rWeatherStatus",
+    false
+   ]
+  ],
+  "rStockWidget": [
+   [
+    1,
+    "stockTotal",
+    "int",
+    false
+   ],
+   [
+    2,
+    "stockNum",
+    "int",
+    false
+   ],
+   [
+    3,
+    "stock",
+    "Stock",
+    false
+   ]
+  ],
+  "rWeatherStatus": [
+   [
+    1,
+    "temperature",
+    "float",
+    false
+   ],
+   [
+    2,
+    "unit",
+    "TemperatureUnit",
+    false
+   ],
+   [
+    3,
+    "type",
+    "WeatherType",
+    false
+   ],
+   [
+    4,
+    "updateTime",
+    "Int64",
+    false
+   ],
+   [
+    5,
+    "weatherStatusString",
+    "string",
+    false
+   ],
+   [
+    6,
+    "rainfallProbabilityIcon",
+    "int",
+    false
+   ],
+   [
+    7,
+    "rainfallProbabilityHintString",
+    "string",
+    false
+   ],
+   [
+    8,
+    "sunsetSelect",
+    "int",
+    false
+   ],
+   [
+    9,
+    "sunsetStringHint",
+    "string",
+    false
+   ]
+  ],
+  "rWidgetComponent": [
+   [
+    1,
+    "news",
+    "rNewsWidget",
+    false
+   ],
+   [
+    2,
+    "stock",
+    "rStockWidget",
+    false
+   ],
+   [
+    3,
+    "schedule",
+    "rScheduleWidget",
+    false
+   ]
+  ],
+  "request_filelist_msg": [
+   [
+    1,
+    "fileName",
+    "string",
+    true
+   ]
+  ],
+  "sNewsWidget": [
+   [
+    1,
+    "applyEvent",
+    "sNewsWidgetApplyNews",
+    false
+   ],
+   [
+    2,
+    "syncEvent",
+    "sNewsWidgetSync",
+    false
+   ]
+  ],
+  "sNewsWidgetApplyNews": [
+   [
+    1,
+    "requiredCount",
+    "int",
+    false
+   ],
+   [
+    2,
+    "requiredStartId",
+    "int",
+    false
+   ]
+  ],
+  "sNewsWidgetSync": [
+   [
+    1,
+    "syncNewsId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "syncNewsBytesRead",
+    "Int64",
+    false
+   ]
+  ],
+  "sNotificationStatus": [
+   [
+    1,
+    "unreadCount",
+    "int",
+    false
+   ]
+  ],
+  "sPageStateSync": [
+   [
+    1,
+    "currentPageType",
+    "PageType",
+    false
+   ],
+   [
+    2,
+    "dashboardMain",
+    "DashboardMainPageState",
+    false
+   ],
+   [
+    3,
+    "newsExpanded",
+    "NewsExpandedPageState",
+    false
+   ],
+   [
+    4,
+    "stockExpanded",
+    "StockExpandedPageState",
+    false
+   ],
+   [
+    5,
+    "calendarExpanded",
+    "CalendarExpandedPageState",
+    false
+   ],
+   [
+    6,
+    "quicklistExpanded",
+    "QuicklistExpandedPageState",
+    false
+   ],
+   [
+    7,
+    "healthExpanded",
+    "HealthExpandedPageState",
+    false
+   ],
+   [
+    8,
+    "noteExpanded",
+    "NoteExpandedPageState",
+    false
+   ]
+  ],
+  "sPowerStatus": [
+   [
+    1,
+    "powerLeft",
+    "float",
+    false
+   ],
+   [
+    2,
+    "powerRight",
+    "float",
+    false
+   ]
+  ],
+  "sScheduleWidget": [
+   [
+    1,
+    "syncScheduleId",
+    "int",
+    false
+   ],
+   [
+    2,
+    "syncScheduleLine",
+    "int",
+    false
+   ]
+  ],
+  "sStatusComponent": [
+   [
+    1,
+    "notification",
+    "sNotificationStatus",
+    false
+   ],
+   [
+    2,
+    "power",
+    "sPowerStatus",
+    false
+   ]
+  ],
+  "sStockWidget": [
+   [
+    1,
+    "syncStockCode",
+    "string",
+    false
+   ]
+  ],
+  "sWidgetComponent": [
+   [
+    1,
+    "news",
+    "sNewsWidget",
+    false
+   ],
+   [
+    2,
+    "stock",
+    "sStockWidget",
+    false
+   ],
+   [
+    3,
+    "schedule",
+    "sScheduleWidget",
+    false
+   ]
+  ],
+  "send_system_general_setting": [
+   [
+    1,
+    "languageIndex",
+    "int",
+    false
+   ]
+  ],
+  "switch_transport_method_info_msg": [
+   [
+    1,
+    "navigateMethod",
+    "int",
+    false
+   ]
+  ],
+  "switch_transport_method_response_info_msg": [
+   [
+    1,
+    "status",
+    "int",
+    false
+   ]
+  ],
+  "sync_info_data_msg": [
+   [
+    1,
+    "backgroundAppID",
+    "int",
+    false
+   ],
+   [
+    2,
+    "foregroundAppID",
+    "int",
+    false
+   ]
+  ],
+  "sync_info_main_msg_ctx": [
+   [
+    1,
+    "cmdList",
+    "Sync_Info_Cmd_list",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "dataMsg",
+    "sync_info_data_msg",
+    false
+   ]
+  ],
+  "tracepoint_common_rsp_msg": [
+   [
+    1,
+    "result",
+    "int",
+    false
+   ]
+  ],
+  "tracepoint_delete_file_msg": [
+   [
+    1,
+    "fileName",
+    "string",
+    false
+   ]
+  ],
+  "tracepoint_filelist_msg": [
+   [
+    1,
+    "fileName",
+    "string",
+    true
+   ]
+  ],
+  "tracepoint_main_msg_ctx": [
+   [
+    1,
+    "cmd",
+    "tracepoint_Cmd_list",
+    false
+   ],
+   [
+    2,
+    "magicRandom",
+    "int",
+    false
+   ],
+   [
+    3,
+    "requestMsg",
+    "tracepoint_filelist_msg",
+    false
+   ],
+   [
+    4,
+    "delMsg",
+    "tracepoint_delete_file_msg",
+    false
+   ],
+   [
+    5,
+    "rspMsg",
+    "tracepoint_common_rsp_msg",
+    false
+   ]
+  ],
+  "view_info_msg": [
+   [
+    1,
+    "viewIndex",
+    "int",
+    false
+   ]
+  ],
+  "watchfaceLayoutConfigure": [
+   [
+    1,
+    "layout1Msg",
+    "WatchfaceLayout1Cfg",
+    false
+   ],
+   [
+    2,
+    "layout2Msg",
+    "WatchfaceLayout2Cfg",
+    false
+   ],
+   [
+    3,
+    "layout3Msg",
+    "WatchfaceLayout3Cfg",
+    false
+   ],
+   [
+    4,
+    "layout4Msg",
+    "WatchfaceLayout4Cfg",
+    false
+   ]
+  ],
+  "widgetUpgradeCtxSubCmd": [
+   [
+    1,
+    "TextUpgradeCmd",
+    "TextGroupUpgradeCmdList",
+    false
+   ],
+   [
+    2,
+    "ImgUpgradeCmd",
+    "ImageUpgradeCmd",
+    false
+   ],
+   [
+    3,
+    "SetupStatusUpgradeCmd",
+    "SetupStatusUpgrade",
+    false
+   ]
+  ]
+ }
+}

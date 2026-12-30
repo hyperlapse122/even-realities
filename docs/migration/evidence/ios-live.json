@@ -1,0 +1,1308 @@
+{
+ "action-ai-g2-audio-start": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#49935",
+   "snapshot g2.mic.streaming=True",
+   "ui action-status"
+  ]
+ },
+ "action-ai-g2-audio-stop": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#50575",
+   "snapshot g2.mic.streaming=False",
+   "ui action-status"
+  ]
+ },
+ "action-ai-g2-even-ai-ask-mock": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "lens frame 13 after 10",
+   "wire_in g2_r/5401#18239",
+   "wire_in g2_r/5401#18464",
+   "ui ai-last-answer"
+  ]
+ },
+ "action-ai-g2-even-ai-cancel-skill": {
+  "plan": "unsupported_by_emulator",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#35197",
+   "ui action-status"
+  ]
+ },
+ "action-ai-g2-even-ai-confirm-skill": {
+  "plan": "unsupported_by_emulator",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#31293",
+   "ui action-status"
+  ]
+ },
+ "action-ai-g2-even-ai-exit": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#48779",
+   "wire_in g2_r/5401#48781",
+   "snapshot g2.mic.streaming=False",
+   "ui action-ai-g2-even-ai-exit disabled"
+  ]
+ },
+ "action-ai-g2-even-ai-home": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#12266",
+   "ui action-status"
+  ]
+ },
+ "action-ai-g2-even-ai-request-history": {
+  "plan": "unsupported_by_emulator",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#40567",
+   "ui ai-history-status"
+  ]
+ },
+ "action-ai-g2-even-ai-select-agent": {
+  "plan": "unsupported_by_emulator",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#19122",
+   "ui ai-error"
+  ]
+ },
+ "action-ai-g2-even-ai-send-agent-menu": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#18688",
+   "ui action-status"
+  ]
+ },
+ "action-ai-g2-even-ai-send-demo-skill": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#23633",
+   "ui action-status"
+  ]
+ },
+ "action-ai-g2-even-ai-send-event": {
+  "plan": "unsupported_by_emulator",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#7446",
+   "ui ai-error absent",
+   "ui action-status"
+  ]
+ },
+ "action-ai-g2-even-ai-serve-local-history": {
+  "plan": "unsupported_by_emulator",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#43900",
+   "ui action-status"
+  ]
+ },
+ "action-ai-g2-even-ai-set-voice-wake": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#50769",
+   "ui action-status"
+  ]
+ },
+ "action-ai-g2-even-ai-simulate-hey-even": {
+  "plan": "unavailable_on_platform",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#3178",
+   "snapshot g2.mic.streaming=True",
+   "ui action-ai-g2-even-ai-simulate-hey-even disabled",
+   "ui ai-session-counters"
+  ]
+ },
+ "action-ai-g2-even-ai-skill-timeout": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#27497",
+   "ui action-status"
+  ]
+ },
+ "action-ai-g2-even-ai-suggestion-confirm": {
+  "plan": "unsupported_by_emulator",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#37972",
+   "ui action-status"
+  ]
+ },
+ "action-ai-g2-reset-mic-pcm": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui glasses-audio-retained"
+  ]
+ },
+ "action-console-clear-logs": {
+  "plan": "pass",
+  "run": "c49c16a006bda994",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui action-status",
+   "ui console-event-count"
+  ]
+ },
+ "action-console-g2-even-hub-close": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "snapshot g2.display_on=False",
+   "wire_in g2_r/5401#61885",
+   "ui action-status"
+  ]
+ },
+ "action-console-g2-even-hub-show": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "lens frame 56 after 52",
+   "wire_in g2_r/5401#59311",
+   "ui action-status"
+  ]
+ },
+ "action-console-g2-even-hub-update": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "lens frame 58 after 57",
+   "wire_in g2_r/5401#61741",
+   "ui action-status"
+  ]
+ },
+ "action-console-g2-refresh-config": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#62400",
+   "ui action-status"
+  ]
+ },
+ "action-console-g2-send-heartbeat-now": {
+  "plan": "pass",
+  "run": "60b6325f99e28a9e",
+  "evidence": [
+   "wire_in g2_r/5401#2936",
+   "ui action-status"
+  ]
+ },
+ "action-console-g2-send-raw": {
+  "plan": "pass",
+  "run": "60b6325f99e28a9e",
+  "evidence": [
+   "wire_in g2_r/5401#2973 hex=0102030405060708",
+   "ui console-raw-status"
+  ]
+ },
+ "action-console-ring-bind-to-glasses": {
+  "plan": "pass",
+  "run": "60b6325f99e28a9e",
+  "evidence": [
+   "wire_in r1/BAE80012#3360 answered by wire_out r1/BAE80013#3364",
+   "ui action-status"
+  ]
+ },
+ "action-console-ring-read-config": {
+  "plan": "pass",
+  "run": "60b6325f99e28a9e",
+  "evidence": [
+   "wire_in r1/BAE80012#3200 answered by wire_out r1/BAE80013#3203",
+   "wire_in r1/BAE80012#3204 answered by wire_out r1/BAE80013#3207",
+   "ui action-status"
+  ]
+ },
+ "action-console-ring-send-raw": {
+  "plan": "pass",
+  "run": "60b6325f99e28a9e",
+  "evidence": [
+   "wire_in r1/BAE80012#3086 hex=00d99381e564016408000000020c004e8a",
+   "wire_in r1/BAE80012#3086 answered by wire_out r1/BAE80013#3088",
+   "ui console-raw-status"
+  ]
+ },
+ "action-console-ring-start-hrv": {
+  "plan": "pass",
+  "run": "60b6325f99e28a9e",
+  "evidence": [
+   "wire_in r1/BAE80012#3255 answered by wire_out r1/BAE80013#3261",
+   "ui action-status"
+  ]
+ },
+ "action-console-ring-time-sync": {
+  "plan": "pass",
+  "run": "60b6325f99e28a9e",
+  "evidence": [
+   "wire_in r1/BAE80012#3136 answered by wire_out r1/BAE80013#3142",
+   "ui action-status"
+  ]
+ },
+ "action-dashboard-disconnect-g2": {
+  "plan": "pass",
+  "run": "60b6325f99e28a9e",
+  "evidence": [
+   "bridge disconnect at command index 30",
+   "ui phase-G2_RIGHT"
+  ]
+ },
+ "action-dashboard-disconnect-ring": {
+  "plan": "pass",
+  "run": "60b6325f99e28a9e",
+  "evidence": [
+   "bridge disconnect at command index 15",
+   "ui phase-R1"
+  ]
+ },
+ "action-dashboard-g2-retry-auth": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#3092",
+   "wire_in g2_r/5401#3097",
+   "ui action-status"
+  ]
+ },
+ "action-dashboard-g2-send-time-sync": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#3157",
+   "ui action-status"
+  ]
+ },
+ "action-devices-cancel-offline-pairing": {
+  "plan": "pass",
+  "run": "fd57452d8a8990d7",
+  "evidence": [
+   "bridge latest scan command is scan_stop",
+   "ui offline-pairing-status"
+  ]
+ },
+ "action-devices-connect-g2": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "bridge connect at command index 4",
+   "bridge subscribe at command index 6",
+   "wire_in g2_r/5401#2826",
+   "wire_in g2_r/5401#2877",
+   "wire_in g2_r/5401#2892",
+   "snapshot g2.auth=True",
+   "ui phase-G2_RIGHT"
+  ]
+ },
+ "action-devices-connect-ring": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "bridge connect at command index 12",
+   "wire_in r1/BAE80012#2976 answered by wire_out r1/BAE80013#3010",
+   "wire_in r1/BAE80012#3013 answered by wire_out r1/BAE80013#3022",
+   "ui phase-R1"
+  ]
+ },
+ "action-devices-refresh-system-state": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui bluetooth-state"
+  ]
+ },
+ "action-devices-required-permissions": {
+  "plan": "unsupported_by_emulator",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "ui action-devices-required-permissions absent",
+   "ui bluetooth-state"
+  ]
+ },
+ "action-devices-start-offline-pairing": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "bridge scan_start at command index 17",
+   "wire_in r1/BAE80012#3064 answered by wire_out r1/BAE80013#3068",
+   "ui offline-pairing-status"
+  ]
+ },
+ "action-devices-start-scan": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "bridge scan_start at command index 2",
+   "ui action-devices-start-scan disabled",
+   "ui action-devices-connect-g2"
+  ]
+ },
+ "action-devices-stop-scan": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "bridge scan_stop at command index 16",
+   "ui action-devices-stop-scan disabled"
+  ]
+ },
+ "action-glassapps-clear-ota-state": {
+  "plan": "pass",
+  "run": "52c75937dde98031",
+  "evidence": [
+   "bridge disconnect at command index 28",
+   "bridge disconnect at command index 29",
+   "ui firmware-reset-status"
+  ]
+ },
+ "action-glassapps-g2-audio-report-start": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#22198",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-audio-report-stop": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#23300 answered by wire_out g2_r/5402#23306",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-conversate-control": {
+  "plan": "pass",
+  "run": "4ffbeab9a918d179",
+  "evidence": [
+   "wire_in g2_r/5401#8282",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-conversate-start": {
+  "plan": "pass",
+  "run": "a021b0396413953d",
+  "evidence": [
+   "lens frame 21 after 3",
+   "wire_in g2_r/5401#3057",
+   "wire_in g2_r/5401#4982",
+   "wire_in g2_r/5401#5028",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-dashboard-ext-move-widget": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-dashboard-ext-set-pos": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-dashboard-ext-set-user-ext": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-dashboard-ext-toggle-widget": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-even-hub-rebuild-image": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#17434",
+   "wire_in g2_r/5401#17536",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-even-hub-set-imu": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#18380",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-even-hub-show-bitmap": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "lens frame 46 after 36",
+   "wire_in g2_r/5401#20334",
+   "wire_in g2_r/5401#20390",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-even-hub-show-menu": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "lens frame 35 after 31",
+   "wire_in g2_r/5401#19293",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-even-hub-show-sample-image": {
+  "plan": "pass",
+  "run": "a021b0396413953d",
+  "evidence": [
+   "lens frame 32 after 22",
+   "wire_in g2_r/5401#15177",
+   "wire_in g2_r/5401#17056",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-firmware-update-latest": {
+  "plan": "pass",
+  "run": "52c75937dde98031",
+  "evidence": [
+   "bridge disconnect at command index 22",
+   "wire_in g2_l/0001#4310 hex=aa2101030101c00000f0e1",
+   "snapshot g2.ota.active=True",
+   "ui g2-firmware-progress"
+  ]
+ },
+ "action-glassapps-g2-navigation-arrive": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#6326",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-navigation-recalc": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#5993",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-navigation-start": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "lens frame 5 after 4",
+   "wire_in g2_r/5401#4509",
+   "wire_in g2_r/5401#4511",
+   "ui navigation-state"
+  ]
+ },
+ "action-glassapps-g2-navigation-stop": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#6361",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-navigation-switch-transport": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#6134",
+   "ui navigation-transport"
+  ]
+ },
+ "action-glassapps-g2-note-close": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#3071",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-note-refresh": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#3060",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-note-simulate-detail-request": {
+  "plan": "unsupported_by_emulator",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#2965",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-note-simulate-draft-save": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#3033",
+   "wire_in g2_r/5401#3035",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-note-simulate-list-request": {
+  "plan": "unsupported_by_emulator",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#2927",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-note-simulate-page-request": {
+  "plan": "unsupported_by_emulator",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#3015",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-preview-dashboard-ext-layout": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-push-dashboard-demo": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#10483 answered by wire_out g2_r/5402#10487",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-push-health-snapshot": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#10496",
+   "wire_in g2_r/5401#10498",
+   "wire_in g2_r/5401#10500",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-push-menu-info": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#10515",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-push-notification-settings": {
+  "plan": "pass",
+  "run": "4ffbeab9a918d179",
+  "evidence": [
+   "wire_in g2_r/5401#12115",
+   "wire_in g2_r/5401#12123",
+   "wire_in g2_r/5401#12144",
+   "wire_in g2_r/5401#12153",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-quicklist-add": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#3105",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-quicklist-sync": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#3098",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-quicklist-toggle": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#3114",
+   "wire_in g2_r/5401#3118",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-request-dashboard-ext-info": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#10732",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-request-sync-info": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#10523",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-retry-ring-bind": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#23516",
+   "wire_in r1/BAE80012#23522 answered by wire_out r1/BAE80013#23526",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-send-onboarding": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "lens frame 14 after 13",
+   "wire_in g2_r/5401#10577",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-set-dashboard-auto-close": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#10560",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-set-language-index": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#10529",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-set-whitelist-disabled": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#23406",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-simulate-audio-report-end": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-teleprompt-control": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#4118",
+   "wire_in g2_r/5401#4120",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-teleprompt-present": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "lens frame 3 after 2",
+   "wire_in g2_r/5401#3138",
+   "wire_in g2_r/5401#3140",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-teleprompt-request-file-list": {
+  "plan": "unsupported_by_emulator",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#4030",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-terminal-ask": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "lens frame 12 after 10",
+   "wire_in g2_r/5401#8356",
+   "wire_in g2_r/5401#8478",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-terminal-close": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#8694",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-terminal-open-demo": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#6828",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-transcribe-control": {
+  "plan": "unsupported_by_emulator",
+  "run": "4ffbeab9a918d179",
+  "evidence": [
+   "wire_in g2_r/5401#2933",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-transcribe-start": {
+  "plan": "unsupported_by_emulator",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#4228",
+   "wire_in g2_r/5401#4230",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-transcribe-stop": {
+  "plan": "unsupported_by_emulator",
+  "run": "a021b0396413953d",
+  "evidence": [
+   "wire_in g2_r/5401#2958",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-translate-control": {
+  "plan": "pass",
+  "run": "dc6964d8ce42757b",
+  "evidence": [
+   "wire_in g2_r/5401#2912",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-translate-mode-switch": {
+  "plan": "unsupported_by_emulator",
+  "run": "dc6964d8ce42757b",
+  "evidence": [
+   "wire_in g2_r/5401#6132",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-translate-send-result": {
+  "plan": "pass",
+  "run": "dc6964d8ce42757b",
+  "evidence": [
+   "lens frame 7 after 6",
+   "wire_in g2_r/5401#7954",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-translate-set-language-pair": {
+  "plan": "pass",
+  "run": "dc6964d8ce42757b",
+  "evidence": [
+   "wire_in g2_r/5401#4732",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-g2-upload-dashboard-ext-layout": {
+  "plan": "pass",
+  "run": "f802e09983619b36",
+  "evidence": [
+   "wire_in g2_r/5401#10815",
+   "wire_in g2_r/5401#10851",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-go-more-raw-clear": {
+  "plan": "pass",
+  "run": "e15561f3e3500c0b",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui health-operation",
+   "ui health-retained-frames"
+  ]
+ },
+ "action-glassapps-go-more-raw-export": {
+  "plan": "pass",
+  "run": "e15561f3e3500c0b",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui health-operation"
+  ]
+ },
+ "action-glassapps-go-more-ready-export": {
+  "plan": "pass",
+  "run": "e15561f3e3500c0b",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui health-operation"
+  ]
+ },
+ "action-glassapps-r1-firmware-update-latest": {
+  "plan": "pass",
+  "run": "52c75937dde98031",
+  "evidence": [
+   "bridge disconnect at command index 7",
+   "wire_in r1/8EC90001#2987 hex=020000",
+   "wire_in r1/8EC90002#2999 hex=128a010a4408011240080310341a028002200028",
+   "snapshot r1.dfu.active=True",
+   "ui r1-firmware-progress"
+  ]
+ },
+ "action-glassapps-r1-health-analyze-raw": {
+  "plan": "pass",
+  "run": "a021b0396413953d",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui health-summary"
+  ]
+ },
+ "action-glassapps-r1-health-force-awake-sleep": {
+  "plan": "pass",
+  "run": "a021b0396413953d",
+  "evidence": [
+   "wire_in r1/BAE80012#19479 taken by the ring at event seq 19480",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-r1-health-heart-rate-stop": {
+  "plan": "pass",
+  "run": "a021b0396413953d",
+  "evidence": [
+   "wire_in r1/BAE80012#19227 answered by wire_out r1/BAE80013#19232",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-r1-health-heart-rate-test": {
+  "plan": "pass",
+  "run": "a021b0396413953d",
+  "evidence": [
+   "wire_in r1/BAE80012#19167 answered by wire_out r1/BAE80013#19172",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-r1-health-hrv-test": {
+  "plan": "pass",
+  "run": "a021b0396413953d",
+  "evidence": [
+   "wire_in r1/BAE80012#19353 answered by wire_out r1/BAE80013#19359",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-r1-health-request-daily": {
+  "plan": "pass",
+  "run": "e15561f3e3500c0b",
+  "evidence": [
+   "wire_in r1/BAE80012#2918 answered by wire_out r1/BAE80013#2927",
+   "wire_in r1/BAE80012#2929 answered by wire_out r1/BAE80013#2934",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-r1-health-spo2-test": {
+  "plan": "pass",
+  "run": "a021b0396413953d",
+  "evidence": [
+   "wire_in r1/BAE80012#19294 answered by wire_out r1/BAE80013#19299",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-r1-health-sport-start": {
+  "plan": "unsupported_by_emulator",
+  "run": "a021b0396413953d",
+  "evidence": [
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-r1-health-sport-stop": {
+  "plan": "unsupported_by_emulator",
+  "run": "a021b0396413953d",
+  "evidence": [
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-r1-health-vivo-test": {
+  "plan": "pass",
+  "run": "a021b0396413953d",
+  "evidence": [
+   "wire_in r1/BAE80012#19413 answered by wire_out r1/BAE80013#19419",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-ring-activate-go-more-local": {
+  "plan": "pass",
+  "run": "a021b0396413953d",
+  "evidence": [
+   "wire_in r1/BAE80012#20029 answered by wire_out r1/BAE80013#20033",
+   "ui gomore-key-status"
+  ]
+ },
+ "action-glassapps-ring-request-go-more-status": {
+  "plan": "pass",
+  "run": "a021b0396413953d",
+  "evidence": [
+   "wire_in r1/BAE80012#19937 answered by wire_out r1/BAE80013#19940",
+   "ui action-status"
+  ]
+ },
+ "action-glassapps-ring-send-offline-algo-key": {
+  "plan": "pass",
+  "run": "a021b0396413953d",
+  "evidence": [
+   "wire_in r1/BAE80012#20127 answered by wire_out r1/BAE80013#20132",
+   "ui gomore-key-status"
+  ]
+ },
+ "action-glassapps-ring-set-go-more-pkey": {
+  "plan": "pass",
+  "run": "f0c1c236472efd95",
+  "evidence": [
+   "wire_in r1/BAE80012#3220 answered by wire_out r1/BAE80013#3224",
+   "ui gomore-key-status"
+  ]
+ },
+ "action-settings-g2-quick-restart": {
+  "plan": "pass",
+  "run": "60b6325f99e28a9e",
+  "evidence": [
+   "wire_in g2_r/5401#3796",
+   "g2 firmware restart at event seq 3798",
+   "ui action-status"
+  ]
+ },
+ "action-settings-g2-restore-factory": {
+  "plan": "pass",
+  "run": "c49c16a006bda994",
+  "evidence": [
+   "wire_in g2_r/5401#3271",
+   "g2 firmware restart at event seq 3273",
+   "ui action-status"
+  ]
+ },
+ "action-settings-g2-send-ring-info": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#56890",
+   "ui action-status"
+  ]
+ },
+ "action-settings-g2-set-app-page": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#56666",
+   "ui action-status"
+  ]
+ },
+ "action-settings-g2-set-auto-brightness": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#54797",
+   "ui action-status"
+  ]
+ },
+ "action-settings-g2-set-brightness": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#54739",
+   "ui action-status"
+  ]
+ },
+ "action-settings-g2-set-dominant-hand": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#56772",
+   "ui action-status"
+  ]
+ },
+ "action-settings-g2-set-head-up": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#56508",
+   "ui action-status"
+  ]
+ },
+ "action-settings-g2-set-head-up-calibration": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#56549",
+   "ui action-status"
+  ]
+ },
+ "action-settings-g2-set-shortcut-glasses": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#56698",
+   "ui action-status"
+  ]
+ },
+ "action-settings-g2-set-shortcut-ring": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#56736",
+   "ui action-status"
+  ]
+ },
+ "action-settings-g2-set-silent-mode": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#54856",
+   "ui action-status"
+  ]
+ },
+ "action-settings-g2-set-universe": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#56821",
+   "wire_in g2_r/5401#56821",
+   "wire_in g2_r/5401#56821",
+   "wire_in g2_r/5401#56821",
+   "wire_in g2_r/5401#56821",
+   "ui action-status"
+  ]
+ },
+ "action-settings-g2-set-wear-detection": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#56467",
+   "ui action-status"
+  ]
+ },
+ "action-settings-g2-set-x-coordinate": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#56591",
+   "ui action-status"
+  ]
+ },
+ "action-settings-g2-set-y-coordinate": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#56633",
+   "ui action-status"
+  ]
+ },
+ "action-settings-g2-unpair-glasses": {
+  "plan": "pass",
+  "run": "c49c16a006bda994",
+  "evidence": [
+   "wire_in g2_r/5401#3220 answered by wire_out g2_r/5402#3222",
+   "ui action-status"
+  ]
+ },
+ "action-settings-ring-unpair": {
+  "plan": "pass",
+  "run": "c49c16a006bda994",
+  "evidence": [
+   "wire_in g2_r/5401#3017",
+   "bridge disconnect at command index 15",
+   "ui action-status"
+  ]
+ },
+ "action-tools-clear-recent-notifications": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#53024",
+   "ui action-status"
+  ]
+ },
+ "action-tools-dismiss-notification": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#51941",
+   "ui action-status"
+  ]
+ },
+ "action-tools-g2-reset-whitelist-apps": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#53632",
+   "wire_in g2_r/5401#53652",
+   "ui action-status"
+  ]
+ },
+ "action-tools-g2-unpair-ring": {
+  "plan": "pass",
+  "run": "c49c16a006bda994",
+  "evidence": [
+   "wire_in g2_r/5401#3153",
+   "ui action-status"
+  ]
+ },
+ "action-tools-g2-whitelist-apps": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui has=dev.h82.evenrealities.example"
+  ]
+ },
+ "action-tools-is-notification-listener-enabled": {
+  "plan": "unavailable_on_platform",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui action-tools-is-notification-listener-enabled"
+  ]
+ },
+ "action-tools-mock-add-note": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui text"
+  ]
+ },
+ "action-tools-mock-add-quick-item": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui action-tools-mock-toggle-quick-item"
+  ]
+ },
+ "action-tools-mock-delete-note": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui action-tools-mock-delete-note absent"
+  ]
+ },
+ "action-tools-mock-refresh-briefing": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui tools-weather-summary"
+  ]
+ },
+ "action-tools-mock-show-briefing": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "lens frame 44 after 43",
+   "wire_in g2_r/5401#54486",
+   "ui action-status"
+  ]
+ },
+ "action-tools-mock-show-note": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "lens frame 41 after 40",
+   "wire_in g2_r/5401#53710",
+   "ui action-status"
+  ]
+ },
+ "action-tools-mock-show-quicklist": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "lens frame 43 after 42",
+   "wire_in g2_r/5401#54367",
+   "ui action-status"
+  ]
+ },
+ "action-tools-mock-toggle-quick-item": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui action-tools-mock-toggle-quick-item"
+  ]
+ },
+ "action-tools-mock-translate": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui tools-translation-result"
+  ]
+ },
+ "action-tools-send-sample-notification": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "lens frame 37 after 33",
+   "wire_in g2_r/5401#51298",
+   "wire_in g2_r/5401#51308",
+   "ui action-status"
+  ]
+ },
+ "action-tools-send-text-to-glasses": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "lens frame 45 after 44",
+   "wire_in g2_r/5401#54626",
+   "ui action-status"
+  ]
+ },
+ "action-tools-start-ble-bridge": {
+  "plan": "unavailable_on_platform",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui tools-bridge-unavailable"
+  ]
+ },
+ "action-tools-stop-ble-bridge": {
+  "plan": "unavailable_on_platform",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "no wire_in or bridge command since tap",
+   "ui tools-bridge-state",
+   "ui tools-bridge-unavailable"
+  ]
+ },
+ "action-tools-update-notification-prefs": {
+  "plan": "pass",
+  "run": "e757bc13dbaffd03",
+  "evidence": [
+   "wire_in g2_r/5401#53590",
+   "ui action-status"
+  ]
+ }
+}

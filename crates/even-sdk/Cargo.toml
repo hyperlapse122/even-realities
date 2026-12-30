@@ -1,0 +1,26 @@
+[package]
+name = "even-sdk"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "even_sdk"
+crate-type = ["lib", "cdylib", "staticlib"]
+
+[dependencies]
+png.workspace = true
+base64.workspace = true
+flate2 = "1"
+futures-channel = "0.3"
+even-protocol = { path = "../even-protocol" }
+even-lc3 = { path = "../even-lc3" }
+uniffi.workspace = true
+thiserror.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+regex-lite = "0.1"
+
+[features]
+# Only the Rust host integration tests enable this fixed, non-installable payload.
+renode-test-fixtures = []

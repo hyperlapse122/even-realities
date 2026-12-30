@@ -1,0 +1,93 @@
+name: Native SDK
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  workspace:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Check inventory and tools
+        run: |
+          python3 tools/migration.py
+          python3 scripts/compatibility.py
+          python3 knowledge/tools/update/verify_assets.py
+          python3 scripts/public-check.py
+          python3 scripts/licenses.py
+          python3 -m unittest discover -s knowledge/tools/update/tests
+          python3 -m unittest discover -s scripts
+          python3 -B -m unittest discover -s tools
+          python3 -B -m unittest discover -s tools/parity
+          python3 -B tools/parity/validate.py inventory
+      - name: Check Rust and run tests independent of private inputs
+        run: |
+          cargo fmt --all -- --check
+          cargo run --locked -p even-protocol --example differential_jvm_double -- --count 20000
+          cargo clippy --locked --workspace --all-targets --no-deps -- -D warnings
+          cargo test --locked -p even-sdk -p even-lc3 -p even-protocol -p even-testing
+          cargo test --locked -p even-emulator-core -p even-emulator-bridge --lib
+          cargo test --locked -p even-emulator-core --test independent_schema
+          if PLANT_FAILURE=1 cargo test --locked -p even-lc3 --test native_fixtures host_probe_matches_pinned_pcm_and_native_contract -- --exact >"$RUNNER_TEMP/lc3-control.log" 2>&1; then
+            echo 'The LC3 fixture accepted a modified PCM digest.' >&2
+            exit 1
+          fi
+          grep -F 'valid204: PCM digest' "$RUNNER_TEMP/lc3-control.log"
+          cargo build --locked -p even-emulator-gpui --features driver
+          cargo run --locked -p even-emulator-cli -- doctor
+  apple:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build Apple package and consumer
+        run: |
+          rustup target add aarch64-apple-ios aarch64-apple-ios-sim x86_64-apple-ios x86_64-apple-darwin aarch64-apple-darwin
+          python3 tools/bindings.py apple
+          xcrun swift test --package-path apple
+          xcrun swift test --package-path apple/ExampleData
+          xcrun swift run --package-path apple/Consumer
+          xcodebuild -project apple/Example/EvenRealitiesExample.xcodeproj -scheme EvenRealitiesExample -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
+          xcodebuild -project apple/Example/EvenRealitiesExample.xcodeproj -scheme EvenRealitiesExample -configuration Release -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO build
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Build Maven packages and independent Android consumer
+        run: |
+          rustup target add aarch64-linux-android armv7-linux-androideabi i686-linux-android x86_64-linux-android
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'ndk;29.0.14206865' 'platforms;android-36' 'build-tools;36.0.0'
+          export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/29.0.14206865"
+          python3 tools/bindings.py android
+          cd android
+          ./gradlew :sdk:publish :testing:publish :sdk:testDebugUnitTest :app:assembleDebug :app:assembleRelease :app:assembleDebugAndroidTest :app:testDebugUnitTest
+          bash ../tools/check-apks.sh
+          ./gradlew -p consumer assembleDebug assembleDebugAndroidTest -PevenRepository="$PWD/sdk/build/repo"
+  firmware:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: ./.github/actions/renode
+      - name: Run firmware-backed tests
+        run: |
+          python3 knowledge/tools/update/fetch_firmware.py ensure --device g2 --version 2.5.1.12
+          python3 knowledge/tools/update/fetch_firmware.py ensure --device r1 --version 2.5.0.0005
+          cargo test --locked --release -p even-testing --tests -- --include-ignored --skip official_ota:: --test-threads=1
+          python3 -m pip install uv==0.14.0
+          EVEN_G2_CAPTURE_INSTALL=1 EVEN_TEST_G2_TARGET=2.5.1.12 cargo test --locked --release -p even-testing --test session -- --ignored official_ota:: --test-threads=1
+          cargo test --locked -p even-emulator-bridge --test gatt_source_parity -- --ignored --test-threads=1
+          cargo run --locked -p even-emulator-cli -- test --all --out target/evidence/scenarios
+          python3 scripts/emulator/scenario-evidence.py target/evidence/scenarios --compare docs/migration/evidence/scenarios.json

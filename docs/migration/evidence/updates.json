@@ -1,0 +1,124 @@
+{
+  "g2": {
+    "version": "2.5.1.12",
+    "test": "crates/even-testing/tests/g2_update.rs",
+    "endpoint": "Renode G2 right lens OTA",
+    "outcome": "Corrupted block rejected. Correct retry accepted. Persistent corruption exhausted retries before any component was committed.",
+    "replies": [
+      {
+        "sequence": 1,
+        "sid": "0xc0",
+        "flag": 0,
+        "opcode": 0,
+        "status": 0
+      },
+      {
+        "sequence": 2,
+        "sid": "0xc0",
+        "flag": 0,
+        "opcode": 1,
+        "status": 0
+      },
+      {
+        "sequence": 3,
+        "sid": "0xc1",
+        "flag": 0,
+        "opcode": 2,
+        "status": 3
+      },
+      {
+        "sequence": 4,
+        "sid": "0xc1",
+        "flag": 0,
+        "opcode": 2,
+        "status": 0
+      },
+      {
+        "sequence": 5,
+        "sid": "0xc1",
+        "flag": 0,
+        "opcode": 2,
+        "status": 3
+      },
+      {
+        "sequence": 6,
+        "sid": "0xc1",
+        "flag": 0,
+        "opcode": 2,
+        "status": 3
+      },
+      {
+        "sequence": 7,
+        "sid": "0xc1",
+        "flag": 0,
+        "opcode": 2,
+        "status": 3
+      },
+      {
+        "sequence": 8,
+        "sid": "0xc0",
+        "flag": 0,
+        "opcode": 1,
+        "status": 0
+      },
+      {
+        "sequence": 9,
+        "sid": "0xc1",
+        "flag": 0,
+        "opcode": 2,
+        "status": 3
+      },
+      {
+        "sequence": 10,
+        "sid": "0xc1",
+        "flag": 0,
+        "opcode": 2,
+        "status": 3
+      },
+      {
+        "sequence": 11,
+        "sid": "0xc1",
+        "flag": 0,
+        "opcode": 2,
+        "status": 3
+      },
+      {
+        "sequence": 12,
+        "sid": "0xc0",
+        "flag": 0,
+        "opcode": 1,
+        "status": 0
+      },
+      {
+        "sequence": 13,
+        "sid": "0xc1",
+        "flag": 0,
+        "opcode": 2,
+        "status": 3
+      },
+      {
+        "sequence": 14,
+        "sid": "0xc1",
+        "flag": 0,
+        "opcode": 2,
+        "status": 3
+      },
+      {
+        "sequence": 15,
+        "sid": "0xc1",
+        "flag": 0,
+        "opcode": 2,
+        "status": 3
+      }
+    ]
+  },
+  "r1": {
+    "from": "2.5.0.0005",
+    "to": "2.5.1.0007",
+    "test": "crates/even-testing/tests/r1_update.rs",
+    "endpoint": "Renode applications with modeled Nordic bootloader",
+    "dataPacketsIncludingInit": 31281,
+    "applicationBytes": 624852,
+    "reopenAuthenticated": true
+  }
+}

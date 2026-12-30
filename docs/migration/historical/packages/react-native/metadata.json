@@ -1,0 +1,24 @@
+{
+  "name": "@hyperlapse122/odd-realities-react-native",
+  "version": "0.1.0-next.1",
+  "license": "Apache-2.0",
+  "description": "React Native BLE transport and Expo bindings for Even G2 and R1",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./transport": {
+      "types": "./dist/transport.d.ts",
+      "default": "./dist/transport.js"
+    },
+    "./session": {
+      "types": "./dist/session/index.d.ts",
+      "default": "./dist/session/index.js"
+    },
+    "./emulator": {
+      "types": "./dist/emulator/index.d.ts",
+      "default": "./dist/emulator/index.js"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "bundleId": "dev.h82.evenrealities.example",
+  "setup": "fresh Renode firmware host and fault relay",
+  "fault": "one unexpected WebSocket interruption",
+  "postFaultConnectCount": 3,
+  "postFaultSubscribeCount": 5,
+  "g2RightReady": true,
+  "g2LeftReady": true,
+  "r1Ready": true,
+  "brightnessRequested": 80,
+  "uiAcknowledgement": "G2_BRIGHTNESS_TX: acknowledged",
+  "firmwareRequestEventSeq": 3181,
+  "firmwareResponseEventSeq": 3203,
+  "settingsCommand": 1,
+  "matchingMagic": 33,
+  "physicalBleVerified": false,
+  "reauthentication": {
+    "g2Right": "AUTH, PIPE_ROLE and TIME_SYNC matching firmware responses",
+    "r1": "pair and time-sync matching success ACKs",
+    "generationNumbersObserved": false
+  }
+}

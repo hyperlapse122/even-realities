@@ -1,0 +1,40 @@
+{
+  "test": "sustained_connection_survives_multiple_controller_deadlines",
+  "clock": "Renode bridge virtual time",
+  "baseline": {
+    "lostAfterMs": 40181,
+    "event": {
+      "channel": "ble",
+      "data": {
+        "lens": "left",
+        "reason": "controller_reset"
+      },
+      "device": "g2",
+      "kind": "phone_link_down",
+      "seq": 3206,
+      "time_ms": 44840
+    }
+  },
+  "testOnlyLeftWrites": {
+    "virtualMs": 65131,
+    "hostSeconds": 533.97,
+    "roles": [
+      "g2_r",
+      "g2_l",
+      "r1"
+    ],
+    "leftWrites": 13,
+    "leftNotifications16": 19
+  },
+  "sdkOnly": {
+    "virtualMs": 65041,
+    "hostSeconds": 299.87,
+    "roles": [
+      "g2_r",
+      "g2_l",
+      "r1"
+    ],
+    "leftWrites": 13,
+    "leftNotifications16": 19
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@hyperlapse122/odd-realities-lc3",
+  "version": "0.1.0-next.0",
+  "license": "Apache-2.0",
+  "description": "Even G2 microphone LC3 decoder and Expo bindings",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./pure": {
+      "types": "./dist/pure.d.ts",
+      "default": "./dist/pure.js"
+    }
+  }
+}

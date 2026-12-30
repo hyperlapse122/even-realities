@@ -1,0 +1,22 @@
+{
+  "virtualElapsedMs": 50000,
+  "eventCounts": {
+    "g2/wire_in": 13,
+    "g2/wire_out": 17
+  },
+  "bundleId": "dev.h82.evenrealities.example",
+  "setup": "fresh isolated Renode host, same session before and after",
+  "initialPairing": "G2 and R1 paired and bound",
+  "offlinePairingSummaryAfter": "G2 and R1 paired and bound; G2 ready Yes; R1 ready Yes; linked Yes",
+  "observedLinksAfter": {
+    "g2Right": "authenticating",
+    "g2Left": "ready",
+    "r1": "ready"
+  },
+  "observedError": "The emulator did not respond.",
+  "g2LinkDownCount": 0,
+  "stable": false,
+  "physicalBleVerified": false,
+  "note": "Pairing summary and live link state disagreed. Counts exclude credentials and payloads.",
+  "clockMethod": "Repeated test control drive_clock calls to target, concurrent with app clock pump"
+}
