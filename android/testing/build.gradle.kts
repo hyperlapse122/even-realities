@@ -12,7 +12,7 @@ android {
     kotlinOptions { jvmTarget = "17" }
     publishing { singleVariant("release") { withSourcesJar() } }
 }
-dependencies { implementation("com.squareup.okhttp3:okhttp:4.12.0") }
+dependencies { implementation("com.squareup.okhttp3:okhttp:5.5.1") }
 afterEvaluate {
     publishing { publications { create<MavenPublication>("release") {
         from(components["release"])

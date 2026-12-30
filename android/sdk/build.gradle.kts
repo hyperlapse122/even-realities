@@ -16,11 +16,11 @@ android {
 }
 dependencies {
     testImplementation("junit:junit:4.13.2")
-    testImplementation("org.json:json:20240303")
-    testRuntimeOnly("net.java.dev.jna:jna:5.18.1")
-    implementation("net.java.dev.jna:jna:5.18.1@aar")
-    implementation("com.squareup.okhttp3:okhttp:4.12.0")
-    api("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
+    testImplementation("org.json:json:20261213")
+    testRuntimeOnly("net.java.dev.jna:jna:5.19.1")
+    implementation("net.java.dev.jna:jna:5.19.1@aar")
+    implementation("com.squareup.okhttp3:okhttp:5.5.1")
+    api("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
 }
 afterEvaluate {
     publishing { publications { create<MavenPublication>("release") {

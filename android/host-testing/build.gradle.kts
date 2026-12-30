@@ -2,7 +2,7 @@ plugins { id("org.jetbrains.kotlin.jvm"); id("maven-publish") }
 kotlin { jvmToolchain(17) }
 java { withSourcesJar() }
 sourceSets["main"].java.srcDir("../../target/dist/host/kotlin")
-dependencies { implementation("net.java.dev.jna:jna:5.18.1"); testImplementation("junit:junit:4.13.2") }
+dependencies { implementation("net.java.dev.jna:jna:5.19.1"); testImplementation("junit:junit:4.13.2") }
 publishing { publications { create<MavenPublication>("release") {
     from(components["java"])
     groupId = "dev.h82.evenrealities"
