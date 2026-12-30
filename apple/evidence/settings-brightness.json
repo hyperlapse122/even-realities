@@ -1,0 +1,14 @@
+{
+  "bundleId": "dev.h82.evenrealities.example",
+  "source": "Renode firmware over GATT bridge",
+  "observedBefore": 50,
+  "requested": 80,
+  "observedAfter": 80,
+  "uiAcknowledgement": "G2_BRIGHTNESS_TX: acknowledged",
+  "bridgeRequestEventSeq": 4353,
+  "bridgeResponseEventSeq": 4375,
+  "g2SettingsCommand": 1,
+  "matchingMagic": 31,
+  "physicalBleVerified": false,
+  "screenshot": "settings-observed.png"
+}

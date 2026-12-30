@@ -1,0 +1,17 @@
+{
+  "bundleId": "dev.h82.evenrealities.example",
+  "sdk": "mobile9 validator",
+  "setup": "fresh isolated Renode firmware host",
+  "status": "G2 and R1 paired and bound",
+  "g2Ready": true,
+  "r1Ready": true,
+  "linked": true,
+  "counts": {
+    "r1/wire_in": 3,
+    "r1/wire_out": 7,
+    "g2/wire_in": 18,
+    "g2/phone_link_up": 1,
+    "g2/wire_out": 29
+  },
+  "physicalBleVerified": false
+}

@@ -1,0 +1,158 @@
+{
+  "scope": "Dedicated firmware-profile G2 install. Rust CompanionSession over the WebSocket GATT bridge to a dual-lens Renode host running original vendor firmware. No mobile UI or physical BLE coverage.",
+  "test": "crates/even-testing/tests/session/official_ota.rs",
+  "command": "EVEN_REQUIRE_RENODE=1 EVEN_G2_CAPTURE_INSTALL=1 EVEN_G2_DEDICATED_LINK=1 EVEN_TEST_G2_TARGET=<version> cargo test --locked -p even-testing --test session official_ota:: -- --ignored --test-threads=1 --nocapture",
+  "inputs": {
+    "2.4.1.4": "1706cf2fecf787a101a97e0abeb7646b55a5964cbcf1cb1c2015564d48bbe306",
+    "2.5.0.14": "f6a55cd1826634830cf054897c9e8dbfa56705054db7e71bafaef1af608b652e",
+    "2.5.1.12": "1d839251ef2e765e5a67c6316e7154860a2c60978ef3fa3710488d1a2c5ba5ce"
+  },
+  "runs": [
+    {
+      "logSha256": "239263b1920599e5a53b013b5cae70b41607fa4e87afc195126ac2b69f941edc",
+      "durationSeconds": 2134.02,
+      "passed": 1,
+      "failed": 0,
+      "ignored": 0,
+      "filteredOut": 13,
+      "cases": [
+        {
+          "lens": "left",
+          "baseline": "2.5.0.14",
+          "sourceBannerPresent": true,
+          "uartOffset": 5519,
+          "rebootVersion": "2.5.1.12",
+          "orderedBlockWrites": 1132,
+          "reconnected": true,
+          "acceptedAtVirtualMs": {
+            "firmware/codec.bin": 15980,
+            "firmware/ble_em9305.bin": 22243,
+            "firmware/touch.bin": 23549,
+            "firmware/box.bin": 25399,
+            "ota/s200_bootloader.bin": 29895,
+            "ota/s200_firmware_ota.bin": 139671
+          },
+          "verifiedStorage": {
+            "firmware/codec.bin": {
+              "bytes": 329884,
+              "sha256": "e5991247f9119b3f18d79af71f38c7ec744b323adea8ae01853fe3debaa0d4eb"
+            },
+            "firmware/ble_em9305.bin": {
+              "bytes": 211948,
+              "sha256": "91a38f7fc05555f86181ecb22b363e3239bfcaaa2ff6171e98524ae64821eca9"
+            },
+            "firmware/touch.bin": {
+              "bytes": 34720,
+              "sha256": "c14456cd4d432815d79700b251c9a575f75c76a3710f4148c0df6ddba4cb7ba2"
+            },
+            "firmware/box.bin": {
+              "bytes": 55784,
+              "sha256": "36ca0c13558f252af286ae2b36b5e576d087d21d37b15d778e7da9f502a70374"
+            },
+            "ota/s200_bootloader.bin": {
+              "bytes": 149773,
+              "sha256": "3ada7ae0003df4fb7ce962910354254517b0075c61418559eadb4a24ec085e8d"
+            },
+            "MRAM bootloader": {
+              "bytes": 149773,
+              "sha256": "3ada7ae0003df4fb7ce962910354254517b0075c61418559eadb4a24ec085e8d"
+            },
+            "ota/s200_firmware_ota.bin": {
+              "bytes": 3844116,
+              "sha256": "f2941280beab41f7b3ca0f17b6943910c42492767f963a1805d136f2fba82767"
+            },
+            "MRAM application": {
+              "bytes": 3844084,
+              "sha256": "75baf874f76d699fd949b760595b0c37c170ccb6115e95c022409ca510960151"
+            },
+            "MRAM flag": {
+              "bytes": 4,
+              "sha256": "ad95131bc0b799c0b1af477fb14fcf26a6a9f76079e48bf090acb7e8367bfd0e"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "logSha256": "facfb6b65e374046170a216a574fa96d4ec5ba2d11a14e315a125e0446cda6d6",
+      "durationSeconds": 1792.25,
+      "passed": 1,
+      "failed": 0,
+      "ignored": 0,
+      "filteredOut": 12,
+      "cases": [
+        {
+          "lens": "right",
+          "baseline": "2.5.0.14",
+          "sourceBannerPresent": false,
+          "uartOffset": 9280,
+          "rebootVersion": "2.5.1.12",
+          "orderedBlockWrites": 1132,
+          "reconnected": true,
+          "acceptedAtVirtualMs": {
+            "firmware/codec.bin": 18169,
+            "firmware/ble_em9305.bin": 24483,
+            "firmware/touch.bin": 25799,
+            "firmware/box.bin": 27609,
+            "ota/s200_bootloader.bin": 32075,
+            "ota/s200_firmware_ota.bin": 141371
+          },
+          "verifiedStorage": {
+            "firmware/codec.bin": {
+              "bytes": 329884,
+              "sha256": "e5991247f9119b3f18d79af71f38c7ec744b323adea8ae01853fe3debaa0d4eb"
+            },
+            "firmware/ble_em9305.bin": {
+              "bytes": 211948,
+              "sha256": "91a38f7fc05555f86181ecb22b363e3239bfcaaa2ff6171e98524ae64821eca9"
+            },
+            "firmware/touch.bin": {
+              "bytes": 34720,
+              "sha256": "c14456cd4d432815d79700b251c9a575f75c76a3710f4148c0df6ddba4cb7ba2"
+            },
+            "firmware/box.bin": {
+              "bytes": 55784,
+              "sha256": "36ca0c13558f252af286ae2b36b5e576d087d21d37b15d778e7da9f502a70374"
+            },
+            "ota/s200_bootloader.bin": {
+              "bytes": 149773,
+              "sha256": "3ada7ae0003df4fb7ce962910354254517b0075c61418559eadb4a24ec085e8d"
+            },
+            "MRAM bootloader": {
+              "bytes": 149773,
+              "sha256": "3ada7ae0003df4fb7ce962910354254517b0075c61418559eadb4a24ec085e8d"
+            },
+            "ota/s200_firmware_ota.bin": {
+              "bytes": 3844116,
+              "sha256": "f2941280beab41f7b3ca0f17b6943910c42492767f963a1805d136f2fba82767"
+            },
+            "MRAM application": {
+              "bytes": 3844084,
+              "sha256": "75baf874f76d699fd949b760595b0c37c170ccb6115e95c022409ca510960151"
+            },
+            "MRAM flag": {
+              "bytes": 4,
+              "sha256": "ad95131bc0b799c0b1af477fb14fcf26a6a9f76079e48bf090acb7e8367bfd0e"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "preFixAttempts": [
+    {
+      "lens": "left",
+      "failed": 1,
+      "error": "STALE_CONNECTION",
+      "durationSeconds": 1573.19,
+      "logSha256": "0414c948bdee4650fa1c668fb2bffcfb8afcb90eaaf67d3ad2fecd956ba6e524"
+    },
+    {
+      "lens": "right",
+      "failed": 1,
+      "error": "STALE_CONNECTION",
+      "durationSeconds": 916.86,
+      "logSha256": "441d670a53da0b017fef9d20abcf256b0574f77a050e2fbbfd9eb122ba35b5e6"
+    }
+  ]
+}

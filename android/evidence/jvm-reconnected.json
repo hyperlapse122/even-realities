@@ -1,0 +1,278 @@
+{
+  "commands": [
+    {
+      "op": "tap",
+      "target": "missing-element",
+      "ok": false
+    },
+    {
+      "op": "tap",
+      "target": "open-/connection",
+      "ok": true
+    },
+    {
+      "op": "screenshot",
+      "target": null,
+      "ok": false
+    },
+    {
+      "op": "tap",
+      "target": "connection-close",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "tab-/",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "home-note",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "note-save",
+      "ok": false
+    },
+    {
+      "op": "type",
+      "target": "note-draft",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "tab-/",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "home-devices",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "action-devices-start-scan",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "action-devices-stop-scan",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "action-devices-connect-g2",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "action-devices-connect-g2-left",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "action-devices-connect-ring",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "action-dashboard-disconnect-ring",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "action-dashboard-disconnect-g2-left",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "action-dashboard-disconnect-g2",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "action-devices-connect-g2",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "action-devices-connect-g2-left",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "action-devices-connect-ring",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "tab-/",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "home-display",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "action-settings-g2-set-brightness",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "navigate-up",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "settings-wear-toggle",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "toggle-action-settings-g2-set-silent-mode",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "action-settings-g2-set-silent-mode",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "action-settings-g2-set-wear-detection",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "tab-/",
+      "ok": true
+    },
+    {
+      "op": "tap",
+      "target": "home-devices",
+      "ok": true
+    },
+    {
+      "op": "screenshot",
+      "target": null,
+      "ok": true
+    },
+    {
+      "op": "done",
+      "target": null,
+      "ok": true
+    }
+  ],
+  "screenshotSha256": "5808b92cfdb559cc2c536343f4b11dd8567951c559f68b92ba61041d1c0f6cb8",
+  "firmware": {
+    "g2Authenticated": true,
+    "ready": [
+      "G2_RIGHT",
+      "G2_LEFT",
+      "R1"
+    ],
+    "frames": {
+      "g2_r.wire_in": 4,
+      "g2_r.wire_out": 5,
+      "g2_l.wire_in": 1,
+      "g2_l.wire_out": 2,
+      "r1.wire_in": 5,
+      "r1.wire_out": 10
+    },
+    "exchange": {
+      "backend": "renode",
+      "executesFirmware": true,
+      "g2AuthWrites": 1,
+      "g2BrightnessWrites": 0,
+      "g2PipeRoleWrites": 1,
+      "g2Replies": 3,
+      "g2SettingReplies": 0,
+      "g2SilentModeWrites": 0,
+      "g2TimeSync": {
+        "timestamp": 1798573846,
+        "timezone": 36
+      },
+      "g2TimeSyncWrites": 1,
+      "g2WearDetectionWrites": 0,
+      "r1PairAuthWrites": 1,
+      "r1Replies": 2,
+      "r1TimeSync": {
+        "timezoneHours": 9,
+        "unixSec": 1798573846
+      },
+      "r1TimeSyncWrites": 1,
+      "settingEchoes": 0
+    },
+    "reconnect": {
+      "g2Authenticated": true,
+      "ready": [
+        "G2_RIGHT",
+        "G2_LEFT",
+        "R1"
+      ],
+      "frames": {
+        "g2_r.wire_in": 4,
+        "g2_r.wire_out": 5,
+        "g2_l.wire_in": 1,
+        "g2_l.wire_out": 2,
+        "r1.wire_in": 4,
+        "r1.wire_out": 8
+      },
+      "exchange": {
+        "backend": "renode",
+        "executesFirmware": true,
+        "g2AuthWrites": 1,
+        "g2BrightnessWrites": 0,
+        "g2PipeRoleWrites": 1,
+        "g2Replies": 3,
+        "g2SettingReplies": 0,
+        "g2SilentModeWrites": 0,
+        "g2TimeSync": {
+          "timestamp": 1798573854,
+          "timezone": 36
+        },
+        "g2TimeSyncWrites": 1,
+        "g2WearDetectionWrites": 0,
+        "r1PairAuthWrites": 1,
+        "r1Replies": 2,
+        "r1TimeSync": {
+          "timezoneHours": 9,
+          "unixSec": 1798573854
+        },
+        "r1TimeSyncWrites": 1,
+        "settingEchoes": 0
+      }
+    },
+    "settings": {
+      "backend": "renode",
+      "executesFirmware": true,
+      "g2AuthWrites": 1,
+      "g2BrightnessWrites": 1,
+      "g2PipeRoleWrites": 1,
+      "g2Replies": 3,
+      "g2SettingReplies": 3,
+      "g2SilentModeWrites": 1,
+      "g2TimeSync": {
+        "timestamp": 1798573854,
+        "timezone": 36
+      },
+      "g2TimeSyncWrites": 1,
+      "g2WearDetectionWrites": 1,
+      "r1PairAuthWrites": 1,
+      "r1Replies": 2,
+      "r1TimeSync": {
+        "timezoneHours": 9,
+        "unixSec": 1798573854
+      },
+      "r1TimeSyncWrites": 1,
+      "settingEchoes": 3
+    }
+  },
+  "afterTeardown": {
+    "g2Authenticated": false
+  },
+  "environment": "Robolectric, Android API 34, desktop JVM"
+}

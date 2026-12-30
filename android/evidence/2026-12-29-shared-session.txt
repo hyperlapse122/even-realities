@@ -1,0 +1,6 @@
+2026-12-29, Pixel 9 Android 37 Simlock lease, debug build dev.h82.evenrealities.example
+Dedicated Renode test host; bridge and control reached via short-lived authenticated relay.
+The debug-only TestControlActivity used the packaged EmulatorControl and EvenRealities APIs.
+Observed: Renode backend and executes_firmware=true; 100 ms advance accepted and snapshot time increased; three discovered roles reached READY; bridge connect recorded for that same host session.
+The Transcribe screen submitted sample text. Host events recorded G2 service 10 writes on characteristic 5401 (events 3062–3069). No service 10 firmware reply was observed in that window; this proves transmission, not successful display.
+This is a debug UI check, not a JUnit instrumentation test, and does not establish physical BLE compatibility. Fixture credentials are omitted.

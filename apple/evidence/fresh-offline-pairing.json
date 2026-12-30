@@ -1,0 +1,16 @@
+{
+  "bundleId": "dev.h82.evenrealities.example",
+  "setup": "fresh isolated firmware host",
+  "firstAttempt": "G2 and R1 paired and bound",
+  "g2Ready": true,
+  "r1Ready": true,
+  "linked": true,
+  "counts": {
+    "r1/wire_in": 2,
+    "r1/wire_out": 6,
+    "g2/wire_in": 7,
+    "g2/phone_link_up": 1,
+    "g2/wire_out": 14
+  },
+  "physicalBleVerified": false
+}

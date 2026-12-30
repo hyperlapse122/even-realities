@@ -1,0 +1,107 @@
+{
+  "command": "EVEN_REQUIRE_RENODE=1 EVEN_TEST_G2_TARGET=2.5.1.12 cargo test --locked -p even-emulator-core --test renode_g2_ota -- --ignored --nocapture --test-threads=1",
+  "startUtc": "2026-12-29T14:40:14Z",
+  "durationSeconds": 6935.32,
+  "suite": "crates/even-emulator-core/tests/renode_g2_ota.rs",
+  "tests": [
+    "g2_upgrade_installs_then_cold_boots_new_version",
+    "left_g2_upgrade_installs_then_cold_boots_new_version",
+    "original_g2_firmware_accepts_complete_auxiliary_components",
+    "original_g2_firmware_accepts_complete_main_image",
+    "previous_release_boots_without_version_specific_patches"
+  ],
+  "passed": 5,
+  "failed": 0,
+  "ignored": 0,
+  "filteredOut": 2,
+  "scope": "Direct Renode core. No WebSocket, mobile application or physical device coverage.",
+  "logSha256": "acb1568d3458cb45938e7389e505951c6836b6d4797459bbc7f09b6a6ae6506e",
+  "bundleSha256": {
+    "2.4.1.4": "1706cf2fecf787a101a97e0abeb7646b55a5964cbcf1cb1c2015564d48bbe306",
+    "2.5.0.14": "f6a55cd1826634830cf054897c9e8dbfa56705054db7e71bafaef1af608b652e",
+    "2.5.1.12": "1d839251ef2e765e5a67c6316e7154860a2c60978ef3fa3710488d1a2c5ba5ce"
+  },
+  "fromVersion": "2.5.0.14",
+  "toVersion": "2.5.1.12",
+  "assertions": "Verified installed bootloader, old image before reboot, cleared staging flag and target application digest in captured and cold-boot MRAM. Separate 2.4.1.4 boot check.",
+  "installations": [
+    {
+      "side": "right",
+      "componentEnd": [
+        {
+          "sequence": 85,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "sequence": 140,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "sequence": 152,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "sequence": 169,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "sequence": 209,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "sequence": 136,
+          "opcode": 3,
+          "status": 8
+        }
+      ],
+      "coldBoots": [
+        "(UART offset 0): software version: V2.5.1.12",
+        "(UART offset 4050): software version: V2.5.1.12"
+      ]
+    },
+    {
+      "side": "left",
+      "componentEnd": [
+        {
+          "sequence": 85,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "sequence": 140,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "sequence": 152,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "sequence": 169,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "sequence": 209,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "sequence": 136,
+          "opcode": 3,
+          "status": 8
+        }
+      ],
+      "coldBoots": [
+        "(UART offset 0): software version: V2.5.1.12",
+        "(UART offset 4967): software version: V2.5.1.12"
+      ]
+    }
+  ]
+}

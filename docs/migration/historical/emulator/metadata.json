@@ -1,0 +1,23 @@
+{
+  "name": "@hyperlapse122/odd-realities-emulator",
+  "version": "0.2.1-next.0",
+  "license": "Apache-2.0",
+  "description": "Headless Even G2/R1 emulator with Node bindings and test helpers",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./testing": {
+      "types": "./dist/testing.d.ts",
+      "import": "./dist/testing.js",
+      "default": "./dist/testing.js"
+    },
+    "./bridge": {
+      "types": "./dist/gatt-bridge.d.ts",
+      "import": "./dist/gatt-bridge.js",
+      "default": "./dist/gatt-bridge.js"
+    }
+  }
+}

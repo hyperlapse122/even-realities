@@ -1,0 +1,11 @@
+{
+  "bundleId": "dev.h82.evenrealities.example",
+  "backend": "renode",
+  "source": "R1 observed frames",
+  "rawFramesRetained": 18,
+  "rawAppliedToHealth": 0,
+  "meaning": "No health value was fabricated from the observed frames.",
+  "exportFlowVerified": false,
+  "physicalBleVerified": false,
+  "note": "No health payloads, tokens, or private URLs included."
+}

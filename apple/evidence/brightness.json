@@ -1,0 +1,9 @@
+{
+  "operation": "brightness",
+  "expected": 80,
+  "observed": {
+    "seq": 3098,
+    "brightness": 80
+  },
+  "passed": true
+}

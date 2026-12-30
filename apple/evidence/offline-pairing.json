@@ -1,0 +1,23 @@
+{
+  "bundleId": "dev.h82.evenrealities.example",
+  "source": "firmware emulator",
+  "uiStatus": "G2 and R1 paired and bound",
+  "g2Ready": true,
+  "r1Ready": true,
+  "linkedToGlasses": true,
+  "commandCounts": {
+    "scan_start": 2,
+    "scan_stop": 2,
+    "connect": 41,
+    "request_mtu": 41,
+    "subscribe": 77
+  },
+  "wireCounts": {
+    "g2/wire_in": 98,
+    "g2/wire_out": 233,
+    "r1/wire_in": 11,
+    "r1/wire_out": 31
+  },
+  "physicalBleVerified": false,
+  "limitation": "G2 left firmware later repeatedly emitted controller_reset; sustained connection stability failed."
+}

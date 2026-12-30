@@ -1,0 +1,185 @@
+[
+  {
+    "scenario": "full_pairing",
+    "firmware": {
+      "g2": {
+        "version": "2.5.1.12",
+        "sha256": "1d839251ef2e765e5a67c6316e7154860a2c60978ef3fa3710488d1a2c5ba5ce"
+      },
+      "r1": {
+        "version": "2.5.1.0007",
+        "sha256": "d3363ee5573ccd69204643229b06c0b6ecf7a0fd55f5dc8f4b2b5e0fc029d43c"
+      }
+    },
+    "exitCode": 0,
+    "passedSteps": [
+      "reset",
+      "auth",
+      "pipe-role",
+      "time-sync",
+      "ring-pair-auth",
+      "ring-replied",
+      "ring-system-settings",
+      "ring-health-settings",
+      "ring-link-glasses",
+      "ring-info",
+      "settle",
+      "g2-authenticated",
+      "ring-connected",
+      "ring-secured"
+    ],
+    "elapsedMs": 42011,
+    "finalLensSha256": "45c19028ba7f3eb989c5c3f647e9e768138e6d30a9ac9f9fe150d0fd9af2e08d"
+  },
+  {
+    "scenario": "g2_boot_touch",
+    "firmware": {
+      "g2": {
+        "version": "2.5.1.12",
+        "sha256": "1d839251ef2e765e5a67c6316e7154860a2c60978ef3fa3710488d1a2c5ba5ce"
+      },
+      "r1": {
+        "version": "2.5.1.0007",
+        "sha256": "d3363ee5573ccd69204643229b06c0b6ecf7a0fd55f5dc8f4b2b5e0fc029d43c"
+      }
+    },
+    "exitCode": 0,
+    "passedSteps": [
+      "reset",
+      "boot",
+      "click",
+      "click-seen",
+      "settle",
+      "display-on",
+      "frame"
+    ],
+    "elapsedMs": 23500,
+    "finalLensSha256": "d261751957f986ad5ce76d88f80efa7862091142800e96ca2af57e01828225e2"
+  },
+  {
+    "scenario": "g2_case_lifecycle",
+    "firmware": {
+      "g2": {
+        "version": "2.5.1.12",
+        "sha256": "1d839251ef2e765e5a67c6316e7154860a2c60978ef3fa3710488d1a2c5ba5ce"
+      },
+      "r1": {
+        "version": "2.5.1.0007",
+        "sha256": "d3363ee5573ccd69204643229b06c0b6ecf7a0fd55f5dc8f4b2b5e0fc029d43c"
+      }
+    },
+    "exitCode": 0,
+    "passedSteps": [
+      "insert",
+      "in-case",
+      "insert-again",
+      "lid-kept",
+      "hold",
+      "still-in-case",
+      "remove",
+      "out-of-case",
+      "removed-seen",
+      "remove-again",
+      "still-out"
+    ],
+    "elapsedMs": 19312,
+    "finalLensSha256": "2e6245f6fbb1da8552b2f7d9d1efe85a5fdd028f08a728bcf3ebf7cb582e295d"
+  },
+  {
+    "scenario": "g2_case_power",
+    "firmware": {
+      "g2": {
+        "version": "2.5.1.12",
+        "sha256": "1d839251ef2e765e5a67c6316e7154860a2c60978ef3fa3710488d1a2c5ba5ce"
+      },
+      "r1": {
+        "version": "2.5.1.0007",
+        "sha256": "d3363ee5573ccd69204643229b06c0b6ecf7a0fd55f5dc8f4b2b5e0fc029d43c"
+      }
+    },
+    "exitCode": 0,
+    "passedSteps": [
+      "insert",
+      "drain",
+      "drain-empty",
+      "case-empty",
+      "lens-charged",
+      "stopped-delivering",
+      "remove",
+      "no-contact",
+      "lens-drains",
+      "reinsert",
+      "return-open",
+      "hold",
+      "not-delivering",
+      "lens-end"
+    ],
+    "elapsedMs": 30778,
+    "finalLensSha256": "2e6245f6fbb1da8552b2f7d9d1efe85a5fdd028f08a728bcf3ebf7cb582e295d"
+  },
+  {
+    "scenario": "g2_evenhub_page",
+    "firmware": {
+      "g2": {
+        "version": "2.5.1.12",
+        "sha256": "1d839251ef2e765e5a67c6316e7154860a2c60978ef3fa3710488d1a2c5ba5ce"
+      },
+      "r1": {
+        "version": "2.5.1.0007",
+        "sha256": "d3363ee5573ccd69204643229b06c0b6ecf7a0fd55f5dc8f4b2b5e0fc029d43c"
+      }
+    },
+    "exitCode": 0,
+    "passedSteps": [
+      "reset",
+      "auth",
+      "auth-settle",
+      "pipe-role",
+      "role-settle",
+      "authenticated",
+      "page",
+      "page-settle",
+      "page-shown",
+      "click",
+      "click-seen",
+      "settle",
+      "frame"
+    ],
+    "elapsedMs": 49468,
+    "finalLensSha256": "be5b070bcca62e9552f9be6690732bba9d811574c9dc667aa3679ee226625d66"
+  },
+  {
+    "scenario": "r1_health_roundtrip",
+    "firmware": {
+      "r1": {
+        "version": "2.5.1.0007",
+        "sha256": "d3363ee5573ccd69204643229b06c0b6ecf7a0fd55f5dc8f4b2b5e0fc029d43c"
+      }
+    },
+    "exitCode": 0,
+    "passedSteps": [
+      "reset",
+      "pair-auth",
+      "pair-settle",
+      "pair-replied",
+      "secured",
+      "health-settings",
+      "health-settle",
+      "device-status",
+      "status-replied",
+      "wear",
+      "heart-rate",
+      "spo2",
+      "steps-count",
+      "sleep-start",
+      "worn",
+      "steps-recorded",
+      "sleep-time",
+      "measured",
+      "sleep-end",
+      "settle",
+      "still-connected"
+    ],
+    "elapsedMs": 260756
+  }
+]

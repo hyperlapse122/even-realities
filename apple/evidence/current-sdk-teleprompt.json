@@ -1,0 +1,32 @@
+{
+  "platform": "iOS Simulator 27.3",
+  "bundleId": "dev.h82.evenrealities.example",
+  "firmwareBackend": "renode",
+  "executesFirmware": true,
+  "threeRoles": "ready",
+  "bridgeCommandCounts": {
+    "scan_start": 1,
+    "scan_stop": 1,
+    "connect": 3,
+    "request_mtu": 3,
+    "subscribe": 5
+  },
+  "wireCounts": {
+    "g2/wire_in": 13,
+    "g2/wire_out": 26,
+    "r1/wire_in": 2,
+    "r1/wire_out": 6
+  },
+  "teleprompt": {
+    "uiAction": "Present Demo teleprompt on glasses",
+    "sdkCurrentPage": 1,
+    "service6InboundFrames": 7,
+    "devicePresentationVerified": false
+  },
+  "capture": "No token, control URL, or payload text included",
+  "transcribe": {
+    "uiAction": "Start entered transcript",
+    "service10InboundFrames": 5,
+    "devicePresentationVerified": false
+  }
+}

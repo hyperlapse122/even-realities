@@ -1,0 +1,51 @@
+{
+  "inputs": [
+    ".cargo/config.toml",
+    "Cargo.lock",
+    "Cargo.toml",
+    "apple/Example/EvenRealitiesExample",
+    "apple/Example/EvenRealitiesExample.xcodeproj/project.pbxproj",
+    "apple/Example/EvenRealitiesExample.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+    "apple/Example/EvenRealitiesExample.xcodeproj/xcshareddata/xcschemes/EvenRealitiesExample.xcscheme",
+    "apple/ExampleData/Package.swift",
+    "apple/ExampleData/Sources",
+    "apple/Package.swift",
+    "apple/Sources/EvenRealities",
+    "apple/Sources/EvenRealitiesTesting",
+    "crates/bindgen/Cargo.toml",
+    "crates/bindgen/src",
+    "crates/even-lc3/Cargo.toml",
+    "crates/even-lc3/build.rs",
+    "crates/even-lc3/cpp",
+    "crates/even-lc3/src",
+    "crates/even-protocol/Cargo.toml",
+    "crates/even-protocol/src",
+    "crates/even-sdk/Cargo.toml",
+    "crates/even-sdk/src",
+    "crates/even-sdk/uniffi.toml",
+    "rust-toolchain.toml",
+    "tools/bindings.py"
+  ],
+  "settings": {
+    "commands": [
+      [
+        "python3",
+        "tools/bindings.py",
+        "apple"
+      ],
+      [
+        "xcodebuild",
+        "-project",
+        "apple/Example/EvenRealitiesExample.xcodeproj",
+        "-scheme",
+        "EvenRealitiesExample",
+        "-configuration",
+        "Release",
+        "-destination",
+        "generic/platform=iOS Simulator",
+        "CODE_SIGNING_ALLOWED=NO",
+        "build"
+      ]
+    ]
+  }
+}

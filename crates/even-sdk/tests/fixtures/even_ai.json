@@ -1,0 +1,554 @@
+[
+  {
+    "name": "preserves optional uint32 voice wakeup settings and existing session IDs",
+    "payload": "080a10016a0a0801100220002801301e702a",
+    "decoded": {
+      "commandId": 10,
+      "magic": 1,
+      "sessionId": 42,
+      "config": {
+        "voiceSwitch": 1,
+        "streamSpeed": 2,
+        "errorCode": 0,
+        "duplexMode": 0,
+        "streamEnable": 1,
+        "autoExitTimeoutS": 30
+      }
+    }
+  },
+  {
+    "name": "preserves optional uint32 voice wakeup settings and existing session IDs",
+    "payload": "080a10016a0a0801100220002801301e702a",
+    "decoded": {
+      "commandId": 10,
+      "magic": 1,
+      "sessionId": 42,
+      "config": {
+        "voiceSwitch": 1,
+        "streamSpeed": 2,
+        "errorCode": 0,
+        "duplexMode": 0,
+        "streamEnable": 1,
+        "autoExitTimeoutS": 30
+      }
+    }
+  },
+  {
+    "name": "preserves optional uint32 voice wakeup settings and existing session IDs",
+    "payload": "080a10016a0c0801100220002801301e3800702a",
+    "decoded": {
+      "commandId": 10,
+      "magic": 1,
+      "sessionId": 42,
+      "config": {
+        "voiceSwitch": 1,
+        "streamSpeed": 2,
+        "errorCode": 0,
+        "duplexMode": 0,
+        "streamEnable": 1,
+        "autoExitTimeoutS": 30,
+        "disableVoiceWakeupDuringFeatures": 0
+      }
+    }
+  },
+  {
+    "name": "preserves optional uint32 voice wakeup settings and existing session IDs",
+    "payload": "080a10016a0c0801100220002801301e3801702a",
+    "decoded": {
+      "commandId": 10,
+      "magic": 1,
+      "sessionId": 42,
+      "config": {
+        "voiceSwitch": 1,
+        "streamSpeed": 2,
+        "errorCode": 0,
+        "duplexMode": 0,
+        "streamEnable": 1,
+        "autoExitTimeoutS": 30,
+        "disableVoiceWakeupDuringFeatures": 1
+      }
+    }
+  },
+  {
+    "name": "preserves optional uint32 voice wakeup settings and existing session IDs",
+    "payload": "080a10016a100801100220002801301e38ffffffff0f702a",
+    "decoded": {
+      "commandId": 10,
+      "magic": 1,
+      "sessionId": 42,
+      "config": {
+        "voiceSwitch": 1,
+        "streamSpeed": 2,
+        "errorCode": 0,
+        "duplexMode": 0,
+        "streamEnable": 1,
+        "autoExitTimeoutS": 30,
+        "disableVoiceWakeupDuringFeatures": 4294967295
+      }
+    }
+  },
+  {
+    "name": "historyPageRequestRoundTrip",
+    "payload": "080c10078201100801120c080c10021880e2cfaa06200f7003",
+    "decoded": {
+      "commandId": 12,
+      "magic": 7,
+      "sessionId": 3,
+      "history": {
+        "packetType": 1,
+        "pageRequest": {
+          "requestId": 12,
+          "direction": 2,
+          "anchorId": 1700000000,
+          "maxRecords": 15
+        },
+        "errorCode": 0
+      }
+    }
+  },
+  {
+    "name": "historyPageItemAndEndRoundTripWithTopicAndRecord",
+    "payload": "080c10018201990108021a9401080410011800222d080110631a12436f6e766572736174696f6e20746f70696320e80728d00f30023a0b31322d31352031303a30302a5d08dc0b12220800100018002212486f7727732074686520776561746865723f28003000380540011a1a080010001800220a497427732073756e6e7928003001400548022218080010011800220a4272696768746e65737328003000384d7001",
+    "decoded": {
+      "commandId": 12,
+      "magic": 1,
+      "sessionId": 1,
+      "history": {
+        "packetType": 2,
+        "pageItem": {
+          "requestId": 4,
+          "direction": 1,
+          "itemIndex": 0,
+          "topic": {
+            "topicId": 1,
+            "anchorId": 99,
+            "title": "Conversation topic",
+            "startAtUtcS": 1000,
+            "endAtUtcS": 2000,
+            "recordCount": 2,
+            "timeText": "12-15 10:00"
+          },
+          "record": {
+            "createdAtUtcS": 1500,
+            "ask": {
+              "cmdCnt": 0,
+              "streamEnable": 0,
+              "textMode": 0,
+              "text": "How's the weather?",
+              "errorCode": 0,
+              "replaceFrom": 0,
+              "turnId": 5,
+              "id": 1
+            },
+            "reply": {
+              "cmdCnt": 0,
+              "streamEnable": 0,
+              "textMode": 0,
+              "text": "It's sunny",
+              "errorCode": 0,
+              "fTextEnd": 1,
+              "turnId": 5,
+              "id": 2
+            },
+            "skill": {
+              "streamEnable": 0,
+              "skillId": 1,
+              "skillParam": 0,
+              "text": "Brightness",
+              "errorCode": 0,
+              "fTextEnd": 0,
+              "skillInstanceId": 77,
+              "turnId": 0,
+              "id": 0
+            }
+          }
+        },
+        "errorCode": 0
+      }
+    }
+  },
+  {
+    "name": "historyPageItemAndEndRoundTripWithTopicAndRecord",
+    "payload": "080c100182010e0803220a080410011800200128017001",
+    "decoded": {
+      "commandId": 12,
+      "magic": 1,
+      "sessionId": 1,
+      "history": {
+        "packetType": 3,
+        "pageEnd": {
+          "requestId": 4,
+          "direction": 1,
+          "status": 0,
+          "itemCount": 1,
+          "hasOlder": true,
+          "hasNewer": false
+        },
+        "errorCode": 0
+      }
+    }
+  },
+  {
+    "name": "skillInfoAllUiModelsRoundTrip",
+    "payload": "0806102a42fa010801100a1802220843616c656e6461722800300138ab0442370a0e436865636b2063616c656e6461721205546f6461791a08080112044f70656e1a0a0802120643616e63656c200128003001380140014a720a0e32206576656e747320746f646179121e0a074d656574696e670a054c756e6368120531303a3030120531323a33301a180a160a0b4472696e6b2077617465721205546f646179180022260a240a0d44657369676e20726576696577120b31303a30302d31313a30301a06526f6f6d20415216084610001802220e4272696768746e657373203730255a18080212095472616e736c6174651a095265616c2d74696d656809700a7002",
+    "decoded": {
+      "commandId": 6,
+      "magic": 42,
+      "sessionId": 2,
+      "skill": {
+        "streamEnable": 1,
+        "skillId": 10,
+        "skillParam": 2,
+        "text": "Calendar",
+        "errorCode": 0,
+        "fTextEnd": 1,
+        "skillInstanceId": 555,
+        "actionUi": {
+          "primaryText": "Check calendar",
+          "secondaryText": "Today",
+          "actions": [
+            {
+              "actionId": 1,
+              "text": "Open"
+            },
+            {
+              "actionId": 2,
+              "text": "Cancel"
+            }
+          ],
+          "focusedActionId": 1,
+          "selectionMode": 0,
+          "selectedActionIds": [
+            1
+          ],
+          "minSelectionCount": 1,
+          "maxSelectionCount": 1
+        },
+        "itemListUi": {
+          "resultText": "2 events today",
+          "textList": {
+            "items": [
+              "Meeting",
+              "Lunch"
+            ],
+            "secondaryTexts": [
+              "10:00",
+              "12:30"
+            ]
+          },
+          "todoList": [
+            {
+              "title": "Drink water",
+              "dueTimeText": "Today",
+              "completed": false
+            }
+          ],
+          "calendarList": [
+            {
+              "title": "Design review",
+              "timeText": "10:00-11:00",
+              "locationText": "Room A"
+            }
+          ]
+        },
+        "valueUi": {
+          "brightnessPercent": 70,
+          "distance": 0,
+          "heightLevel": 2,
+          "resultText": "Brightness 70%"
+        },
+        "featureUi": {
+          "feature": 2,
+          "primaryText": "Translate",
+          "secondaryText": "Real-time"
+        },
+        "turnId": 9,
+        "id": 10
+      }
+    }
+  },
+  {
+    "name": "skillActionEventsRoundTrip",
+    "payload": "08081001520b08062207088906100110037002",
+    "decoded": {
+      "commandId": 8,
+      "magic": 1,
+      "sessionId": 2,
+      "event": {
+        "event": 6,
+        "errorCode": 0,
+        "skillAction": {
+          "skillInstanceId": 777,
+          "selectedActionIds": [
+            1,
+            3
+          ]
+        }
+      }
+    }
+  },
+  {
+    "name": "skillActionEventsRoundTrip",
+    "payload": "08081001520708072a030889067002",
+    "decoded": {
+      "commandId": 8,
+      "magic": 1,
+      "sessionId": 2,
+      "event": {
+        "event": 7,
+        "errorCode": 0,
+        "skillActionConfirmTimeout": {
+          "skillInstanceId": 777
+        }
+      }
+    }
+  },
+  {
+    "name": "skillActionEventsRoundTrip",
+    "payload": "080810015207080832030889067002",
+    "decoded": {
+      "commandId": 8,
+      "magic": 1,
+      "sessionId": 2,
+      "event": {
+        "event": 8,
+        "errorCode": 0,
+        "skillActionCancel": {
+          "skillInstanceId": 777
+        }
+      }
+    }
+  },
+  {
+    "name": "skillActionEventsRoundTrip",
+    "payload": "08081001520608093a0208097002",
+    "decoded": {
+      "commandId": 8,
+      "magic": 1,
+      "sessionId": 2,
+      "event": {
+        "event": 9,
+        "errorCode": 0,
+        "suggestionConfirm": {
+          "suggestionId": 9
+        }
+      }
+    }
+  },
+  {
+    "name": "existingEventAndAskStillParse",
+    "payload": "08081005520608051a0208027001",
+    "decoded": {
+      "commandId": 8,
+      "magic": 5,
+      "sessionId": 1,
+      "event": {
+        "event": 5,
+        "errorCode": 0,
+        "longPressDurationType": 2
+      }
+    }
+  },
+  {
+    "name": "existingEventAndAskStillParse",
+    "payload": "080310012a11080010001800220568656c6c6f380340047001",
+    "decoded": {
+      "commandId": 3,
+      "magic": 1,
+      "sessionId": 1,
+      "ask": {
+        "cmdCnt": 0,
+        "streamEnable": 0,
+        "textMode": 0,
+        "text": "hello",
+        "errorCode": 0,
+        "replaceFrom": 0,
+        "turnId": 3,
+        "id": 4
+      }
+    }
+  },
+  {
+    "name": "parsesHistoryDeleteAndTopicVariants",
+    "payload": "080c100382013008002a18080510061a05546f7069632007280830093a0531303a30303204080b100c3804420a080d100e180f201028117009",
+    "decoded": {
+      "commandId": 12,
+      "magic": 3,
+      "sessionId": 9,
+      "history": {
+        "packetType": 0,
+        "topic": {
+          "topicId": 5,
+          "anchorId": 6,
+          "title": "Topic",
+          "startAtUtcS": 7,
+          "endAtUtcS": 8,
+          "recordCount": 9,
+          "timeText": "10:00"
+        },
+        "deleteRecord": {
+          "id": 11,
+          "createdAtUtcS": 12
+        },
+        "errorCode": 4,
+        "deleteTopic": {
+          "topicId": 13,
+          "anchorId": 14,
+          "startAtUtcS": 15,
+          "endAtUtcS": 16,
+          "recordCount": 17
+        }
+      }
+    }
+  },
+  {
+    "name": "roundTripsAgentHomePromptConfigAndProvidesLabels",
+    "payload": "080b10017a160a0248691207080112034f6e6512070802120354776f7002",
+    "decoded": {
+      "commandId": 11,
+      "magic": 1,
+      "sessionId": 2,
+      "home": {
+        "greeting": "Hi",
+        "suggestions": [
+          [
+            1,
+            "One"
+          ],
+          [
+            2,
+            "Two"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "roundTripsAgentHomePromptConfigAndProvidesLabels",
+    "payload": "080d10038a011b080510061a0b080112074576656e2041491a08080212044d7573657004",
+    "decoded": {
+      "commandId": 13,
+      "magic": 3,
+      "sessionId": 4,
+      "agentMenu": {
+        "revision": 5,
+        "currentAgentId": 6,
+        "items": [
+          {
+            "agentId": 1,
+            "name": "Even AI"
+          },
+          {
+            "agentId": 2,
+            "name": "Muse"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "roundTripsAgentHomePromptConfigAndProvidesLabels",
+    "payload": "080f10039a01060801100218077004",
+    "decoded": {
+      "commandId": 15,
+      "magic": 3,
+      "sessionId": 4,
+      "agentSwitchRequest": {
+        "requestId": 1,
+        "revision": 2,
+        "agentId": 7
+      }
+    }
+  },
+  {
+    "name": "roundTripsAgentHomePromptConfigAndProvidesLabels",
+    "payload": "08101003a2010808011002180320087004",
+    "decoded": {
+      "commandId": 16,
+      "magic": 3,
+      "sessionId": 4,
+      "agentSwitchResponse": {
+        "requestId": 1,
+        "result": 2,
+        "revision": 3,
+        "currentAgentId": 8
+      }
+    }
+  },
+  {
+    "name": "roundTripsAgentHomePromptConfigAndProvidesLabels",
+    "payload": "08111003aa010a08091201411a0142200a7004",
+    "decoded": {
+      "commandId": 17,
+      "magic": 3,
+      "sessionId": 4,
+      "agentSwitchInfo": {
+        "id": 9,
+        "primaryText": "A",
+        "secondaryText": "B",
+        "anchorId": 10
+      }
+    }
+  },
+  {
+    "name": "roundTripsAgentHomePromptConfigAndProvidesLabels",
+    "payload": "080710014a0b0803180420052a0361736b7002",
+    "decoded": {
+      "commandId": 7,
+      "magic": 1,
+      "sessionId": 2,
+      "prompt": {
+        "promptType": 3,
+        "errorCode": 0,
+        "turnId": 4,
+        "id": 5,
+        "text": "ask"
+      }
+    }
+  },
+  {
+    "name": "roundTripsAgentHomePromptConfigAndProvidesLabels",
+    "payload": "080a10016a0a0801100220002801301e7000",
+    "decoded": {
+      "commandId": 10,
+      "magic": 1,
+      "sessionId": 0,
+      "config": {
+        "voiceSwitch": 1,
+        "streamSpeed": 2,
+        "errorCode": 0,
+        "duplexMode": 0,
+        "streamEnable": 1,
+        "autoExitTimeoutS": 30
+      }
+    }
+  },
+  {
+    "name": "roundTripsAgentHomePromptConfigAndProvidesLabels",
+    "payload": "080910015a0208037002",
+    "decoded": {
+      "commandId": 9,
+      "magic": 1,
+      "sessionId": 2,
+      "heartbeat": {
+        "hbCnt": 3,
+        "errorCode": 0
+      }
+    }
+  },
+  {
+    "name": "roundTripsAgentHomePromptConfigAndProvidesLabels",
+    "payload": "080110011a0808011a04080310047002",
+    "decoded": {
+      "commandId": 1,
+      "magic": 1,
+      "sessionId": 2,
+      "ctrl": {
+        "status": 1,
+        "errorCode": 0,
+        "triggerSource": 3,
+        "displayLayer": 4
+      }
+    }
+  }
+]

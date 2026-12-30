@@ -1,0 +1,20 @@
+{
+  "virtualElapsedMs": 50620,
+  "clock": "autonomous; only advance(0) queried",
+  "bundleId": "dev.h82.evenrealities.example",
+  "ui": {
+    "g2Ready": true,
+    "r1Ready": true,
+    "linked": true,
+    "pairingComplete": true
+  },
+  "physicalBleVerified": false,
+  "route": "Home > Connect devices > Offline pairing",
+  "action": "Start offline pairing",
+  "inputs": "Fresh local firmware emulator bridge; G2 dual firmware and R1",
+  "firmwareSnapshot": {
+    "g2Authenticated": true
+  },
+  "linkFacts": "G2 readiness is an aggregate UI state; individual lens link phases and firmware R1 connected were not separately captured in this run.",
+  "screenshot": "evidence/mobile21-pairing-autonomous.png"
+}

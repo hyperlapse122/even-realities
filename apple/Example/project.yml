@@ -1,0 +1,94 @@
+name: EvenRealitiesExample
+options:
+  bundleIdPrefix: dev.h82.evenrealities
+  deploymentTarget:
+    iOS: "16.0"
+packages:
+  EvenRealities:
+    path: ..
+  EvenExampleData:
+    path: ../ExampleData
+targets:
+  EvenRealitiesExample:
+    type: application
+    platform: iOS
+    sources:
+      - path: EvenRealitiesExample
+        excludes: [Info.plist]
+    dependencies:
+      - package: EvenRealities
+        product: EvenRealities
+      - package: EvenExampleData
+        product: EvenExampleData
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.h82.evenrealities.example
+        SWIFT_VERSION: "5.9"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: EvenRealitiesExample/Info.plist
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: Find and connect to your firmware emulator.
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: Connect to your G2 glasses and R1 ring.
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: Record voice for your glasses.
+        INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: Transcribe voice for your glasses.
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: Choose images to send to your glasses.
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+  EvenRealitiesExampleUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [EvenRealitiesExampleUITests]
+    dependencies:
+      - target: EvenRealitiesExample
+      - package: EvenRealities
+        product: EvenRealitiesTesting
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.h82.evenrealities.example.uitests
+        SWIFT_VERSION: "5.9"
+        GENERATE_INFOPLIST_FILE: YES
+  EvenRealitiesExampleTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [EvenRealitiesExampleTests]
+    dependencies:
+      - target: EvenRealitiesExample
+      - package: EvenRealities
+        product: EvenRealitiesTesting
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.h82.evenrealities.example.tests
+        SWIFT_VERSION: "5.9"
+        GENERATE_INFOPLIST_FILE: YES
+  EvenRealitiesTestHarness:
+    type: application
+    platform: iOS
+    sources: [EvenRealitiesTestHarness]
+    dependencies:
+      - package: EvenRealities
+        product: EvenRealitiesTesting
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.h82.evenrealities.testharness
+        SWIFT_VERSION: "5.9"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: EvenRealitiesExample/Info.plist
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+schemes:
+  EvenRealitiesExample:
+    build:
+      targets:
+        EvenRealitiesExample: all
+        EvenRealitiesExampleUITests: [test]
+        EvenRealitiesExampleTests: [test]
+    test:
+      environmentVariables:
+        EVEN_TEST_CONTROL_URL: "$(EVEN_TEST_CONTROL_URL)"
+        EVEN_TEST_CONTROL_TOKEN: "$(EVEN_TEST_CONTROL_TOKEN)"
+        EVEN_UI_BRIDGE_URL: "$(EVEN_UI_BRIDGE_URL)"
+        EVEN_UI_BRIDGE_TOKEN: "$(EVEN_UI_BRIDGE_TOKEN)"
+      targets: [EvenRealitiesExampleUITests, EvenRealitiesExampleTests]
+  EvenRealitiesTestHarness:
+    build:
+      targets:
+        EvenRealitiesTestHarness: all

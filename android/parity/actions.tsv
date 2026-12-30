@@ -1,0 +1,155 @@
+source_action	android_status	evidence	remaining_gap
+action.ai.g2-audio-start	ui-wired	Phone/Glasses PCM capture, bounded raw and PCM buffers; MicCaptureTest/PhoneMicrophoneTest	Actual AudioRecord, LC3 stream and firmware interaction unverified on a device
+action.ai.g2-audio-stop	ui-wired	Phone/Glasses PCM capture, bounded raw and PCM buffers; MicCaptureTest/PhoneMicrophoneTest	Actual AudioRecord, LC3 stream and firmware interaction unverified on a device
+action.ai.g2-even-ai-ask-mock	ui-wired	EvenAiControls/InferencePanel, typed shared SDK action and decoded events; see android/parity/test-mapping.tsv	Native UI and device acknowledgment unverified; session, audio and AI behavior may be incomplete
+action.ai.g2-even-ai-cancel-skill	ui-wired	EvenAiControls/InferencePanel, typed shared SDK action and decoded events; see android/parity/test-mapping.tsv	Native UI and device acknowledgment unverified; session, audio and AI behavior may be incomplete
+action.ai.g2-even-ai-confirm-skill	ui-wired	EvenAiControls/InferencePanel, typed shared SDK action and decoded events; see android/parity/test-mapping.tsv	Native UI and device acknowledgment unverified; session, audio and AI behavior may be incomplete
+action.ai.g2-even-ai-exit	ui-wired	EvenAiControls/InferencePanel, typed shared SDK action and decoded events; see android/parity/test-mapping.tsv	Native UI and device acknowledgment unverified; session, audio and AI behavior may be incomplete
+action.ai.g2-even-ai-home	ui-wired	EvenAiControls/InferencePanel, typed shared SDK action and decoded events; see android/parity/test-mapping.tsv	Native UI and device acknowledgment unverified; session, audio and AI behavior may be incomplete
+action.ai.g2-even-ai-request-history	ui-wired	EvenAiControls/InferencePanel, typed shared SDK action and decoded events; see android/parity/test-mapping.tsv	Native UI and device acknowledgment unverified; session, audio and AI behavior may be incomplete
+action.ai.g2-even-ai-select-agent	ui-wired	EvenAiControls/InferencePanel, typed shared SDK action and decoded events; see android/parity/test-mapping.tsv	Native UI and device acknowledgment unverified; session, audio and AI behavior may be incomplete
+action.ai.g2-even-ai-send-agent-menu	ui-wired	EvenAiControls/InferencePanel, typed shared SDK action and decoded events; see android/parity/test-mapping.tsv	Native UI and device acknowledgment unverified; session, audio and AI behavior may be incomplete
+action.ai.g2-even-ai-send-demo-skill	ui-wired	EvenAiControls/InferencePanel, typed shared SDK action and decoded events; see android/parity/test-mapping.tsv	Native UI and device acknowledgment unverified; session, audio and AI behavior may be incomplete
+action.ai.g2-even-ai-send-event	ui-wired	EvenAiControls/InferencePanel, typed shared SDK action and decoded events; see android/parity/test-mapping.tsv	Native UI and device acknowledgment unverified; session, audio and AI behavior may be incomplete
+action.ai.g2-even-ai-serve-local-history	ui-wired	EvenAiControls/InferencePanel, typed shared SDK action and decoded events; see android/parity/test-mapping.tsv	Native UI and device acknowledgment unverified; session, audio and AI behavior may be incomplete
+action.ai.g2-even-ai-set-voice-wake	ui-wired	EvenAiControls/InferencePanel, typed shared SDK action and decoded events; see android/parity/test-mapping.tsv	Native UI and device acknowledgment unverified; session, audio and AI behavior may be incomplete
+action.ai.g2-even-ai-simulate-hey-even	ui-wired	EvenAiControls/InferencePanel, typed shared SDK action and decoded events; see android/parity/test-mapping.tsv	Native UI and device acknowledgment unverified; session, audio and AI behavior may be incomplete
+action.ai.g2-even-ai-skill-timeout	ui-wired	EvenAiControls/InferencePanel, typed shared SDK action and decoded events; see android/parity/test-mapping.tsv	Native UI and device acknowledgment unverified; session, audio and AI behavior may be incomplete
+action.ai.g2-even-ai-suggestion-confirm	ui-wired	EvenAiControls/InferencePanel, typed shared SDK action and decoded events; see android/parity/test-mapping.tsv	Native UI and device acknowledgment unverified; session, audio and AI behavior may be incomplete
+action.ai.g2-reset-mic-pcm	ui-wired	Phone/Glasses PCM capture, bounded raw and PCM buffers; MicCaptureTest/PhoneMicrophoneTest	Actual AudioRecord, LC3 stream and firmware interaction unverified on a device
+action.console.clear-logs	exercised	Pixel 9 Console cleared displayed R1 events and showed No events recorded; android/VERIFICATION.md	Original richer TX and system logs are not fully represented
+action.console.g2-even-hub-close	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.console.g2-even-hub-show	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.console.g2-even-hub-update	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.console.g2-refresh-config	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.console.g2-send-heartbeat-now	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.console.g2-send-raw	ui-wired	Console accepts selected role, characteristic and hexadecimal bytes via SDK sendRaw	User must enter the target characteristic; hardware and firmware error paths not verified
+action.console.ring-bind-to-glasses	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.console.ring-read-config	exercised	Pixel 9 queued action; Renode R1 request/response pairs 6969/6972, 6973/6976; android/VERIFICATION.md	Decoded configuration presentation and full source behavior remain unverified
+action.console.ring-send-raw	ui-wired	Console accepts selected role, characteristic and hexadecimal bytes via SDK sendRaw	User must enter the target characteristic; hardware and firmware error paths not verified
+action.console.ring-start-hrv	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.console.ring-time-sync	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.dashboard.disconnect-g2	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.dashboard.disconnect-ring	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.dashboard.g2-retry-auth	ui-wired	Status screen retries authentication on a ready right lens or reconnects a failed remembered link	Not exercised individually on the Android device
+action.dashboard.g2-send-time-sync	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.devices.cancel-offline-pairing	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Permission and progress UI wired; live automatic pairing not yet validated
+action.devices.connect-g2	exercised	Pixel 9 under dev.h82.evenrealities.example, Renode bridge and firmware wire evidence in android/VERIFICATION.md	Individual device firmware and all failure paths remain unverified
+action.devices.connect-ring	exercised	Pixel 9 under dev.h82.evenrealities.example, Renode bridge and firmware wire evidence in android/VERIFICATION.md	Individual device firmware and all failure paths remain unverified
+action.devices.refresh-system-state	ui-wired	Device screen reads Android Bluetooth adapter and permission state; BluetoothAccessTest	On-device permission changes and Bluetooth disabled states not exercised in this pass
+action.devices.required-permissions	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.devices.start-offline-pairing	exercised	Pixel 9 fresh Renode: all READY, R1 bind wire 2938 and firmware ACK 2942; android/VERIFICATION.md	An earlier reused-fixture attempt failed G2 time sync; physical BLE unverified
+action.devices.start-scan	exercised	Pixel 9 under dev.h82.evenrealities.example, Renode bridge and firmware wire evidence in android/VERIFICATION.md	Individual device firmware and all failure paths remain unverified
+action.devices.stop-scan	exercised	Pixel 9 under dev.h82.evenrealities.example, Renode bridge and firmware wire evidence in android/VERIFICATION.md	Individual device firmware and all failure paths remain unverified
+action.glassapps.clear-ota-state	ui-wired	FirmwarePanel supports explicit official firmware preparation or user-selected pinned bundle, role selection, confirmation and shared SDK transfer/status	No real CDN download, Android device OTA test or physical compatibility verification
+action.glassapps.g2-audio-report-start	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-audio-report-stop	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-conversate-control	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-conversate-start	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-dashboard-ext-move-widget	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-dashboard-ext-set-pos	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-dashboard-ext-set-user-ext	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-dashboard-ext-toggle-widget	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-even-hub-rebuild-image	ui-wired	ImageHubPanel uses shared SDK actions and acknowledgment-derived progress; HubImageInputTest	Android image picker and firmware acknowledgment path not yet tested on device
+action.glassapps.g2-even-hub-set-imu	ui-wired	ImageHubPanel uses shared SDK actions and acknowledgment-derived progress; HubImageInputTest	Android image picker and firmware acknowledgment path not yet tested on device
+action.glassapps.g2-even-hub-show-bitmap	ui-wired	ImageHubPanel uses shared SDK actions and acknowledgment-derived progress; HubImageInputTest	Android image picker and firmware acknowledgment path not yet tested on device
+action.glassapps.g2-even-hub-show-menu	ui-wired	ImageHubPanel uses shared SDK actions and acknowledgment-derived progress; HubImageInputTest	Android image picker and firmware acknowledgment path not yet tested on device
+action.glassapps.g2-even-hub-show-sample-image	ui-wired	ImageHubPanel uses shared SDK actions and acknowledgment-derived progress; HubImageInputTest	Android image picker and firmware acknowledgment path not yet tested on device
+action.glassapps.g2-firmware-update-latest	ui-wired	FirmwarePanel supports explicit official firmware preparation or user-selected pinned bundle, role selection, confirmation and shared SDK transfer/status	No real CDN download, Android device OTA test or physical compatibility verification
+action.glassapps.g2-navigation-arrive	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.g2-navigation-recalc	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.g2-navigation-start	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.g2-navigation-stop	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.g2-navigation-switch-transport	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-note-close	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-note-refresh	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-note-simulate-detail-request	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-note-simulate-draft-save	exercised	Pixel 9 note persistence and Renode service 0x12 writes/responses; android/VERIFICATION.md	Full workflow and physical BLE remain unverified
+action.glassapps.g2-note-simulate-list-request	exercised	Pixel 9 note persistence and Renode service 0x12 writes/responses; android/VERIFICATION.md	Full workflow and physical BLE remain unverified
+action.glassapps.g2-note-simulate-page-request	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-preview-dashboard-ext-layout	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-push-dashboard-demo	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-push-health-snapshot	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-push-menu-info	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-push-notification-settings	exercised	Pixel 9 UI + Renode firmware EFS replies; see android/VERIFICATION.md	Whitelist check/control commands and physical BLE remain unverified; concurrent edits require retry on EFS busy
+action.glassapps.g2-quicklist-add	ui-wired	Android quicklist saves locally and requests add or full sync when G2 is ready	Quicklist add request had no observed firmware reply; delivery is not confirmed
+action.glassapps.g2-quicklist-sync	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.g2-quicklist-toggle	exercised	Pixel 9 toggled local item; Renode G2 request seq 3257 and firmware response seq 3260	SDK queue recovery required after an earlier pending G2 request; broader Quicklist workflows remain unverified
+action.glassapps.g2-request-dashboard-ext-info	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-request-sync-info	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-retry-ring-bind	ui-wired	Health Device panel invokes shared Rust retry with session-derived transport	G2/R1 interaction unverified on device
+action.glassapps.g2-send-onboarding	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-set-dashboard-auto-close	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.g2-set-language-index	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.g2-set-whitelist-disabled	ui-wired	Android source and local JVM tests; see android/parity/test-mapping.tsv	Local whitelist edit, reset and shared upload/toggle are wired; Android firmware end-to-end behavior remains unverified
+action.glassapps.g2-simulate-audio-report-end	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-teleprompt-control	ui-wired	Teleprompt panel offers start, pause, resume and stop	Requires forthcoming Rust control handling and device verification
+action.glassapps.g2-teleprompt-present	exercised	Pixel 9 custom script sent G2 start/page seq 7269/7271, firmware responses 7279/7280; device page request/response 7291/7292	Multiple notes, multi-page navigation, recovery and full native flow remain unverified
+action.glassapps.g2-teleprompt-request-file-list	ui-wired	Teleprompt list includes custom script, saved notes and fallback demo with stable IDs; TelepromptFilesTest	Updated SDK and firmware selection/page delivery not verified
+action.glassapps.g2-terminal-ask	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-terminal-close	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-terminal-open-demo	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-transcribe-control	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-transcribe-start	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Pixel UI queued request and Renode service 10 writes observed; no firmware response observed
+action.glassapps.g2-transcribe-stop	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.g2-translate-control	exercised	Pixel 9 Start, Pause, Resume and Stop produced G2 request/firmware response pairs; android/VERIFICATION.md	Audio, provider and full translation workflow remain unverified
+action.glassapps.g2-translate-mode-switch	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.g2-translate-send-result	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.g2-translate-set-language-pair	ui-wired	Translate panel persists pair and audio setting and invokes shared SDK action	Requires forthcoming Rust implementation and device verification; streaming translation incomplete
+action.glassapps.g2-upload-dashboard-ext-layout	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.go-more-raw-clear	exercised	Pixel 9: RAW capture, analysis, SAF export and confirmed clear; android/VERIFICATION.md	No measured HR response; exported files not independently reread; some source analysis/demo behavior remains incomplete
+action.glassapps.go-more-raw-export	exercised	Pixel 9: RAW capture, analysis, SAF export and confirmed clear; android/VERIFICATION.md	No measured HR response; exported files not independently reread; some source analysis/demo behavior remains incomplete
+action.glassapps.go-more-ready-export	exercised	Pixel 9: RAW capture, analysis, SAF export and confirmed clear; android/VERIFICATION.md	No measured HR response; exported files not independently reread; some source analysis/demo behavior remains incomplete
+action.glassapps.r1-firmware-update-latest	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Pinned artifacts must be supplied; fake GATT/transfer tests only, actual DFU not verified
+action.glassapps.r1-health-analyze-raw	exercised	Pixel 9: RAW capture, analysis, SAF export and confirmed clear; android/VERIFICATION.md	No measured HR response; exported files not independently reread; some source analysis/demo behavior remains incomplete
+action.glassapps.r1-health-force-awake-sleep	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.r1-health-heart-rate-stop	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.r1-health-heart-rate-test	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.r1-health-hrv-test	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.r1-health-request-daily	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.r1-health-spo2-test	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.r1-health-sport-start	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.r1-health-sport-stop	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.glassapps.r1-health-vivo-test	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.ring-activate-go-more-local	ui-wired	Health Device panel passes user-entered key to shared Rust SDK	User-supplied key is stored after matching ACK and reapplied on status request; no automatic key generation, actual Android Keystore and live reapplication remain unverified
+action.glassapps.ring-request-go-more-status	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.glassapps.ring-send-offline-algo-key	ui-wired	Health Device panel passes user-entered key to shared Rust SDK	User-supplied key is stored after matching ACK and reapplied on status request; no automatic key generation, actual Android Keystore and live reapplication remain unverified
+action.glassapps.ring-set-go-more-pkey	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.settings.g2-quick-restart	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.settings.g2-restore-factory	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.settings.g2-send-ring-info	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.settings.g2-set-app-page	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.settings.g2-set-auto-brightness	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.settings.g2-set-brightness	exercised	Pixel 9 under dev.h82.evenrealities.example, Renode bridge and firmware wire evidence in android/VERIFICATION.md	Individual device firmware and all failure paths remain unverified
+action.settings.g2-set-dominant-hand	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.settings.g2-set-head-up	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.settings.g2-set-head-up-calibration	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.settings.g2-set-shortcut-glasses	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.settings.g2-set-shortcut-ring	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.settings.g2-set-silent-mode	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.settings.g2-set-universe	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.settings.g2-set-wear-detection	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.settings.g2-set-x-coordinate	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.settings.g2-set-y-coordinate	ui-wired	Android app source	End-to-end device behavior and original flow are not yet verified
+action.settings.g2-unpair-glasses	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.settings.ring-unpair	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.tools.clear-recent-notifications	ui-wired	Local remove/clear and relaunch persistence checked on Pixel 9; SDK action wired	On-device dismiss/clear command outcome not independently attributed
+action.tools.dismiss-notification	ui-wired	Local remove/clear and relaunch persistence checked on Pixel 9; SDK action wired	On-device dismiss/clear command outcome not independently attributed
+action.tools.g2-reset-whitelist-apps	exercised	Pixel 9 UI + Renode firmware EFS replies; see android/VERIFICATION.md	Whitelist check/control commands and physical BLE remain unverified; concurrent edits require retry on EFS busy
+action.tools.g2-unpair-ring	ui-wired	Android native controls and shared Rust SDK; see android/VERIFICATION.md	Partial workflow; Android device and firmware outcome not fully verified
+action.tools.g2-whitelist-apps	exercised	Pixel 9 UI + Renode firmware EFS replies; see android/VERIFICATION.md	Whitelist check/control commands and physical BLE remain unverified; concurrent edits require retry on EFS busy
+action.tools.is-notification-listener-enabled	ui-wired	Android source and local JVM tests; see android/parity/test-mapping.tsv	Native capture and shared forwarding policy are wired; OS listener, forwarded notification delivery and original effects remain unverified end-to-end
+action.tools.mock-add-note	ui-wired	Android source and local JVM tests; see android/parity/test-mapping.tsv	Local workflow and EvenHub request wired; persistence and device delivery not verified end-to-end
+action.tools.mock-add-quick-item	ui-wired	Android source and local JVM tests; see android/parity/test-mapping.tsv	Local workflow and EvenHub request wired; persistence and device delivery not verified end-to-end
+action.tools.mock-delete-note	ui-wired	Android source and local JVM tests; see android/parity/test-mapping.tsv	Local workflow and EvenHub request wired; persistence and device delivery not verified end-to-end
+action.tools.mock-refresh-briefing	ui-wired	Android source and local JVM tests; see android/parity/test-mapping.tsv	Local workflow and EvenHub request wired; persistence and device delivery not verified end-to-end
+action.tools.mock-show-briefing	ui-wired	Android source and local JVM tests; see android/parity/test-mapping.tsv	Local workflow and EvenHub request wired; persistence and device delivery not verified end-to-end
+action.tools.mock-show-note	ui-wired	Android source and local JVM tests; see android/parity/test-mapping.tsv	Local workflow and EvenHub request wired; persistence and device delivery not verified end-to-end
+action.tools.mock-show-quicklist	ui-wired	Android source and local JVM tests; see android/parity/test-mapping.tsv	Local workflow and EvenHub request wired; persistence and device delivery not verified end-to-end
+action.tools.mock-toggle-quick-item	ui-wired	Android source and local JVM tests; see android/parity/test-mapping.tsv	Local workflow and EvenHub request wired; persistence and device delivery not verified end-to-end
+action.tools.mock-translate	ui-wired	Android source and local JVM tests; see android/parity/test-mapping.tsv	Local workflow and EvenHub request wired; persistence and device delivery not verified end-to-end
+action.tools.send-sample-notification	exercised	Pixel 9 Renode overlay wire 3122 and firmware ACK 3125; android/VERIFICATION.md	Physical notification/EFS delivery and OS listener forwarding remain unverified
+action.tools.send-text-to-glasses	ui-wired	Android source and local JVM tests; see android/parity/test-mapping.tsv	Local workflow and EvenHub request wired; persistence and device delivery not verified end-to-end
+action.tools.start-ble-bridge	exercised	Pixel 9 localhost bridge UI, shared G2 send and firmware ACK; android/VERIFICATION.md	Privileged ADB broadcast and complete protocol/error matrix remain unverified
+action.tools.stop-ble-bridge	exercised	Pixel 9 localhost bridge UI, shared G2 send and firmware ACK; android/VERIFICATION.md	Privileged ADB broadcast and complete protocol/error matrix remain unverified
+action.tools.update-notification-prefs	ui-wired	Android source and local JVM tests; see android/parity/test-mapping.tsv	Native capture and shared forwarding policy are wired; OS listener, forwarded notification delivery and original effects remain unverified end-to-end

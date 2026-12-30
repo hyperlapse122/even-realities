@@ -1,0 +1,691 @@
+[
+  {
+    "name": "createPageEnvelope",
+    "method": "createPage",
+    "args": [
+      "Title",
+      "Hello",
+      21
+    ],
+    "result": "080010151a4d08021a210800100018c004202c2800300038004004480152036e6176580062055469746c651a230800102c18c00420f401280030003800400848025204626f64795801620548656c6c6f28904e"
+  },
+  {
+    "name": "createPageEnvelope",
+    "method": "parse",
+    "args": [
+      "080010151a4d08021a210800100018c004202c2800300038004004480152036e6176580062055469746c651a230800102c18c00420f401280030003800400848025204626f64795801620548656c6c6f28904e"
+    ],
+    "result": {
+      "cmd": 0,
+      "magic": 21,
+      "isSuccess": false
+    }
+  },
+  {
+    "name": "textUpdateAndShutdown",
+    "method": "textUpdate",
+    "args": [
+      "world",
+      22
+    ],
+    "result": "080510164a0f08021204626f64792a05776f726c64"
+  },
+  {
+    "name": "textUpdateAndShutdown",
+    "method": "parse",
+    "args": [
+      "080510164a0f08021204626f64792a05776f726c64"
+    ],
+    "result": {
+      "cmd": 5,
+      "magic": 22,
+      "isSuccess": false
+    }
+  },
+  {
+    "name": "textUpdateAndShutdown",
+    "method": "shutdown",
+    "args": [
+      23,
+      0
+    ],
+    "result": "080910175a020800"
+  },
+  {
+    "name": "textUpdateAndShutdown",
+    "method": "parse",
+    "args": [
+      "080910175a020800"
+    ],
+    "result": {
+      "cmd": 9,
+      "magic": 23,
+      "isSuccess": false
+    }
+  },
+  {
+    "name": "parseSysInputEvent",
+    "method": "parse",
+    "args": [
+      "080210056a061a0408031002"
+    ],
+    "result": {
+      "cmd": 2,
+      "magic": 5,
+      "sysEvent": {
+        "eventType": 3,
+        "eventSource": 2,
+        "widgetId": null,
+        "sessionId": null,
+        "exitReason": null,
+        "imuX": null,
+        "imuY": null,
+        "imuZ": null
+      },
+      "isSuccess": false
+    }
+  },
+  {
+    "name": "parseListInputEvent",
+    "method": "parse",
+    "args": [
+      "080210066a130a11080212046d656e751a056974656d342004"
+    ],
+    "result": {
+      "cmd": 2,
+      "magic": 6,
+      "listEvent": {
+        "containerId": 2,
+        "containerName": "menu",
+        "selectedName": "item4",
+        "selectedIndex": 4,
+        "eventType": null
+      },
+      "isSuccess": false
+    }
+  },
+  {
+    "name": "parseResponseError",
+    "method": "parse",
+    "args": [
+      "0801101522020801"
+    ],
+    "result": {
+      "cmd": 1,
+      "magic": 21,
+      "responseError": 1,
+      "responseField": 4,
+      "isSuccess": false
+    }
+  },
+  {
+    "name": "responseSuccessCodesPerField",
+    "method": "parse",
+    "args": [
+      "0806100552020808"
+    ],
+    "result": {
+      "cmd": 6,
+      "magic": 5,
+      "responseError": 8,
+      "responseField": 10,
+      "isSuccess": true
+    }
+  },
+  {
+    "name": "responseSuccessCodesPerField",
+    "method": "parse",
+    "args": [
+      "080a10066202080a"
+    ],
+    "result": {
+      "cmd": 10,
+      "magic": 6,
+      "responseError": 10,
+      "responseField": 12,
+      "isSuccess": true
+    }
+  },
+  {
+    "name": "responseSuccessCodesPerField",
+    "method": "parse",
+    "args": [
+      "0804100732024004"
+    ],
+    "result": {
+      "cmd": 4,
+      "magic": 7,
+      "responseError": 4,
+      "responseField": 6,
+      "isSuccess": true
+    }
+  },
+  {
+    "name": "responseSuccessCodesPerField",
+    "method": "parse",
+    "args": [
+      "0806100552020800"
+    ],
+    "result": {
+      "cmd": 6,
+      "magic": 5,
+      "responseError": 0,
+      "responseField": 10,
+      "isSuccess": false
+    }
+  },
+  {
+    "name": "audioCtrCommandAndResponse",
+    "method": "audioCtr",
+    "args": [
+      true,
+      9
+    ],
+    "result": "080f10099201020801"
+  },
+  {
+    "name": "audioCtrCommandAndResponse",
+    "method": "parse",
+    "args": [
+      "081010099a01020801"
+    ],
+    "result": {
+      "cmd": 16,
+      "magic": 9,
+      "responseError": 1,
+      "responseField": 19,
+      "audioEnabled": 1,
+      "isSuccess": true
+    }
+  },
+  {
+    "name": "imuAndMenuSubItemMessages",
+    "method": "imuCtrl",
+    "args": [
+      true,
+      10,
+      3
+    ],
+    "result": "08131003b201040801100a"
+  },
+  {
+    "name": "imuAndMenuSubItemMessages",
+    "method": "parse",
+    "args": [
+      "08141003ba01020801"
+    ],
+    "result": {
+      "cmd": 20,
+      "magic": 3,
+      "responseError": 1,
+      "responseField": 23,
+      "imuEnabled": 1,
+      "isSuccess": true
+    }
+  },
+  {
+    "name": "imuAndMenuSubItemMessages",
+    "method": "menuSubItemSwitchResponse",
+    "args": [
+      10,
+      11,
+      0,
+      4
+    ],
+    "result": "08171004d20106080a100b1800"
+  },
+  {
+    "name": "imuAndMenuSubItemMessages",
+    "method": "parse",
+    "args": [
+      "08161003ca0106080a100b1802"
+    ],
+    "result": {
+      "cmd": 22,
+      "magic": 3,
+      "responseField": 25,
+      "menuSubParentId": 10,
+      "menuSubItemId": 11,
+      "menuSubIndex": 2,
+      "isSuccess": false
+    }
+  },
+  {
+    "name": "imuAndMenuSubItemMessages",
+    "method": "parse",
+    "args": [
+      "08171004d20106080a100b1800"
+    ],
+    "result": {
+      "cmd": 23,
+      "magic": 4,
+      "responseError": 0,
+      "responseField": 26,
+      "menuSubParentId": 10,
+      "menuSubItemId": 11,
+      "menuSubStatus": 0,
+      "isSuccess": true
+    }
+  },
+  {
+    "name": "encodesAllCommandVariantsWithExplicitZeros",
+    "method": "heartbeat",
+    "args": [
+      3,
+      0
+    ],
+    "result": "080c100072020803"
+  },
+  {
+    "name": "encodesAllCommandVariantsWithExplicitZeros",
+    "method": "textUpdateWithOffset",
+    "args": [
+      "abc",
+      2,
+      2,
+      "body",
+      4,
+      0,
+      0
+    ],
+    "result": "080510024a1308021204626f6479180420002a036162633000"
+  },
+  {
+    "name": "encodesAllCommandVariantsWithExplicitZeros",
+    "method": "menuStartupResponse",
+    "args": [
+      1,
+      0,
+      ""
+    ],
+    "result": "08121001aa01020800"
+  },
+  {
+    "name": "encodesAllCommandVariantsWithExplicitZeros",
+    "method": "menuStartupResponse",
+    "args": [
+      1,
+      2,
+      "bad"
+    ],
+    "result": "08121001aa010708021203626164"
+  },
+  {
+    "name": "encodesAllCommandVariantsWithExplicitZeros",
+    "method": "wrapperRaw",
+    "args": [
+      11,
+      4,
+      null,
+      null
+    ],
+    "result": "080b1004"
+  },
+  {
+    "name": "encodesAllCommandVariantsWithExplicitZeros",
+    "method": "parse",
+    "args": [
+      "080b1004"
+    ],
+    "result": {
+      "cmd": 11,
+      "magic": 4,
+      "isSuccess": false
+    }
+  },
+  {
+    "name": "encodesAllCommandVariantsWithExplicitZeros",
+    "method": "wrapperRaw",
+    "args": [
+      14,
+      4,
+      17,
+      "0806"
+    ],
+    "result": "080e10048a01020806"
+  },
+  {
+    "name": "buildsImageMenuAndRebuildEnvelopes",
+    "method": "createImagePage",
+    "args": [
+      "Title",
+      [
+        {
+          "x": 0,
+          "y": 32,
+          "width": 288,
+          "height": 128,
+          "id": 10,
+          "name": "img0"
+        },
+        {
+          "x": 288,
+          "y": 32,
+          "width": 288,
+          "height": 128,
+          "id": 11,
+          "name": "img1"
+        }
+      ],
+      10000,
+      7,
+      3
+    ],
+    "result": "080010031a5308031a210800100018c00420202800300038004002480152036e6176580162055469746c6522120800102018a002208001280a3204696d6730221308a002102018a002208001280b3204696d673128904e3807"
+  },
+  {
+    "name": "buildsImageMenuAndRebuildEnvelopes",
+    "method": "rebuildImagePage",
+    "args": [
+      "Title",
+      [
+        {
+          "x": 0,
+          "y": 32,
+          "width": 288,
+          "height": 128,
+          "id": 10,
+          "name": "img0"
+        },
+        {
+          "x": 288,
+          "y": 32,
+          "width": 288,
+          "height": 128,
+          "id": 11,
+          "name": "img1"
+        }
+      ],
+      4
+    ],
+    "result": "080710043a4e08031a210800100018c00420202800300038004002480152036e6176580162055469746c6522120800102018a002208001280a3204696d6730221308a002102018a002208001280b3204696d6731"
+  },
+  {
+    "name": "buildsImageMenuAndRebuildEnvelopes",
+    "method": "createMenuPage",
+    "args": [
+      "Menu",
+      [
+        {
+          "name": "One",
+          "itemId": 1,
+          "position": 0,
+          "subItems": [
+            {
+              "name": "Sub",
+              "itemId": 2
+            }
+          ],
+          "checkedIndex": 0
+        }
+      ],
+      10000,
+      8,
+      5
+    ],
+    "result": "080010051a4108011a200800100018c004202c2800300038004004480152036e6176580162044d656e7532160a140a034f6e651001180022070a035375621002280028904e3808"
+  },
+  {
+    "name": "encodesImageRawDataCompressionAndParsesAckVariants",
+    "method": "imageRawData",
+    "args": [
+      7,
+      10,
+      "img0",
+      9,
+      100,
+      0,
+      0,
+      50,
+      "010203"
+    ],
+    "result": "080310072a15080a1204696d673018092064300038324203010203"
+  },
+  {
+    "name": "encodesImageRawDataCompressionAndParsesAckVariants",
+    "method": "imageRawData",
+    "args": [
+      7,
+      10,
+      "img0",
+      9,
+      100,
+      2,
+      1,
+      50,
+      "010203"
+    ],
+    "result": "080310072a17080a1204696d6730180920642802300138324203010203"
+  },
+  {
+    "name": "encodesImageRawDataCompressionAndParsesAckVariants",
+    "method": "parse",
+    "args": [
+      "08111006a2010308904e"
+    ],
+    "result": {
+      "cmd": 17,
+      "magic": 6,
+      "responseField": 20,
+      "menuWidgetId": 10000,
+      "isSuccess": false
+    }
+  },
+  {
+    "name": "encodesImageRawDataCompressionAndParsesAckVariants",
+    "method": "parse",
+    "args": [
+      "08151006c20102082a"
+    ],
+    "result": {
+      "cmd": 21,
+      "magic": 6,
+      "responseField": 24,
+      "menuClickItemId": 42,
+      "isSuccess": false
+    }
+  },
+  {
+    "name": "encodesImageRawDataCompressionAndParsesAckVariants",
+    "method": "parse",
+    "args": [
+      "08141006ba010b08ffffffffffffffffff01"
+    ],
+    "result": {
+      "cmd": 20,
+      "magic": 6,
+      "responseError": -1,
+      "responseField": 23,
+      "imuEnabled": -1,
+      "isSuccess": false
+    }
+  },
+  {
+    "name": "encodesImageRawDataCompressionAndParsesAckVariants",
+    "method": "parse",
+    "args": [
+      "080d10067a02100c"
+    ],
+    "result": {
+      "cmd": 13,
+      "magic": 6,
+      "responseError": 12,
+      "responseField": 15,
+      "isSuccess": true
+    }
+  },
+  {
+    "name": "encodesImageRawDataCompressionAndParsesAckVariants",
+    "method": "parse",
+    "args": [
+      "080210036a0c120a08021204626f64791804"
+    ],
+    "result": {
+      "cmd": 2,
+      "magic": 3,
+      "textEvent": {
+        "containerId": 2,
+        "containerName": "body",
+        "eventType": 4
+      },
+      "isSuccess": false
+    }
+  },
+  {
+    "name": "encodesImageRawDataCompressionAndParsesAckVariants",
+    "method": "parse",
+    "args": [
+      "080210086a171a15080810011a0f0d0000c03f15000010c01d0000003f"
+    ],
+    "result": {
+      "cmd": 2,
+      "magic": 8,
+      "sysEvent": {
+        "eventType": 8,
+        "eventSource": 1,
+        "widgetId": null,
+        "sessionId": null,
+        "exitReason": null,
+        "imuX": 1.5,
+        "imuY": -2.25,
+        "imuZ": 0.5
+      },
+      "isSuccess": false
+    }
+  },
+  {
+    "name": "encodesImageRawDataCompressionAndParsesAckVariants",
+    "method": "parse",
+    "args": [
+      "080210086a171a15080810011a0f0d0000c03f15000010c01d0000003f"
+    ],
+    "result": {
+      "cmd": 2,
+      "magic": 8,
+      "sysEvent": {
+        "eventType": 8,
+        "eventSource": 1,
+        "widgetId": null,
+        "sessionId": null,
+        "exitReason": null,
+        "imuX": 1.5,
+        "imuY": -2.25,
+        "imuZ": 0.5
+      },
+      "isSuccess": false
+    }
+  },
+  {
+    "name": "encodesImageRawDataCompressionAndParsesAckVariants",
+    "method": "parse",
+    "args": [
+      ""
+    ],
+    "result": {
+      "cmd": 0,
+      "magic": 0,
+      "isSuccess": false
+    }
+  },
+  {
+    "name": "lays out an image page with three image containers",
+    "method": "createImagePage",
+    "args": [
+      "Gallery • 1",
+      [
+        {
+          "x": 0,
+          "y": 32,
+          "width": 288,
+          "height": 128,
+          "id": 10,
+          "name": "hero"
+        },
+        {
+          "x": 288,
+          "y": 32,
+          "width": 288,
+          "height": 128,
+          "id": 11,
+          "name": "side"
+        },
+        {
+          "x": 144,
+          "y": 160,
+          "width": 288,
+          "height": 96,
+          "id": 12,
+          "name": "lower"
+        }
+      ],
+      10001,
+      7,
+      42
+    ],
+    "result": "0800102a1a7108041a290800100018c00420202800300038004002480152036e61765801620d47616c6c65727920e280a2203122120800102018a002208001280a32046865726f221308a002102018a002208001280b320473696465221408900110a00118a0022060280c32056c6f77657228914e3807"
+  },
+  {
+    "name": "sends a compressed raw image fragment",
+    "method": "imageRawData",
+    "args": [
+      51,
+      12,
+      "tile-1",
+      77,
+      4096,
+      1,
+      2,
+      1536,
+      "deadbeef007f"
+    ],
+    "result": "080310332a1e080c120674696c652d31184d2080202801300238800c4206deadbeef007f"
+  },
+  {
+    "name": "nests menu sub-items and omits an absent checked index",
+    "method": "createMenuPage",
+    "args": [
+      "Menu\nEx",
+      [
+        {
+          "name": "News",
+          "itemId": 101,
+          "position": 0,
+          "subItems": [
+            {
+              "name": "World",
+              "itemId": 201
+            },
+            {
+              "name": "Tech",
+              "itemId": 202
+            }
+          ],
+          "checkedIndex": 1
+        },
+        {
+          "name": "Health",
+          "itemId": 102,
+          "position": 1,
+          "subItems": [],
+          "checkedIndex": null
+        },
+        {
+          "name": "Apps",
+          "itemId": 103,
+          "position": 2,
+          "subItems": [
+            {
+              "name": "Notes",
+              "itemId": 301
+            }
+          ],
+          "checkedIndex": 0
+        }
+      ],
+      10002,
+      9,
+      11
+    ],
+    "result": "0800100b1a7b08011a230800100018c004202c2800300038004004480152036e6176580162074d656e750a4578324d0a230a044e65777310651800220a0a05576f726c6410c90122090a045465636810ca0128010a0c0a064865616c7468106618010a180a044170707310671802220a0a054e6f74657310ad02280028924e3809"
+  }
+]

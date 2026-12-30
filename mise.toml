@@ -1,0 +1,3 @@
+[tasks.check-native-tools]
+description = "Print the Rust and Python versions available for native development"
+run = ["cargo --version", "python3 --version"]

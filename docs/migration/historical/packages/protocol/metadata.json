@@ -1,0 +1,16 @@
+{
+  "name": "@hyperlapse122/odd-realities-protocol",
+  "version": "0.1.0-next.1",
+  "license": "Apache-2.0",
+  "description": "Platform-independent codecs and protocol helpers for Even Realities G2 and R1",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./transport": {
+      "types": "./dist/transport/index.d.ts",
+      "default": "./dist/transport/index.js"
+    }
+  }
+}

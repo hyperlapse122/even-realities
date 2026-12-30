@@ -1,0 +1,13 @@
+[package]
+name = "even-protocol"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde_json.workspace = true
+thiserror.workspace = true
+base64.workspace = true
+sha2.workspace = true
+time.workspace = true
+serde.workspace = true

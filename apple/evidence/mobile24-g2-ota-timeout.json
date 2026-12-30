@@ -1,0 +1,33 @@
+{
+  "bundleId": "dev.h82.evenrealities.example",
+  "route": "Library > Firmware > Start G2 update > Start update",
+  "target": "G2 Right",
+  "firmware": "2.5.1.12 pinned verified bundle",
+  "emulatorConfig": {
+    "g2DualFirmware": true,
+    "g2OtaReboot": true
+  },
+  "outcome": "failed",
+  "displayedError": "write_timeout: G2 OTA write completion timed out",
+  "displayedTransportError": "The connection closed.",
+  "lastComponent": 1,
+  "componentCount": 6,
+  "offsetBytes": 8192,
+  "highestObservedComponent": 2,
+  "bridgeCommandCounts": {
+    "disconnect": 3,
+    "connect": 3,
+    "request_mtu": 3,
+    "subscribe": 5
+  },
+  "g2EventCounts": {
+    "wire_in": 143,
+    "phone_att_write": 2529,
+    "wire_out": 143,
+    "uart1": 144,
+    "phone_link_up": 2
+  },
+  "installedVersionVerified": false,
+  "physicalBleVerified": false,
+  "screenshot": "evidence/mobile24-g2-ota-timeout.png"
+}

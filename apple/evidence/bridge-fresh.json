@@ -1,0 +1,28 @@
+{
+  "status": {
+    "backend": "renode",
+    "executes_firmware": true
+  },
+  "event_counts": {
+    "g2/boot_stage": 5,
+    "g2/nema": 2620,
+    "g2/uart1": 163,
+    "r1/r1logs": 124,
+    "r1/r1logb": 3,
+    "g2/power": 1,
+    "g2/wire_in": 4,
+    "g2/phone_link_up": 1,
+    "g2/phone_att_write": 4,
+    "g2/wire_out": 11,
+    "r1/wire_in": 2,
+    "r1/wire_out": 6
+  },
+  "command_counts": {
+    "scan_start": 1,
+    "scan_stop": 1,
+    "connect": 3,
+    "request_mtu": 3,
+    "subscribe": 5
+  },
+  "total_events": 2944
+}

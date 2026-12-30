@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-28",
+  "records": [
+    {
+      "component": "official-app",
+      "version": "2.5.0 (250)",
+      "evidence": "knowledge/docs/analysis/evidence-and-confidence.md",
+      "status": "analysis",
+      "notes": "Earlier protocol and cloud research baseline."
+    },
+    {
+      "component": "official-app",
+      "version": "2.5.1 (251)",
+      "evidence": "knowledge/docs/reference/g2-settings-codes.md",
+      "status": "analysis",
+      "notes": "Settings and schema analysis baseline."
+    },
+    {
+      "component": "g2-firmware",
+      "version": "2.5.0.14",
+      "evidence": "knowledge/specs/firmware/g2-2.5.0.14.metadata.json",
+      "status": "emulator-partial",
+      "notes": "Some features were observed in Renode. This does not establish complete device compatibility."
+    },
+    {
+      "component": "r1-firmware",
+      "version": "2.5.0.0005",
+      "evidence": "knowledge/specs/firmware/r1-2.5.0.0005.metadata.json",
+      "status": "analysis",
+      "notes": "Firmware research baseline. Physical-device compatibility remains unverified."
+    },
+    {
+      "component": "g2-firmware",
+      "version": "2.5.1.12",
+      "evidence": "knowledge/docs/analysis/release-251.md",
+      "status": "emulator-partial",
+      "notes": "Both lenses reported 2.5.1.12 in a Renode session with R1 2.5.0.0005. No physical transfer."
+    },
+    {
+      "component": "r1-firmware",
+      "version": "2.5.1.0007",
+      "evidence": "knowledge/docs/analysis/release-251.md",
+      "status": "unverified",
+      "notes": "Announced version only. No distribution hash or device capture."
+    },
+    {
+      "component": "protocol-specification",
+      "version": "unversioned",
+      "evidence": "knowledge/docs/protocols/communication.md",
+      "status": "analysis",
+      "notes": "The specification has no independent release version yet."
+    },
+    {
+      "component": "sdk-protocol",
+      "version": "0.0.1",
+      "evidence": "docs/migration/historical/packages/protocol/metadata.json",
+      "status": "unverified",
+      "notes": "GitHub Packages preview. Physical device compatibility remains unverified."
+    },
+    {
+      "component": "sdk-react-native",
+      "version": "0.0.1",
+      "evidence": "docs/migration/historical/packages/react-native/metadata.json",
+      "status": "unverified",
+      "notes": "GitHub Packages preview. Android and iOS simulator builds passed. Physical BLE compatibility remains unverified."
+    },
+    {
+      "component": "sdk-protocol",
+      "version": "0.1.0-next.0",
+      "evidence": "docs/migration/historical/packages/protocol/CHANGELOG.md",
+      "status": "unverified",
+      "notes": "GitHub Packages preview for Even 2.5.1. Physical device compatibility remains unverified."
+    },
+    {
+      "component": "sdk-react-native",
+      "version": "0.1.0-next.0",
+      "evidence": "docs/migration/historical/packages/react-native/CHANGELOG.md",
+      "status": "unverified",
+      "notes": "GitHub Packages preview for Even 2.5.1. Physical device compatibility remains unverified."
+    },
+    {
+      "component": "sdk-emulator",
+      "version": "0.2.0",
+      "evidence": "docs/migration/historical/emulator/docs/consumer.md",
+      "status": "emulator-partial",
+      "notes": "The Linux x64 package ran the React Native SDK's R1 connection test in Vitest and Bun against Renode."
+    },
+    {
+      "component": "sdk-protocol",
+      "version": "0.1.0-next.1",
+      "evidence": "docs/migration/historical/packages/protocol/CHANGELOG.md",
+      "status": "unverified",
+      "notes": "Preview release. Physical device compatibility remains unverified."
+    },
+    {
+      "component": "sdk-react-native",
+      "version": "0.1.0-next.1",
+      "evidence": "docs/migration/historical/packages/react-native/CHANGELOG.md",
+      "status": "unverified",
+      "notes": "Preview release. Physical device compatibility remains unverified."
+    },
+    {
+      "component": "sdk-emulator",
+      "version": "0.2.1-next.0",
+      "evidence": "docs/emulator/CHANGELOG.md",
+      "status": "unverified",
+      "notes": "Preview release. Physical device compatibility remains unverified."
+    },
+    {
+      "component": "sdk-lc3",
+      "version": "0.1.0-next.0",
+      "evidence": "docs/migration/historical/packages/lc3/README.md",
+      "status": "emulator-partial",
+      "notes": "Host, Android emulator and iOS simulator produced identical PCM for 71 dual-firmware G2 packets with synthetic speech. Physical G2 audio remains unverified."
+    }
+  ]
+}

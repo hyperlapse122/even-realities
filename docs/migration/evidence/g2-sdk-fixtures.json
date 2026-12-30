@@ -1,0 +1,443 @@
+{
+  "target": "Renode G2 firmware via WebSocket GATT",
+  "payload": "fixed non-installable test vectors",
+  "hostSeconds": 387.46,
+  "cases": [
+    {
+      "test": "fixture_ota_left_recovers_from_one_corrupt_block",
+      "phase": "Complete",
+      "sdkError": null,
+      "accepted": 6,
+      "crcErrors": 1,
+      "components": [
+        "firmware/codec.bin",
+        "firmware/ble_em9305.bin",
+        "firmware/touch.bin",
+        "firmware/box.bin",
+        "ota/s200_bootloader.bin",
+        "ota/s200_firmware_ota.bin"
+      ],
+      "firmwareAcks": [
+        {
+          "seq": 1,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 0,
+          "status": 0
+        },
+        {
+          "seq": 2,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 1,
+          "status": 0
+        },
+        {
+          "seq": 4,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 3
+        },
+        {
+          "seq": 5,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 0
+        },
+        {
+          "seq": 6,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "seq": 7,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 1,
+          "status": 0
+        },
+        {
+          "seq": 8,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 0
+        },
+        {
+          "seq": 9,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "seq": 10,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 1,
+          "status": 0
+        },
+        {
+          "seq": 11,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 0
+        },
+        {
+          "seq": 12,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "seq": 13,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 1,
+          "status": 0
+        },
+        {
+          "seq": 14,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 0
+        },
+        {
+          "seq": 15,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "seq": 16,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 1,
+          "status": 0
+        },
+        {
+          "seq": 17,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 0
+        },
+        {
+          "seq": 18,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "seq": 19,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 1,
+          "status": 0
+        },
+        {
+          "seq": 20,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 0
+        },
+        {
+          "seq": 21,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "seq": 21,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 4,
+          "status": 9
+        }
+      ]
+    },
+    {
+      "test": "fixture_ota_right_detects_persistent_crc_error",
+      "phase": "Failed",
+      "sdkError": "component_failed: BLOCK rejected (3) CRC_ERR",
+      "accepted": 0,
+      "crcErrors": 9,
+      "components": [],
+      "firmwareAcks": [
+        {
+          "seq": 1,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 0,
+          "status": 0
+        },
+        {
+          "seq": 2,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 1,
+          "status": 0
+        },
+        {
+          "seq": 4,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 3
+        },
+        {
+          "seq": 5,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 3
+        },
+        {
+          "seq": 6,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 3
+        },
+        {
+          "seq": 7,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 1,
+          "status": 0
+        },
+        {
+          "seq": 8,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 3
+        },
+        {
+          "seq": 9,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 3
+        },
+        {
+          "seq": 11,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 3
+        },
+        {
+          "seq": 12,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 1,
+          "status": 0
+        },
+        {
+          "seq": 13,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 3
+        },
+        {
+          "seq": 14,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 3
+        },
+        {
+          "seq": 15,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 3
+        }
+      ]
+    },
+    {
+      "test": "fixture_ota_right_six_components",
+      "phase": "Complete",
+      "sdkError": null,
+      "accepted": 6,
+      "crcErrors": 0,
+      "components": [
+        "firmware/codec.bin",
+        "firmware/ble_em9305.bin",
+        "firmware/touch.bin",
+        "firmware/box.bin",
+        "ota/s200_bootloader.bin",
+        "ota/s200_firmware_ota.bin"
+      ],
+      "firmwareAcks": [
+        {
+          "seq": 1,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 0,
+          "status": 0
+        },
+        {
+          "seq": 2,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 1,
+          "status": 0
+        },
+        {
+          "seq": 4,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 0
+        },
+        {
+          "seq": 5,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 0
+        },
+        {
+          "seq": 6,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 0
+        },
+        {
+          "seq": 7,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "seq": 8,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 1,
+          "status": 0
+        },
+        {
+          "seq": 9,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 0
+        },
+        {
+          "seq": 10,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "seq": 11,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 1,
+          "status": 0
+        },
+        {
+          "seq": 12,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 0
+        },
+        {
+          "seq": 13,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "seq": 14,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 1,
+          "status": 0
+        },
+        {
+          "seq": 15,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 0
+        },
+        {
+          "seq": 16,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "seq": 17,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 1,
+          "status": 0
+        },
+        {
+          "seq": 18,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 0
+        },
+        {
+          "seq": 19,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "seq": 20,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 1,
+          "status": 0
+        },
+        {
+          "seq": 21,
+          "sid": 193,
+          "flag": 0,
+          "opcode": 2,
+          "status": 0
+        },
+        {
+          "seq": 22,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 3,
+          "status": 8
+        },
+        {
+          "seq": 22,
+          "sid": 192,
+          "flag": 0,
+          "opcode": 4,
+          "status": 9
+        }
+      ]
+    }
+  ]
+}
